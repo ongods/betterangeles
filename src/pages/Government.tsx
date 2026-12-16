@@ -14,14 +14,8 @@ import {
 } from '../data/yamlLoader';
 import NotFound from './NotFound';
 import { cityData } from '../data/cityData';
+import { governmentSubNavItems } from '../data/navigation';
 import SourceLinks from '../components/ui/SourceLinks';
-
-const governmentSubNavItems = [
-  { label: 'Overview', href: '/government' },
-  { label: 'Departments', href: '/government/departments' },
-  { label: 'Barangays', href: '/government/barangays' },
-  { label: 'City directory', href: '/directory' },
-];
 
 const sections = [
   {

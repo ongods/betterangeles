@@ -1,5 +1,12 @@
 import type { NavigationItem } from '../types';
 
+export const governmentSubNavItems: NavigationItem[] = [
+  { label: 'Overview', href: '/government' },
+  { label: 'Departments', href: '/government/departments' },
+  { label: 'Barangays', href: '/government/barangays' },
+  { label: 'City directory', href: '/directory' },
+];
+
 export const mainNavigation: NavigationItem[] = [
   { label: 'Home', href: '/' },
   {
@@ -14,12 +21,7 @@ export const mainNavigation: NavigationItem[] = [
   {
     label: 'Government',
     href: '/government',
-    children: [
-      { href: '/government', label: 'Overview' },
-      { href: '/government/departments', label: 'Departments' },
-      { href: '/government/barangays', label: 'Barangays' },
-      { href: '/directory', label: 'City directory' },
-    ],
+    children: governmentSubNavItems,
   },
   { label: 'Transparency', href: '/transparency' },
   { label: 'Interactive Map', href: '/map' },

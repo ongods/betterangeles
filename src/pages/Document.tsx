@@ -26,6 +26,7 @@ import {
   type CategoryIndex,
 } from '../data/yamlLoader';
 import { hasServicePage } from '../data/serviceCatalog';
+import { governmentSubNavItems } from '../data/navigation';
 import { serviceResultsUrl } from '../lib/serviceResultsUrl';
 
 interface DocumentProps {
@@ -41,13 +42,6 @@ const serviceSubNavItems: SubNavItem[] = [
     label: item.category,
     href: `/services/${item.slug}`,
   })),
-];
-
-const governmentSubNavItems: SubNavItem[] = [
-  { label: 'Overview', href: '/government' },
-  { label: 'Departments', href: '/government/departments' },
-  { label: 'Barangays', href: '/government/barangays' },
-  { label: 'City directory', href: '/directory' },
 ];
 
 const cityGuideSubNavItems: SubNavItem[] = [

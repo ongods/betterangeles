@@ -13,13 +13,7 @@ import {
   directoryHref,
   searchDirectory,
 } from '../data/directory';
-
-const directorySubNavItems = [
-  { label: 'Overview', href: '/government' },
-  { label: 'Departments', href: '/government/departments' },
-  { label: 'Barangays', href: '/government/barangays' },
-  { label: 'City directory', href: '/directory' },
-];
+import { governmentSubNavItems } from '../data/navigation';
 
 export default function Directory({
   barangaysOnly = false,
@@ -50,7 +44,7 @@ export default function Directory({
         description="Search available Angeles City barangay, school, health-unit, and office records with their sources."
       />
       <main id="main-content" className="flex-grow">
-        <SubNav label="Government sections" items={directorySubNavItems} />
+        <SubNav label="Government sections" items={governmentSubNavItems} />
 
         <Section ground="paper" border="bottom" className="py-10 md:py-12">
           <Breadcrumbs className="mb-4" />

@@ -1,24 +1,18 @@
-import { ArrowLeft, ArrowRight, ExternalLink } from 'lucide-react';
+import { ArrowLeft, ArrowRight } from 'lucide-react';
 import { Link, useParams } from 'react-router-dom';
 import Section from '../components/ui/Section';
 import Breadcrumbs from '../components/ui/Breadcrumbs';
 import { Heading } from '../components/ui/Heading';
 import { Text } from '../components/ui/Text';
-import SourceLinks from '../components/ui/SourceLinks';
+import SourceLinks, { SourceLink } from '../components/ui/SourceLinks';
 import SubNav from '../components/sections/SubNav';
 import SEO from '../components/SEO';
 import { directoryEntries, directoryHref } from '../data/directory';
 import { cityData, formatNumber } from '../data/cityData';
+import { governmentSubNavItems } from '../data/navigation';
 import officials from '../../content/site/barangay-officials.json';
 import { contactText } from '../lib/contacts';
 import NotFound from './NotFound';
-
-const directorySubNavItems = [
-  { label: 'Overview', href: '/government' },
-  { label: 'Departments', href: '/government/departments' },
-  { label: 'Barangays', href: '/government/barangays' },
-  { label: 'City directory', href: '/directory' },
-];
 
 export default function DirectoryDetail({
   barangay = false,
@@ -46,7 +40,7 @@ export default function DirectoryDetail({
     <>
       <SEO title={entry.name} description={entry.details} />
       <main id="main-content" className="flex-grow">
-        <SubNav label="Government sections" items={directorySubNavItems} />
+        <SubNav label="Government sections" items={governmentSubNavItems} />
 
         <Section ground="paper" border="bottom" className="py-10 md:py-12">
           <Breadcrumbs
@@ -157,34 +151,22 @@ export default function DirectoryDetail({
                 {official.rawContact}. Worksheet: Sheet1, row{' '}
                 {official.sourceRow}.
               </Text>
-              <p className="mt-4 text-sm">
-                <a
-                  href="https://docs.google.com/document/d/12tTdNNL5tomBFAQpSoRla_LjOb9UhHoAcyCg9y-Vf00/edit?tab=t.c9b8ncio4f4"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="text-link inline-flex items-baseline gap-1"
-                >
-                  Source transcription (S56), collected 28 October 2026
-                  <ExternalLink
-                    className="inline size-3.5 shrink-0 self-center"
-                    aria-hidden="true"
-                  />
-                </a>
-              </p>
+              <SourceLinks
+                items={[
+                  {
+                    title:
+                      'Source transcription (S56), collected 28 October 2026',
+                    url: 'https://docs.google.com/document/d/12tTdNNL5tomBFAQpSoRla_LjOb9UhHoAcyCg9y-Vf00/edit?tab=t.c9b8ncio4f4',
+                  },
+                ]}
+              />
               <Text measure className="mt-3 text-sm text-ink-muted">
                 The linked{' '}
-                <a
+                <SourceLink
                   href={`https://docs.google.com/spreadsheets/d/1AA9nh2UkN5MKepza8cnmH9YuoGOEos9w5Q9zMezwsZk/edit#gid=1688846622&range=A${official.sourceRow}:L${official.sourceRow}`}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="text-link inline-flex items-baseline gap-1"
                 >
                   officials worksheet row
-                  <ExternalLink
-                    className="inline size-3.5 shrink-0 self-center"
-                    aria-hidden="true"
-                  />
-                </a>{' '}
+                </SourceLink>{' '}
                 was compared with this transcription on 19 November 2026. This
                 confirms the transcription, not the current appointment or
                 telephone service.
