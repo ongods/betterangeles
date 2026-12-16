@@ -6,10 +6,12 @@ import { useServiceCatalog } from '../../hooks/useServiceCatalog';
 
 export interface ServiceSearchFormProps {
   submitVariant?: 'primary' | 'obsidian';
+  inputId?: string;
 }
 
 export default function ServiceSearchForm({
   submitVariant = 'primary',
+  inputId = 'home-service-query',
 }: ServiceSearchFormProps) {
   const [query, setQuery] = useState('');
   const [dismissed, setDismissed] = useState(false);
@@ -47,10 +49,7 @@ export default function ServiceSearchForm({
         );
       }}
     >
-      <label
-        htmlFor="home-service-query"
-        className="mb-2 block text-sm font-semibold"
-      >
+      <label htmlFor={inputId} className="mb-2 block text-sm font-semibold">
         Search service guides
       </label>
       <div className="flex flex-col gap-2 sm:flex-row">
@@ -61,7 +60,7 @@ export default function ServiceSearchForm({
           />
           <input
             ref={inputRef}
-            id="home-service-query"
+            id={inputId}
             name="q"
             type="search"
             value={query}

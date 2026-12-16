@@ -45,7 +45,10 @@ export default function NotFound() {
           moved. Search service guides below or choose a common task.
         </Text>
         <div className="max-w-2xl">
-          <ServiceSearchForm submitVariant="primary" />
+          <ServiceSearchForm
+            submitVariant="primary"
+            inputId="not-found-service-query"
+          />
         </div>
       </Section>
 
