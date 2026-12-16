@@ -160,28 +160,31 @@ export default function Directory({
                     </tr>
                   </thead>
                   <tbody>
-                    {entries.map(item => (
-                      <tr key={item.id}>
-                        <th scope="row">
-                          <Link
-                            to={directoryHref(item)}
-                            className="text-link font-display text-base font-semibold"
-                          >
-                            {item.name}
-                          </Link>
-                        </th>
-                        <td className="font-mono text-sm tabular-nums text-ink-body">
-                          {item.id}
-                        </td>
-                        <td className="font-display font-semibold tabular-nums text-ink">
-                          {formatNumber(
-                            cityData.barangays.find(
-                              record => record.id === item.id
-                            )!.population
-                          )}
-                        </td>
-                      </tr>
-                    ))}
+                    {entries.map(item => {
+                      const barangayPopulation = cityData.barangays.find(
+                        record => record.id === item.id
+                      )?.population;
+                      return (
+                        <tr key={item.id}>
+                          <th scope="row">
+                            <Link
+                              to={directoryHref(item)}
+                              className="text-link font-display text-base font-semibold"
+                            >
+                              {item.name}
+                            </Link>
+                          </th>
+                          <td className="font-mono text-sm tabular-nums text-ink-body">
+                            {item.id}
+                          </td>
+                          <td className="font-display font-semibold tabular-nums text-ink">
+                            {barangayPopulation !== undefined
+                              ? formatNumber(barangayPopulation)
+                              : '—'}
+                          </td>
+                        </tr>
+                      );
+                    })}
                   </tbody>
                 </table>
               </div>

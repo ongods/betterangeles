@@ -2,12 +2,14 @@ import { ArrowRight, ExternalLink } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import SEO from '../components/SEO';
 import HeritageQuiz from '../components/sections/HeritageQuiz';
+import SubNav from '../components/sections/SubNav';
 import Breadcrumbs from '../components/ui/Breadcrumbs';
 import { Heading } from '../components/ui/Heading';
 import Section from '../components/ui/Section';
 import SourceLinks from '../components/ui/SourceLinks';
 import { Text } from '../components/ui/Text';
 import { cityData, formatNumber } from '../data/cityData';
+import { aboutSubNavItems } from '../data/navigation';
 
 export default function About() {
   return (
@@ -17,6 +19,7 @@ export default function About() {
         description="A sourced introduction to Angeles City, its population, barangays, and heritage."
       />
       <main id="main-content" className="flex-grow">
+        <SubNav label="About Angeles sections" items={aboutSubNavItems} />
         <Section ground="paper" border="bottom" className="py-10 md:py-14">
           <Breadcrumbs className="mb-4" />
           <Heading>About Angeles</Heading>

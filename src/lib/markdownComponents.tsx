@@ -2,6 +2,7 @@
  * ReactMarkdown components with configurable typography themes
  */
 
+import { ExternalLink } from 'lucide-react';
 import { type TypographyTheme } from './typographyThemes';
 import { type ReactNode, type HTMLAttributes } from 'react';
 import { TableWithToggle } from './TableWithToggle';
@@ -249,6 +250,12 @@ export function createMarkdownComponents(theme: TypographyTheme) {
           {...props}
         >
           {children}
+          {isExternal && (
+            <ExternalLink
+              className="ml-1 inline size-3.5 shrink-0 align-text-bottom"
+              aria-hidden="true"
+            />
+          )}
         </a>
       );
     },

@@ -1,5 +1,10 @@
 import type { NavigationItem } from '../types';
 
+export const aboutSubNavItems: NavigationItem[] = [
+  { href: '/about', label: 'City profile' },
+  { href: '/culture', label: 'Culture & events' },
+];
+
 export const governmentSubNavItems: NavigationItem[] = [
   { label: 'Overview', href: '/government' },
   { label: 'Departments', href: '/government/departments' },
@@ -7,15 +12,17 @@ export const governmentSubNavItems: NavigationItem[] = [
   { label: 'City directory', href: '/directory' },
 ];
 
+export const cityGuideSubNavItems: NavigationItem[] = [
+  { href: '/contact', label: 'Contact & Help' },
+  { href: '/accessibility', label: 'Accessibility' },
+];
+
 export const mainNavigation: NavigationItem[] = [
   { label: 'Home', href: '/' },
   {
     label: 'About Angeles',
     href: '/about',
-    children: [
-      { href: '/about', label: 'City profile' },
-      { href: '/culture', label: 'Culture & events' },
-    ],
+    children: aboutSubNavItems,
   },
   { label: 'Services', href: '/services' },
   {
@@ -28,10 +35,7 @@ export const mainNavigation: NavigationItem[] = [
   {
     label: 'Contact & Help',
     href: '/contact',
-    children: [
-      { href: '/contact', label: 'Contact & Help' },
-      { href: '/accessibility', label: 'Accessibility' },
-    ],
+    children: cityGuideSubNavItems,
   },
 ];
 

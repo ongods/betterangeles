@@ -4,7 +4,7 @@ import ReactMarkdown from 'react-markdown';
 import remarkGfm from 'remark-gfm';
 import { Link, useLocation, useParams } from 'react-router-dom';
 import Section from '../components/ui/Section';
-import Breadcrumbs from '../components/ui/Breadcrumbs';
+import Breadcrumbs, { type BreadcrumbItem } from '../components/ui/Breadcrumbs';
 import { Heading } from '../components/ui/Heading';
 import { Text } from '../components/ui/Text';
 import SubNav, { type SubNavItem } from '../components/sections/SubNav';
@@ -26,7 +26,10 @@ import {
   type CategoryIndex,
 } from '../data/yamlLoader';
 import { hasServicePage } from '../data/serviceCatalog';
-import { governmentSubNavItems } from '../data/navigation';
+import {
+  cityGuideSubNavItems,
+  governmentSubNavItems,
+} from '../data/navigation';
 import { serviceResultsUrl } from '../lib/serviceResultsUrl';
 
 interface DocumentProps {
@@ -42,11 +45,6 @@ const serviceSubNavItems: SubNavItem[] = [
     label: item.category,
     href: `/services/${item.slug}`,
   })),
-];
-
-const cityGuideSubNavItems: SubNavItem[] = [
-  { label: 'Contact & Help', href: '/contact' },
-  { label: 'Accessibility', href: '/accessibility' },
 ];
 
 export default function Document({
@@ -72,7 +70,7 @@ export default function Document({
     getTypographyTheme(theme)
   );
 
-  const [breadcrumbs, setBreadcrumbs] = useState([
+  const [breadcrumbs, setBreadcrumbs] = useState<BreadcrumbItem[]>([
     { label: 'Home', href: '/' },
   ]);
 
@@ -122,7 +120,6 @@ export default function Document({
             },
             {
               label: documentSlug,
-              href: `${sectionHref}/${category}/${documentSlug}`,
             },
           ]);
           return;
@@ -151,7 +148,6 @@ export default function Document({
             { label: 'Home', href: '/' },
             {
               label: content.title ?? documentSlug,
-              href: `/${documentSlug}`,
             },
           ]);
         } else {
@@ -164,7 +160,6 @@ export default function Document({
             },
             {
               label: content.title ?? documentSlug,
-              href: `${sectionHref}/${category}/${documentSlug}`,
             },
           ]);
         }
@@ -225,13 +220,14 @@ export default function Document({
       <main id="main-content" className="flex-grow">
         <SubNav label={subNav.label} items={subNav.items} />
         <Section ground="paper" className="py-10 md:py-14">
-          <Breadcrumbs className="mb-6" items={breadcrumbs} />
+          <Breadcrumbs className="mb-6" />
+          <Heading level={1}>Document not found</Heading>
           <div
             role="alert"
             className="notice notice-error prose-links max-w-2xl"
           >
             <p className="mb-1 font-mono text-xs font-semibold uppercase tracking-[0.08em]">
-              Document not found
+              Unable to load document
             </p>
             <p className="text-sm">{error}</p>
           </div>
@@ -252,9 +248,7 @@ export default function Document({
           <SubNav label={subNav.label} items={subNav.items} />
           <Section ground="paper" className="py-10 md:py-14">
             <Breadcrumbs className="mb-6" items={breadcrumbs} />
-            {nestedIndex.title && (
-              <Heading level={1}>{nestedIndex.title}</Heading>
-            )}
+            <Heading level={1}>{nestedIndex.title ?? documentSlug}</Heading>
             {nestedIndex.description && (
               <Text size="lead" measure className="mb-6">
                 {nestedIndex.description}

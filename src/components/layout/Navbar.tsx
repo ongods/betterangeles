@@ -212,25 +212,6 @@ export default function Navbar() {
           </>
         )}
       </header>
-      {active?.children && (
-        <nav
-          aria-label={`${active.label} sections`}
-          className="border-b border-rule bg-paper-tint"
-        >
-          <div className="civic-container flex flex-wrap gap-x-6">
-            {active.children.map(child => (
-              <Link
-                key={child.href}
-                to={child.href}
-                aria-current={pathname === child.href ? 'page' : undefined}
-                className="inline-flex min-h-11 items-center border-b-2 border-transparent text-sm font-medium text-ink-body no-underline transition-colors duration-150 hover:text-ink aria-[current=page]:border-brand-500 aria-[current=page]:font-semibold aria-[current=page]:text-ink"
-              >
-                {child.label}
-              </Link>
-            ))}
-          </div>
-        </nav>
-      )}
     </>
   );
 }

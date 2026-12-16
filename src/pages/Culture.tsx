@@ -1,12 +1,14 @@
 import { ExternalLink, RefreshCw } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import SEO from '../components/SEO';
+import SubNav from '../components/sections/SubNav';
 import Breadcrumbs from '../components/ui/Breadcrumbs';
 import { Heading } from '../components/ui/Heading';
 import Section from '../components/ui/Section';
 import { Text } from '../components/ui/Text';
 import { formatDate } from '../data/cityData';
 import { getEventStatus, getPhilippineDate } from '../data/culture';
+import { aboutSubNavItems } from '../data/navigation';
 import { useCityFeeds, type FeedState } from '../hooks/useCityFeeds';
 import { eventsPageUrl, newsPageUrl, officialCityUrl } from '../lib/cityFeed';
 
@@ -105,6 +107,7 @@ export default function Culture() {
         description="Upcoming events and latest updates loaded from the official Angeles City website."
       />
       <main id="main-content" className="flex-grow">
+        <SubNav label="About Angeles sections" items={aboutSubNavItems} />
         <Section ground="paper" border="bottom" className="py-10 md:py-14">
           <Breadcrumbs className="mb-4" />
           <Heading>Culture and events</Heading>
