@@ -387,7 +387,7 @@ Before publishing content, ensure:
 
 ## 📄 License
 
-This project is licensed under the Creative Commons Zero (CC0) License - see the [LICENSE](LICENSE) file for details.
+This project is licensed under the Creative Commons Zero (CC0) License - see the [LICENSE](../../LICENSE) file for details.
 
 **CC0 License Benefits:**
 

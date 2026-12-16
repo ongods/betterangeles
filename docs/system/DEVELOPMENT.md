@@ -6,21 +6,23 @@ use `npm.cmd` if the execution policy blocks `npm.ps1`.
 ## Daily workflow
 
 1. Read `AGENTS.md` and inspect `git status` before changing code.
+   Agent procedures (workflow, review, refactoring, testing, security, and
+   ADRs) live in `.agents/skills/`.
 2. Follow the existing module and content conventions. Keep changes focused.
 3. Add a regression test when application behavior changes.
 4. Run `npm run check` while working and `npm run check:ci` before review.
 
-| Command                             | What it checks                                                                                   |
-| ----------------------------------- | ------------------------------------------------------------------------------------------------ |
-| `npm run check` / `npm run harness` | Formatting, lint, types, tests, and content QA                                                   |
-| `npm run check:ci`                  | All local checks, production build, and built-content QA                                         |
-| `npm run lint`                      | TypeScript/React rules, typed promise checks, import boundaries, and Node scripts; warnings fail |
-| `npm run typecheck`                 | Strict application and tooling TypeScript projects                                               |
-| `npm test`                          | All loader regression tests once                                                                 |
-| `npm run test:watch`                | Vitest watch mode                                                                                |
-| `npm run format:check`              | Read-only Prettier check                                                                         |
-| `npm run format`                    | Apply the repository's Prettier style                                                            |
-| `npm run qa:content`                | Curated content, links, reference integrity, and downloads                                       |
+| Command                             | What it checks                                                                                                      |
+| ----------------------------------- | ------------------------------------------------------------------------------------------------------------------- |
+| `npm run check` / `npm run harness` | Formatting, lint, types, tests, and content QA                                                                      |
+| `npm run check:ci`                  | All local checks, production build, and built-content QA                                                            |
+| `npm run lint`                      | TypeScript/React rules, typed promise checks, import boundaries, 500-line file cap, and Node scripts; warnings fail |
+| `npm run typecheck`                 | Strict application and tooling TypeScript projects                                                                  |
+| `npm test`                          | All loader regression tests once                                                                                    |
+| `npm run test:watch`                | Vitest watch mode                                                                                                   |
+| `npm run format:check`              | Read-only Prettier check                                                                                            |
+| `npm run format`                    | Apply the repository's Prettier style                                                                               |
+| `npm run qa:content`                | Curated content, links, reference integrity, and downloads                                                          |
 
 Checks stop on the first failure. Fix that failure and rerun the command.
 `check:ci` rebuilds before checking `dist`; do not validate stale build output.
@@ -98,8 +100,7 @@ publication inventory under `content/reference/angeles-city`. The offline
 `src/data/angeles.json`; it does not make reference evidence a runtime dependency.
 `scripts/qa-angeles-planning.mjs` is included in content QA and checks source
 identifiers, canonical barangay rows, snapshot integrity, inventory consistency,
-and planning-evidence exclusion from the build. See
-[implementation status](IMPLEMENTATION-STATUS.md) before refreshing a dataset.
+and planning-evidence exclusion from the build.
 
 Culture and events loads the official city's public Events Calendar and
 WordPress news APIs directly in the browser. Requests omit credentials, bypass

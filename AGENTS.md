@@ -25,7 +25,7 @@ Use Node.js from `.nvmrc` and `npm ci` for a reproducible installation.
 
 ## Quality Harness
 
-Read [docs/DEVELOPMENT.md](docs/DEVELOPMENT.md) for the quality workflow,
+Read [docs/system/DEVELOPMENT.md](docs/system/DEVELOPMENT.md) for the quality workflow,
 architecture boundaries, test conventions, and tooling decisions.
 
 - Reuse the existing loaders and UI primitives before adding abstractions.
@@ -42,6 +42,42 @@ architecture boundaries, test conventions, and tooling decisions.
 - Keep changes focused and preserve unrelated work already in the working tree.
 - Do not invent missing government content to satisfy QA. Existing source gaps
   are recorded in the source manifest and remain explicit.
+
+## Engineering Governance
+
+Act as a senior engineer, architect, and QA engineer. Every change must leave
+the codebase at least as healthy as before: correct, simple, maintainable,
+secure, and tested. Detailed procedures live in `.agents/skills/`; load the
+matching skill before the work it covers.
+
+| Skill                                                                | Use it for                                                    |
+| -------------------------------------------------------------------- | ------------------------------------------------------------- |
+| [engineering-workflow](.agents/skills/engineering-workflow/SKILL.md) | Every task: inspect, plan, implement, review, verify, report  |
+| [code-review](.agents/skills/code-review/SKILL.md)                   | Design principles, quality rules, self-review checklist       |
+| [refactor-structure](.agents/skills/refactor-structure/SKILL.md)     | File-size limits, splitting modules, moving or deleting files |
+| [testing](.agents/skills/testing/SKILL.md)                           | Test strategy and the mandatory verification gate             |
+| [security-review](.agents/skills/security-review/SKILL.md)           | External data, rendering, env vars, dependencies, servers     |
+| [documentation-adr](.agents/skills/documentation-adr/SKILL.md)       | Docs upkeep, ADRs, and technical-debt records                 |
+| [docs-organization](.agents/skills/docs-organization/SKILL.md)       | Placing, naming, moving, and linking docs and other documents |
+
+Source files are capped at 500 lines (ESLint `max-lines`); aim for 300 or
+fewer. Use Conventional Commits. Present a plan before substantial changes.
+
+### Non-negotiable rules
+
+1. Never sacrifice correctness for speed.
+2. Never introduce unnecessary architectural complexity.
+3. Never ignore existing conventions without justification.
+4. Never duplicate established business logic unnecessarily.
+5. Never silently swallow errors.
+6. Never bypass security or authorization requirements.
+7. Never claim unverified functionality works.
+8. Never leave broken imports or references after restructuring.
+9. Never arbitrarily split cohesive code to satisfy file-size limits.
+10. Never modify unrelated functionality without a reason.
+11. Never hide technical debt or known limitations.
+12. Never weaken existing tests to accommodate an incorrect implementation.
+13. Never perform destructive operations without understanding their impact.
 
 ## Architecture
 
@@ -108,7 +144,25 @@ The app uses `VITE_GOVERNMENT_NAME` (referenced in `Services.tsx`) for branding.
 
 ### UI Components
 
-Reusable primitives live in `src/components/ui/`: `Section`, `Heading`, `Text`, `Card`, `ListItem`, `Breadcrumbs`, `ScrollToTop`. Use these instead of raw HTML elements for consistency.
+[docs/system/DESIGN-SYSTEM.md](docs/system/DESIGN-SYSTEM.md) is the authority
+for all UI work: color tokens, shape and elevation, typography, layout and
+spacing, component specifications, accessibility (WCAG 2.2 AA), and the
+per-page quality gate. Read it before creating or restyling any component or
+page, and follow it instead of ad-hoc styling.
+
+- Reusable primitives live in `src/components/ui/`: `Section`, `Heading`,
+  `Text`, `Breadcrumbs`, `ScrollToTop`, `SourceLinks`, `ServiceSearchForm`,
+  `CityMap`, and `ThemeSelector`. Kapwa components (for example
+  `@bettergov/kapwa/card`) supply cards. Use these instead of raw HTML elements.
+- Use semantic tokens from Section 3; no raw hex colors or legacy Tailwind blue,
+  `rounded-xl`, or pill classes in components. The design system is a baseline
+  specification: `src/index.css` `@theme` still defines the legacy blue
+  `primary` scale, so define the specified tokens there as part of the change
+  that first needs them rather than adding new raw values.
+- A new or restyled component must follow its specification in Section 7 of the
+  design system; a redesigned page must pass the quality gate in Section 10.
+- When a component or token is missing from the design system, extend the
+  design system document in the same change rather than styling locally.
 
 ### Code Style
 

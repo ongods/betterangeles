@@ -2,9 +2,7 @@
 
 Planning baseline: 7 November 2026. Status: proposed delivery plan.
 
-Implementation has started using the currently available sources. See
-[implementation status](IMPLEMENTATION-STATUS.md) for delivered behavior,
-reconciliation decisions, and remaining requirements for each milestone.
+Implementation has started using the currently available sources.
 
 Build a useful public beta around service discovery, readable guides, and
 traceable city information. Expand into directories, transparency, maps, and
@@ -56,8 +54,8 @@ the source Google Doc.
 
 Counts describe the inspected repository, not verified current citywide coverage.
 See the [development guide](DEVELOPMENT.md),
-[source manifest](../content/reference/angeles-city/source-manifest.json), and
-[October review](../content/reference/angeles-city/refresh-2026-10-15/verification.json).
+[source manifest](../../content/reference/angeles-city/source-manifest.json), and
+[October review](../../content/reference/angeles-city/refresh-2026-10-15/verification.json).
 
 ## Decisions that shape delivery
 

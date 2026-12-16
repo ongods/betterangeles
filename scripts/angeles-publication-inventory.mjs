@@ -58,10 +58,10 @@ fs.writeFileSync(
 );
 const rows = pages.map(
   page =>
-    `| ${page.category} | ${page.file ? `[${page.name}](../${page.file})` : page.name} | ${page.disposition.replaceAll('_', ' ')} |`
+    `| ${page.category} | ${page.file ? `[${page.name}](../../${page.file})` : page.name} | ${page.disposition.replaceAll('_', ' ')} |`
 );
 fs.writeFileSync(
-  'docs/CONTENT-INVENTORY.md',
+  'docs/system/CONTENT-INVENTORY.md',
   [
     '# Content publication inventory',
     '',
@@ -71,7 +71,7 @@ fs.writeFileSync(
     'remain current. Published guides retain their source warnings. Missing topics',
     'are excluded from search and have a clear unavailable-information state.',
     '',
-    'The [machine-readable inventory](../content/reference/angeles-city/publication-inventory-2026-11-07.json)',
+    'The [machine-readable inventory](../../content/reference/angeles-city/publication-inventory-2026-11-07.json)',
     'records source URLs, matching namespaced document sources, dispositions, and',
     'the captured Google Doc snapshot hash. The existing source manifest is unchanged.',
     '',

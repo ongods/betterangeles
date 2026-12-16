@@ -335,7 +335,7 @@ cd terraform
 terraform destroy
 ```
 
-**Note**: See [terraform/README.md](terraform/README.md) for detailed documentation.
+**Note**: See the [Terraform configuration](../../terraform/) and `terraform.tfvars.example` for the available variables.
 
 ## 🔧 Environment-Specific Configurations
 
