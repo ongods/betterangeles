@@ -1,6 +1,8 @@
+import { ArrowRight } from 'lucide-react';
 import { Link, useSearchParams } from 'react-router-dom';
 import Section from '../components/ui/Section';
 import { Heading } from '../components/ui/Heading';
+import { Text } from '../components/ui/Text';
 import SourceLinks from '../components/ui/SourceLinks';
 import Breadcrumbs from '../components/ui/Breadcrumbs';
 import SEO from '../components/SEO';
@@ -17,38 +19,47 @@ export default function Transparency() {
   const kind = params.get('kind') ?? '';
   const year = params.get('year') ?? '';
   const records = searchPublicRecords(query, kind, year);
+
   const update = (key: string, value: string) => {
     const next = new URLSearchParams(params);
     if (value) next.set(key, value);
     else next.delete(key);
     setParams(next, { replace: true });
   };
+
   return (
     <>
       <SEO
         title="Transparency"
         description="Dated Angeles City financial records, procurement notices, project records, and documents with sources."
       />
-      <main id="main-content">
-        <Section>
-          <Breadcrumbs className="mb-6" />
+      <main id="main-content" className="flex-grow">
+        <Section ground="paper" border="bottom" className="py-10 md:py-12">
+          <Breadcrumbs className="mb-4" />
           <Heading>Follow the public record</Heading>
-          <p className="max-w-3xl text-lg text-gray-800 mb-7">
+          <Text size="lead" measure className="mb-0">
             Explore the available documents, financial reports, and project
             records for Angeles City. Every figure keeps its period, meaning,
             and source.
-          </p>
-          <div className="notice mb-8">
-            <Heading level={2} className="text-xl md:text-xl lg:text-xl">
+          </Text>
+        </Section>
+
+        <Section ground="tint" border="bottom">
+          <div className="notice notice-caution mb-8">
+            <p className="mb-1 font-mono text-xs font-semibold uppercase tracking-[0.08em]">
+              Verification gap
+            </p>
+            <Heading level={2} className="mb-2 text-lg md:text-xl">
               Annual budget and audit documents are pending
             </Heading>
-            <p className="max-w-3xl">
+            <Text measure className="text-caution-ink">
               A complete approved annual budget, financial statements, and audit
               report have not been verified. The records below cannot establish
               total spending or current project completion.
-            </p>
+            </Text>
           </div>
-          <div className="search-panel grid md:grid-cols-[2fr_1fr_1fr] gap-5 mb-7">
+
+          <div className="search-panel mb-6 grid gap-5 md:grid-cols-[2fr_1fr_1fr]">
             <div>
               <label htmlFor="record-query">Search public records</label>
               <input
@@ -100,26 +111,42 @@ export default function Transparency() {
               </select>
             </div>
           </div>
-          <div className="flex gap-5 mb-5">
-            <p role="status" aria-live="polite">
+
+          <div className="mb-5 flex flex-wrap items-center justify-between gap-4">
+            <p
+              role="status"
+              aria-live="polite"
+              className="font-mono text-xs font-medium uppercase tracking-[0.08em] tabular-nums text-ink-muted"
+            >
               {records.length} {records.length === 1 ? 'record' : 'records'}{' '}
               found
             </p>
             {(query || kind || year) && (
-              <button className="text-link" onClick={() => setParams({})}>
+              <button
+                type="button"
+                className="action-button action-button-ghost"
+                onClick={() => setParams({})}
+              >
                 Clear filters
               </button>
             )}
           </div>
+
           {!records.length && (
-            <div className="py-8">
-              <Heading level={2}>No records match</Heading>
-              <p>
+            <div className="notice notice-info">
+              <p className="mb-1 font-mono text-xs font-semibold uppercase tracking-[0.08em]">
+                No matches
+              </p>
+              <Heading level={2} className="mb-2 text-lg md:text-xl">
+                No records match
+              </Heading>
+              <Text measure className="text-info-ink">
                 Try a different search or clear the filters. Approved budget and
                 audit documents are still awaiting verification.
-              </p>
+              </Text>
             </div>
           )}
+
           {records.length > 0 && (
             <div
               className="table-scroll"
@@ -129,8 +156,8 @@ export default function Transparency() {
             >
               <table className="records-table">
                 <caption>
-                  Available records. Amounts describe different financial
-                  measures and must not be added together.
+                  Available records · Amounts describe different financial
+                  measures and must not be added together
                 </caption>
                 <thead>
                   <tr>
@@ -144,24 +171,31 @@ export default function Transparency() {
                   {records.map(item => (
                     <tr key={item.id}>
                       <th scope="row">
-                        <span className="block text-sm text-gray-700 font-normal mb-2">
+                        <span className="mb-1.5 block font-mono text-xs font-medium uppercase tracking-[0.08em] text-ink-muted">
                           {item.kind}
                         </span>
-                        <Link to={`/transparency/${item.id}`}>
+                        <Link
+                          to={`/transparency/${item.id}`}
+                          className="text-link font-display text-base font-semibold"
+                        >
                           {item.title}
                         </Link>
                       </th>
-                      <td>{item.referenceDate}</td>
+                      <td className="text-sm tabular-nums text-ink-body">
+                        {item.referenceDate}
+                      </td>
                       <td>
-                        <span className="block font-semibold tabular-nums mb-2">
+                        <span className="mb-1 block font-display text-base font-semibold tabular-nums text-ink">
                           {formatRecordAmount(item)}
                         </span>
-                        <span className="text-sm">
+                        <span className="block text-sm text-ink-muted">
                           {item.amountType ?? 'Document; no monetary figure'}
                         </span>
                       </td>
                       <td>
-                        {item.evidence}
+                        <span className="inline-block border border-rule bg-paper-subtle px-2 py-0.5 font-mono text-xs font-medium uppercase tracking-[0.08em] text-ink-muted">
+                          {item.evidence}
+                        </span>
                         <SourceLinks ids={item.sourceIds} />
                       </td>
                     </tr>
@@ -170,29 +204,38 @@ export default function Transparency() {
               </table>
             </div>
           )}
-          <div className="grid md:grid-cols-2 gap-10 mt-12">
+        </Section>
+
+        <Section ground="paper">
+          <div className="grid gap-10 md:grid-cols-2">
             <section>
-              <Heading level={2} className="text-2xl md:text-2xl lg:text-2xl">
-                Understanding the amounts
-              </Heading>
-              <p>
+              <p className="mb-2 font-mono text-xs font-semibold uppercase tracking-[0.08em] text-ink-muted">
+                How to read figures
+              </p>
+              <Heading level={2}>Understanding the amounts</Heading>
+              <Text measure>
                 Revenue is money reported as collected. An approved budget for a
                 contract (ABC) is a procurement ceiling. A reported project cost
                 is not proof of a contract payment, disbursement, or audited
                 final cost.
-              </p>
+              </Text>
             </section>
             <section>
-              <Heading level={2} className="text-2xl md:text-2xl lg:text-2xl">
-                Project monitoring
-              </Heading>
-              <p>
+              <p className="mb-2 font-mono text-xs font-semibold uppercase tracking-[0.08em] text-ink-muted">
+                Project tracking
+              </p>
+              <Heading level={2}>Project monitoring</Heading>
+              <Text measure>
                 Open a project record for its published location, agency,
                 amount, and missing fields. Progress percentages will appear
                 only when a dated monitoring source is available.
-              </p>
-              <Link to="/map?layer=projects" className="inline-block mt-4">
+              </Text>
+              <Link
+                to="/map?layer=projects"
+                className="mt-4 inline-flex min-h-11 items-center gap-1.5 rounded-[2px] text-sm font-semibold text-brand-600 no-underline transition-colors duration-150 hover:text-brand-700 hover:underline"
+              >
                 Explore project locations
+                <ArrowRight className="size-4 shrink-0" aria-hidden="true" />
               </Link>
             </section>
           </div>

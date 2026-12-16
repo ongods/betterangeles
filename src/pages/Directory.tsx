@@ -1,9 +1,11 @@
+import { ArrowRight } from 'lucide-react';
 import { Link, useSearchParams } from 'react-router-dom';
 import Section from '../components/ui/Section';
 import { Heading } from '../components/ui/Heading';
 import { Text } from '../components/ui/Text';
 import Breadcrumbs from '../components/ui/Breadcrumbs';
 import SourceLinks from '../components/ui/SourceLinks';
+import SubNav from '../components/sections/SubNav';
 import SEO from '../components/SEO';
 import { cityData, formatNumber } from '../data/cityData';
 import {
@@ -11,6 +13,13 @@ import {
   directoryHref,
   searchDirectory,
 } from '../data/directory';
+
+const directorySubNavItems = [
+  { label: 'Overview', href: '/government' },
+  { label: 'Departments', href: '/government/departments' },
+  { label: 'Barangays', href: '/government/barangays' },
+  { label: 'City directory', href: '/directory' },
+];
 
 export default function Directory({
   barangaysOnly = false,
@@ -26,37 +35,44 @@ export default function Directory({
     sort === 'code' ? a.id.localeCompare(b.id) : a.name.localeCompare(b.name)
   );
   const types = [...new Set(directoryEntries.map(item => item.type))];
+
   const update = (key: string, value: string) => {
     const next = new URLSearchParams(params);
     if (value) next.set(key, value);
     else next.delete(key);
     setParams(next, { replace: true });
   };
+
   return (
     <>
       <SEO
-        title="City directory"
+        title={barangaysOnly ? 'Barangays' : 'City directory'}
         description="Search available Angeles City barangay, school, health-unit, and office records with their sources."
       />
       <main id="main-content" className="flex-grow">
-        <Section>
-          <Breadcrumbs className="mb-6" />
+        <SubNav label="Government sections" items={directorySubNavItems} />
+
+        <Section ground="paper" border="bottom" className="py-10 md:py-12">
+          <Breadcrumbs className="mb-4" />
           <Heading>
             {barangaysOnly ? 'The 33 barangays of Angeles' : 'City directory'}
           </Heading>
-          <Text className="max-w-3xl mb-7 text-gray-800">
+          <Text size="lead" measure className="mb-0">
             Find a barangay, school, health unit, or city office in the
             available records. Coverage is partial. Source years, missing
             addresses, and service limits are shown with each entry.
           </Text>
           {barangaysOnly && (
-            <p className="mb-6 text-gray-800">
+            <Text measure className="mt-4 mb-0 text-sm text-ink-muted">
               PSA list dated 31 July 2025, with 2024 census counts. Open a
               barangay for its PSGC code, population, and qualified official
               record.
-            </p>
+            </Text>
           )}
-          <div className="search-panel grid gap-5 md:grid-cols-[2fr_1fr] mb-7">
+        </Section>
+
+        <Section ground="tint" border="bottom">
+          <div className="search-panel mb-6 grid gap-5 md:grid-cols-[2fr_1fr]">
             <div>
               <label htmlFor="directory-query">
                 Search names, locations, or IDs
@@ -69,7 +85,7 @@ export default function Directory({
                 placeholder="Balibago, school name, or PSGC…"
               />
             </div>
-            {!barangaysOnly && (
+            {!barangaysOnly ? (
               <div>
                 <label htmlFor="directory-type">Record type</label>
                 <select
@@ -83,8 +99,7 @@ export default function Directory({
                   ))}
                 </select>
               </div>
-            )}
-            {barangaysOnly && (
+            ) : (
               <div>
                 <label htmlFor="barangay-sort">Sort by</label>
                 <select
@@ -98,8 +113,13 @@ export default function Directory({
               </div>
             )}
           </div>
-          <div className="flex gap-5 mb-4">
-            <p role="status" aria-live="polite">
+
+          <div className="mb-5 flex flex-wrap items-center justify-between gap-4">
+            <p
+              role="status"
+              aria-live="polite"
+              className="font-mono text-xs font-medium uppercase tracking-[0.08em] tabular-nums text-ink-muted"
+            >
               {entries.length} {entries.length === 1 ? 'record' : 'records'}{' '}
               found
             </p>
@@ -107,18 +127,26 @@ export default function Directory({
               <button
                 type="button"
                 onClick={() => setParams({})}
-                className="text-link"
+                className="action-button action-button-ghost"
               >
                 Clear filters
               </button>
             )}
           </div>
-          {entries.length === 0 && (
-            <Text>
-              No records match. Try another name or clear the filters.
-            </Text>
-          )}
-          {barangaysOnly ? (
+
+          {entries.length === 0 ? (
+            <div className="notice notice-info">
+              <p className="mb-1 font-mono text-xs font-semibold uppercase tracking-[0.08em]">
+                No matches
+              </p>
+              <Heading level={2} className="mb-2 text-lg md:text-xl">
+                No records match
+              </Heading>
+              <Text measure className="text-info-ink">
+                Try another name, PSGC code, or clear the filters.
+              </Text>
+            </div>
+          ) : barangaysOnly ? (
             <>
               <div
                 className="table-scroll"
@@ -141,10 +169,17 @@ export default function Directory({
                     {entries.map(item => (
                       <tr key={item.id}>
                         <th scope="row">
-                          <Link to={directoryHref(item)}>{item.name}</Link>
+                          <Link
+                            to={directoryHref(item)}
+                            className="text-link font-display text-base font-semibold"
+                          >
+                            {item.name}
+                          </Link>
                         </th>
-                        <td className="tabular-nums">{item.id}</td>
-                        <td className="tabular-nums">
+                        <td className="font-mono text-sm tabular-nums text-ink-body">
+                          {item.id}
+                        </td>
+                        <td className="font-display font-semibold tabular-nums text-ink">
                           {formatNumber(
                             cityData.barangays.find(
                               record => record.id === item.id
@@ -159,20 +194,30 @@ export default function Directory({
               <SourceLinks ids={cityData.profile.sourceIds} />
             </>
           ) : (
-            <div className="divide-y divide-gray-200">
+            <div className="divide-y divide-rule border border-rule bg-paper">
               {entries.map(item => (
                 <article
                   key={`${item.type}-${item.id}`}
-                  className="py-5 max-w-4xl"
+                  className="px-5 py-5 sm:px-6"
                 >
-                  <p className="text-sm text-gray-700 mb-1">{item.type}</p>
-                  <Heading
-                    level={2}
-                    className="text-xl md:text-xl lg:text-xl mb-2"
-                  >
-                    <Link to={directoryHref(item)}>{item.name}</Link>
+                  <p className="mb-1.5 font-mono text-xs font-medium uppercase tracking-[0.08em] text-ink-muted">
+                    {item.type}
+                  </p>
+                  <Heading level={2} className="mb-2 text-lg md:text-xl">
+                    <Link
+                      to={directoryHref(item)}
+                      className="text-link inline-flex items-center gap-2"
+                    >
+                      <span>{item.name}</span>
+                      <ArrowRight
+                        className="size-4 shrink-0"
+                        aria-hidden="true"
+                      />
+                    </Link>
                   </Heading>
-                  <Text className="text-gray-800">{item.details}</Text>
+                  <Text measure className="text-sm text-ink-body">
+                    {item.details}
+                  </Text>
                   <SourceLinks ids={item.sourceIds} />
                 </article>
               ))}

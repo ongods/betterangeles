@@ -453,30 +453,35 @@
     @apply bg-paper-subtle;
   }
   .table-scroll {
-    @apply overflow-x-auto;
+    @apply overflow-x-auto rounded-none border border-rule bg-paper;
   }
   .records-table {
-    @apply w-full border-collapse text-left text-base;
+    @apply w-full border-collapse text-left text-base tabular-nums;
     min-width: 44rem;
   }
   .records-table caption {
-    @apply pb-4 text-left text-sm text-ink-muted;
+    @apply border-b border-rule bg-paper-subtle px-4 py-3 text-left font-mono text-xs font-medium uppercase tracking-[0.08em] text-ink-muted;
   }
   .records-table th,
   .records-table td {
-    @apply border-b border-rule px-4 py-5 align-top;
+    @apply border-b border-rule px-4 py-4 align-top text-ink-body;
   }
   .records-table thead th {
-    @apply bg-paper-subtle text-sm text-ink-muted;
+    @apply border-b border-rule-strong bg-paper-subtle py-3 font-mono text-xs font-semibold uppercase tracking-[0.08em] text-ink;
   }
   .records-table th[scope='row'] {
+    @apply font-normal text-ink;
     width: 30%;
   }
   .records-table td {
     max-width: 19rem;
   }
+  .records-table tbody tr:last-child th,
+  .records-table tbody tr:last-child td {
+    @apply border-b-0;
+  }
   .records-table tbody tr:hover {
-    @apply bg-brand-50;
+    @apply bg-brand-50/40;
   }
   .map-layout {
     @apply grid gap-7 lg:grid-cols-[19rem_minmax(0,1fr)];
