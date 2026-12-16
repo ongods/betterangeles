@@ -8,6 +8,8 @@ Use the Angeles City renewal checklist and the published BPLD/BOSS assessment pr
 
 Apply through [Angeles City eBPLS](https://cityofangeles.ph/bpls/), linked from the [official city homepage](https://angelescity.gov.ph/). BPLD/BOSS remains the responsible office.
 
+The [eBPLS portal](https://cityofangeles.ph/bpls/#services), checked December 16, 2026, lists new business applications, permit renewals, and application tracking. Its advisory says the system currently supports **LANDBANK account payments only**, with other channels planned. BPLD is at the 1st floor of City Hall, Pulung Maragul, and the portal publishes bpldangeles@yahoo.com for inquiries.
+
 The August charter placed BPLD on the ground floor of City Hall. Its Monday–Friday hours have not been reconfirmed; check the [current city announcements](https://angelescity.gov.ph/news/) for the compressed workweek and holiday arrangements before visiting.
 
 ## Renewal requirements

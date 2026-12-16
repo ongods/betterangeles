@@ -110,6 +110,22 @@ export const serviceMetadata: Record<string, ServiceMetadata> = {
     },
     synonyms: ['health ID', 'healthcard', 'sanitary ID', 'EHS', 'appointment'],
   },
+  'health-services/follow-food-safety-and-health-certificate-rules-for-establishments':
+    {
+      access: ['walk-in'],
+      office: 'City Health Office / Environmental Health Services',
+      audiences: ['Businesses'],
+      synonyms: [
+        'sanitation code',
+        'food handler',
+        'PPE',
+        'health certificate',
+        'sanitary permit',
+        'Ordinance 326',
+        'restaurant',
+        'food safety',
+      ],
+    },
   'civil-documents/request-certified-civil-registry-documents': {
     access: ['walk-in'],
     office: 'City Civil Registry Office',

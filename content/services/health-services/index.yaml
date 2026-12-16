@@ -14,3 +14,6 @@ pages:
   - name: 'Apply for worker health certificate cards'
     slug: 'apply-for-worker-health-certificate-cards'
     description: 'Prepare requirements for white, green, or pink health cards for workers in Angeles City.'
+  - name: 'Follow food-safety and health certificate rules for establishments'
+    slug: 'follow-food-safety-and-health-certificate-rules-for-establishments'
+    description: "What Angeles City's Environmental Health Services (EHS) advisories and the Sanitation Code require of food establishments and employers."

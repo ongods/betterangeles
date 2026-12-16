@@ -24,6 +24,16 @@ requirement after delivery, subject to the applicable health rules. Confirm the
 administrative requirements with EHS; this summary does not advise which medical
 test an individual should have.
 
+### Appointment locations and contacts
+
+The portal, checked December 16, 2026, lists these sites:
+
+- **EHS main office:** 3rd floor, City Hall Building, Brgy. Pulung Maragul. Monday–Friday, 8:00 a.m.–7:00 p.m., except holidays.
+- **SM City Clark:** Level 2, Cinema 5. Monday–Friday, 10:00 a.m.–6:00 p.m., listed for February 16 to April 30, 2026. Confirm whether this site is still open.
+- **Robinsons Place Balibago:** operating hours "to be announced".
+
+Sanitation office: 045-322-4483 locals 3025 and 3023 (ICTD portal support: (045) 322-3344, ictd@angelescity.gov.ph). Employers can also read the [food-safety and health certificate rules for establishments](/services/health-services/follow-food-safety-and-health-certificate-rules-for-establishments). The city's main site is [angelescity.gov.ph](https://angelescity.gov.ph/).
+
 Read the [Health ID application form](https://www.cityofangeles.ph/healthcard/documents/health-id-application-form)
 and the portal's category-specific advisories before booking. Additional
 requirements depend on the worker category. Current fees and turnaround are not

@@ -8,6 +8,8 @@ Prepare a new business permit application for the Angeles City Business Permit a
 
 Apply through [Angeles City eBPLS](https://cityofangeles.ph/bpls/), linked from the [official city homepage](https://angelescity.gov.ph/). The Business Permit and Licensing Division (BPLD) handles the application through the Business One-Stop Shop (BOSS).
 
+The [eBPLS portal](https://cityofangeles.ph/bpls/#services), checked December 16, 2026, lists new business applications, permit renewals, and application tracking. Its advisory says the system currently supports **LANDBANK account payments only**, with other channels planned. BPLD is at the 1st floor of City Hall, Pulung Maragul, and the portal publishes bpldangeles@yahoo.com for inquiries.
+
 The August charter listed BPLD on the ground floor of City Hall. Its Monday–Friday hours have not been reconfirmed: the city now publishes a compressed workweek advisory. Check the [current city announcements](https://angelescity.gov.ph/news/) before an in-person visit.
 
 ## New business requirements
