@@ -8,6 +8,17 @@ import { defineConfig, globalIgnores } from 'eslint/config';
 export default defineConfig([
   globalIgnores(['dist/**', 'coverage/**', 'content/reference/**']),
   {
+    // File-size ceiling from .agents/skills/refactor-structure. Document any
+    // exception with an eslint-disable directive that states the reason.
+    files: ['**/*.{js,mjs,ts,tsx}'],
+    rules: {
+      'max-lines': [
+        'error',
+        { max: 500, skipBlankLines: true, skipComments: true },
+      ],
+    },
+  },
+  {
     files: ['**/*.{js,mjs}'],
     extends: [js.configs.recommended],
     languageOptions: {
