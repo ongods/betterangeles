@@ -1,11 +1,13 @@
 import { useMemo, useState } from 'react';
+import { ExternalLink } from 'lucide-react';
 import { Link, useSearchParams } from 'react-router-dom';
-import Section from '../components/ui/Section';
-import { Heading } from '../components/ui/Heading';
+import SEO from '../components/SEO';
 import Breadcrumbs from '../components/ui/Breadcrumbs';
 import CityMap from '../components/ui/CityMap';
+import { Heading } from '../components/ui/Heading';
+import Section from '../components/ui/Section';
 import SourceLinks from '../components/ui/SourceLinks';
-import SEO from '../components/SEO';
+import { Text } from '../components/ui/Text';
 import {
   directionsUrl,
   distanceKm,
@@ -14,6 +16,8 @@ import {
   searchMapPlaces,
   validatedCoordinates,
 } from '../data/map';
+
+const layerLabelById = new Map<string, string>(mapLayers);
 
 export default function InteractiveMap() {
   const [params, setParams] = useSearchParams();
@@ -27,6 +31,7 @@ export default function InteractiveMap() {
   } | null>(null);
   const [latitude, setLatitude] = useState('');
   const [longitude, setLongitude] = useState('');
+
   const entries = useMemo(
     () => searchMapPlaces(params.get('q') ?? '', params.getAll('layer')),
     [params]
@@ -48,13 +53,15 @@ export default function InteractiveMap() {
         return first - second;
       })
     : entries;
+
   const updateQuery = (value: string) => {
     const next = new URLSearchParams(params);
     if (value) next.set('q', value);
     else next.delete('q');
     setParams(next, { replace: true });
   };
-  const toggle = (id: string) => {
+
+  const toggleLayer = (id: string) => {
     const next = new URLSearchParams(params);
     next.delete('layer');
     (layers.includes(id)
@@ -63,6 +70,7 @@ export default function InteractiveMap() {
     ).forEach(value => next.append('layer', value));
     setParams(next, { replace: true });
   };
+
   const useLocation = () => {
     if (!navigator.geolocation) {
       setLocationStatus(
@@ -88,23 +96,50 @@ export default function InteractiveMap() {
       { timeout: 10000, maximumAge: 60000 }
     );
   };
+
+  const handleManualLocation = (event: React.FormEvent<HTMLFormElement>) => {
+    event.preventDefault();
+    const lat = Number(latitude);
+    const lng = Number(longitude);
+    if (
+      !latitude.trim() ||
+      !longitude.trim() ||
+      !Number.isFinite(lat) ||
+      !Number.isFinite(lng) ||
+      Math.abs(lat) > 90 ||
+      Math.abs(lng) > 180
+    ) {
+      setLocationStatus(
+        'Enter a latitude from −90 to 90 and longitude from −180 to 180.'
+      );
+      return;
+    }
+    setOrigin({ latitude: lat, longitude: lng });
+    setLocationStatus(
+      'Manual location set. No distances are estimated for unverified places.'
+    );
+  };
+
   return (
     <>
       <SEO
         title="Interactive map"
         description="Browse Angeles City street context and sourced place records, with clear map-layer availability."
       />
-      <main id="main-content">
-        <Section>
+      <main id="main-content" className="flex-grow">
+        <Section ground="tint" border="bottom" className="py-10 md:py-14">
           <Breadcrumbs className="mb-6" />
-          <Heading>Explore Angeles</Heading>
-          <p className="max-w-3xl mb-7 text-gray-800">
+          <Heading level={1}>Explore Angeles</Heading>
+          <Text size="lead" measure>
             Find places in the available city records. The street map provides
             context; locations still need checking before we can place facility
             markers or give directions.
-          </p>
+          </Text>
+        </Section>
+
+        <Section ground="paper">
           <div className="map-layout">
-            <aside className="min-w-0">
+            <aside className="min-w-0" aria-label="Filter place records">
               <div className="search-panel">
                 <label htmlFor="map-search">Search locations</label>
                 <input
@@ -114,9 +149,11 @@ export default function InteractiveMap() {
                   onChange={event => updateQuery(event.target.value)}
                   placeholder="School, office, or heritage place"
                 />
-                <fieldset className="mt-6">
-                  <legend className="font-semibold mb-3">Map layers</legend>
-                  <p className="text-sm text-gray-700 mb-4">
+                <fieldset className="mt-6 border-t border-rule pt-5">
+                  <legend className="font-mono text-xs font-semibold uppercase tracking-[0.08em] text-ink">
+                    Map layers
+                  </legend>
+                  <p className="mb-4 mt-2 text-sm leading-normal text-ink-muted">
                     Select layers to filter the place list. Geographic data is
                     pending for every layer.
                   </p>
@@ -126,15 +163,18 @@ export default function InteractiveMap() {
                         place => place.layer === id
                       ).length;
                       return (
-                        <label key={id} className="layer-option">
+                        <label
+                          key={id}
+                          className="layer-option min-h-11 cursor-pointer items-start rounded-[2px] border border-control-border bg-paper px-3 py-2.5 text-ink transition-colors duration-150 hover:border-ink has-[input:checked]:border-brand-600 has-[input:checked]:bg-brand-50/40"
+                        >
                           <input
                             type="checkbox"
                             checked={layers.includes(id)}
-                            onChange={() => toggle(id)}
+                            onChange={() => toggleLayer(id)}
                           />
-                          <span>
+                          <span className="min-w-0 font-medium text-ink">
                             {label}
-                            <small>
+                            <small className="mt-0.5 tabular-nums">
                               {count
                                 ? `${count} text records · map data pending`
                                 : 'Data pending'}
@@ -147,7 +187,8 @@ export default function InteractiveMap() {
                 </fieldset>
                 {(query || layers.length > 0) && (
                   <button
-                    className="text-link mt-4"
+                    type="button"
+                    className="action-button action-button-ghost mt-5 w-full"
                     onClick={() => setParams({})}
                   >
                     Clear filters
@@ -155,64 +196,59 @@ export default function InteractiveMap() {
                 )}
               </div>
             </aside>
+
             <div className="min-w-0">
-              <div className="flex flex-wrap gap-5 items-center justify-between mb-4">
-                <p role="status">
+              <div className="mb-4 flex flex-wrap items-center justify-between gap-4 border-b border-rule pb-4">
+                <p
+                  role="status"
+                  aria-live="polite"
+                  className="font-mono text-xs font-medium uppercase tracking-[0.08em] text-ink-muted tabular-nums"
+                >
                   {entries.length} place records · {verified.length} verified
                   map positions
                 </p>
                 <button
-                  className="text-link"
+                  type="button"
+                  className="action-button action-button-ghost"
                   onClick={() => setShowMap(!showMap)}
                 >
                   {showMap ? 'Use list only' : 'Show map'}
                 </button>
               </div>
+
               {showMap && <CityMap places={verified} />}
-              <div className="notice my-6">
-                <p>
+
+              <div className="notice notice-caution my-6">
+                <p className="mb-1.5 font-mono text-xs font-semibold uppercase tracking-[0.08em]">
+                  Data availability
+                </p>
+                <Text size="sm" measure className="text-caution-ink">
                   No verified jeepney paths, hazard areas, road closures, or
                   emergency facility positions are available. This map cannot
                   assess safe routes or dispatch assistance.
-                </p>
+                </Text>
               </div>
-              <details className="border-b border-gray-200 pb-5 mb-6">
-                <summary className="font-semibold cursor-pointer">
+
+              <details className="my-6 rounded-none border border-rule bg-paper p-5 sm:p-6">
+                <summary className="flex min-h-11 cursor-pointer items-center justify-between gap-3 font-display text-lg font-semibold text-ink">
                   Find nearby services
                 </summary>
-                <p className="my-3">
+                <Text size="sm" measure className="mb-4 mt-2 text-ink-muted">
                   Distance sorting becomes available as facility positions are
                   verified. Your location stays in this page for this visit.
-                </p>
-                <button className="action-button" onClick={useLocation}>
+                </Text>
+                <button
+                  type="button"
+                  className="action-button"
+                  onClick={useLocation}
+                >
                   Use my location
                 </button>
                 <form
                   className="search-panel mt-4"
-                  onSubmit={event => {
-                    event.preventDefault();
-                    const lat = Number(latitude);
-                    const lng = Number(longitude);
-                    if (
-                      !latitude.trim() ||
-                      !longitude.trim() ||
-                      !Number.isFinite(lat) ||
-                      !Number.isFinite(lng) ||
-                      Math.abs(lat) > 90 ||
-                      Math.abs(lng) > 180
-                    ) {
-                      setLocationStatus(
-                        'Enter a latitude from −90 to 90 and longitude from −180 to 180.'
-                      );
-                      return;
-                    }
-                    setOrigin({ latitude: lat, longitude: lng });
-                    setLocationStatus(
-                      'Manual location set. No distances are estimated for unverified places.'
-                    );
-                  }}
+                  onSubmit={handleManualLocation}
                 >
-                  <div className="grid sm:grid-cols-2 gap-4">
+                  <div className="grid gap-4 sm:grid-cols-2">
                     <div>
                       <label htmlFor="latitude">Latitude</label>
                       <input
@@ -234,76 +270,118 @@ export default function InteractiveMap() {
                       />
                     </div>
                   </div>
-                  <button className="text-link mt-4">
+                  <button
+                    type="submit"
+                    className="action-button action-button-ghost mt-4"
+                  >
                     Set manual location
                   </button>
                 </form>
-                <p role="status" className="mt-3">
-                  {locationStatus}
-                </p>
+                {locationStatus && (
+                  <p
+                    role="status"
+                    aria-live="polite"
+                    className="mt-3 text-sm font-medium text-ink"
+                  >
+                    {locationStatus}
+                  </p>
+                )}
               </details>
-              <Heading level={2} className="text-2xl md:text-2xl lg:text-2xl">
-                Places and published locations
-              </Heading>
-              {entries.length === 0 && (
-                <p className="py-6">
-                  No place records match. Clear the filters or choose a layer
-                  with text records. Missing data does not mean a facility or
-                  route does not exist.
+
+              <div className="mb-4 mt-8">
+                <p className="mb-1.5 font-mono text-xs font-medium uppercase tracking-[0.08em] text-ink-muted">
+                  Place records
                 </p>
-              )}
-              <div
-                className="map-results"
-                tabIndex={0}
-                role="region"
-                aria-label="Searchable place list"
-              >
-                {sorted.map(item => {
-                  const directions = directionsUrl(item.coordinates);
-                  return (
-                    <article
-                      key={item.id}
-                      className="py-5 border-b border-gray-200"
-                    >
-                      <Heading
-                        level={3}
-                        className="text-xl md:text-xl lg:text-xl"
-                      >
-                        <Link to={item.href}>{item.name}</Link>
-                      </Heading>
-                      <p>{item.details}</p>
-                      <p className="mt-3 text-sm text-gray-700">
-                        {directions
-                          ? 'Position checked against the cited location source.'
-                          : 'Position not verified · directions pending'}
-                      </p>
-                      {directions && (
-                        <a href={directions}>Get directions in Google Maps</a>
-                      )}
-                      {origin && validatedCoordinates(item.coordinates) && (
-                        <p>
-                          {distanceKm(origin, item.coordinates).toFixed(1)} km
-                          straight-line distance; travel distance may differ.
-                        </p>
-                      )}
-                      <SourceLinks ids={item.sourceIds} />
-                    </article>
-                  );
-                })}
-              </div>
-              <section className="mt-8">
-                <Heading level={2} className="text-2xl md:text-2xl lg:text-2xl">
-                  Report a location concern
+                <Heading level={2} className="mb-0">
+                  Places and published locations
                 </Heading>
-                <p>
-                  A city reporting destination has not been confirmed.{' '}
-                  <Link to="/contact">Contact & Help</Link> links to official
-                  systems and explains how to report an information correction
-                  to BetterAngeles. This site does not submit city reports.
-                </p>
-              </section>
+              </div>
+
+              {entries.length === 0 ? (
+                <div className="notice notice-info mt-4" role="status">
+                  <Text size="sm" measure className="text-info-ink">
+                    No place records match. Clear the filters or choose a layer
+                    with text records. Missing data does not mean a facility or
+                    route does not exist.
+                  </Text>
+                </div>
+              ) : (
+                <div
+                  className="map-results"
+                  tabIndex={0}
+                  role="region"
+                  aria-label="Searchable place list"
+                >
+                  {sorted.map(item => {
+                    const directions = directionsUrl(item.coordinates);
+                    const layerLabel =
+                      layerLabelById.get(item.layer) ?? item.layer;
+                    return (
+                      <article key={item.id} className="py-5">
+                        <p className="mb-1.5 font-mono text-xs font-medium uppercase tracking-[0.08em] text-ink-muted">
+                          {layerLabel}
+                        </p>
+                        <Heading level={3} className="mb-2">
+                          <Link
+                            to={item.href}
+                            className="text-ink no-underline transition-colors duration-150 hover:text-brand-600 hover:underline"
+                          >
+                            {item.name}
+                          </Link>
+                        </Heading>
+                        <Text size="sm" measure>
+                          {item.details}
+                        </Text>
+                        <p className="mt-3 font-mono text-xs font-medium uppercase tracking-[0.08em] text-ink-muted">
+                          {directions
+                            ? 'Position checked against the cited location source'
+                            : 'Position not verified · directions pending'}
+                        </p>
+                        {directions && (
+                          <p className="mt-2">
+                            <a
+                              href={directions}
+                              target="_blank"
+                              rel="noopener noreferrer"
+                              className="text-link inline-flex items-baseline gap-1 text-sm font-semibold"
+                            >
+                              Get directions in Google Maps
+                              <ExternalLink
+                                className="inline size-3.5 shrink-0 self-center"
+                                aria-hidden="true"
+                              />
+                            </a>
+                          </p>
+                        )}
+                        {origin && validatedCoordinates(item.coordinates) && (
+                          <p className="mt-2 text-sm text-ink-body tabular-nums">
+                            {distanceKm(origin, item.coordinates).toFixed(1)} km
+                            straight-line distance; travel distance may differ.
+                          </p>
+                        )}
+                        <SourceLinks ids={item.sourceIds} />
+                      </article>
+                    );
+                  })}
+                </div>
+              )}
             </div>
           </div>
+        </Section>
+
+        <Section ground="tint" border="top">
+          <p className="mb-1.5 font-mono text-xs font-medium uppercase tracking-[0.08em] text-ink-muted">
+            Corrections &amp; feedback
+          </p>
+          <Heading level={2}>Report a location concern</Heading>
+          <Text measure>
+            A city reporting destination has not been confirmed.{' '}
+            <Link to="/contact" className="text-link font-medium">
+              Contact &amp; Help
+            </Link>{' '}
+            links to official systems and explains how to report an information
+            correction to BetterAngeles. This site does not submit city reports.
+          </Text>
         </Section>
       </main>
     </>

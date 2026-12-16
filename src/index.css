@@ -484,10 +484,10 @@
     @apply bg-brand-50/40;
   }
   .map-layout {
-    @apply grid gap-7 lg:grid-cols-[19rem_minmax(0,1fr)];
+    @apply grid items-start gap-8 lg:grid-cols-[20rem_minmax(0,1fr)] lg:gap-10;
   }
   .layer-list {
-    @apply grid gap-3 sm:grid-cols-2 lg:grid-cols-1;
+    @apply grid gap-2 sm:grid-cols-2 lg:grid-cols-1;
   }
   .search-panel .layer-option {
     @apply mb-0 flex gap-3 text-sm font-normal;
@@ -499,9 +499,7 @@
     @apply block text-sm font-normal text-ink-muted;
   }
   .map-results {
-    max-height: 42rem;
-    overflow-y: auto;
-    padding-right: 1rem;
+    @apply max-h-[42rem] divide-y divide-rule overflow-y-auto border-y border-rule pr-2;
   }
   .quiz-panel {
     @apply rounded-none border border-rule bg-paper p-6 sm:p-8;
