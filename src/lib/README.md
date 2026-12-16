@@ -68,5 +68,4 @@ Each theme can customize the following elements:
 
 - `typographyThemes.ts`: Theme definitions and utilities
 - `markdownComponents.tsx`: ReactMarkdown component mapping
-- `ThemeSelector.tsx`: UI component for theme switching
 - `markdownLoader.ts`: Markdown content loading utilities

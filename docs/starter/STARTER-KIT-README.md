@@ -208,22 +208,14 @@ Brief description of the service.
 
 ### Adding New Languages
 
-1. **Add language to configuration**
-   Edit `src/i18n/languages.ts`:
-
-   ```typescript
-   export const LANGUAGES: Record<LanguageType, LanguageInfo> = {
-     en: { code: 'en', name: 'English', nativeName: 'English' },
-     your_lang: {
-       code: 'your_lang',
-       name: 'Your Language',
-       nativeName: 'Native Name',
-     },
-   };
-   ```
+1. **Register the language**
+   - Add its code to `LanguageType` in `src/types/index.ts` if it is not
+     already listed.
+   - Add the code to `supportedLngs` in `src/i18n.ts`.
 
 2. **Create translation files**
-   - Copy `src/i18n/locales/en.json` to `src/i18n/locales/your_lang.json`
+   - Copy `public/locales/en/common.json` to
+     `public/locales/your_lang/common.json`
    - Translate all text content
 
 3. **Update content files**
@@ -297,7 +289,7 @@ src/
 │   ├── content/        # Markdown content files
 │   └── *.yaml          # Configuration files
 ├── hooks/              # Custom React hooks
-├── i18n/               # Internationalization
+├── i18n.ts             # i18next setup (translations: public/locales)
 ├── lib/                # Utility functions
 ├── pages/              # Page components
 └── types/              # TypeScript type definitions

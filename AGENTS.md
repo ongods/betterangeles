@@ -135,7 +135,8 @@ Example: `{MAYOR}` in the markdown is replaced with the `MAYOR` value from `exec
 - i18next with `HttpBackend` loads translation files from `public/locales/{lang}/common.json`
 - Language detection order: `localStorage` → `navigator` → `htmlTag`
 - Fallback language: `en`
-- Supported languages are defined in `src/types/index.ts` (`LanguageType`)
+- Language codes are listed in `src/types/index.ts` (`LanguageType`); the
+  languages actually loaded are `supportedLngs` in `src/i18n.ts`
 - Currently only `public/locales/en/common.json` exists
 
 ### Environment Variables
@@ -152,7 +153,7 @@ page, and follow it instead of ad-hoc styling.
 
 - Reusable primitives live in `src/components/ui/`: `Section`, `Heading`,
   `Text`, `Breadcrumbs`, `ScrollToTop`, `SourceLinks`, `ServiceSearchForm`,
-  `CityMap`, and `ThemeSelector`. Kapwa components (for example
+  and `CityMap`. Kapwa components (for example
   `@bettergov/kapwa/card`) supply cards. Use these instead of raw HTML elements.
 - Use semantic tokens from Section 3; no raw hex colors or legacy Tailwind blue,
   `rounded-xl`, or pill classes in components. The design system is a baseline

@@ -177,7 +177,7 @@ src/
 │   ├── layout/         # Layout components (Navbar, Footer)
 │   └── ui/             # Basic UI components
 ├── data/               # YAML configuration (services.yaml, government.yaml)
-├── i18n/               # Internationalization
+├── i18n.ts             # i18next setup (translations: public/locales)
 ├── lib/                # Utility functions (markdownLoader, yamlLoader)
 ├── pages/              # Page components (Home, Services, Government, Document)
 └── types/              # TypeScript type definitions

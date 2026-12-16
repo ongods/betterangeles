@@ -72,7 +72,7 @@ betterlocalgov/
 │   │   ├── government.yaml            # Government configuration
 │   │   ├── services.yaml              # Services configuration
 │   │   └── navigation.ts              # Navigation configuration
-│   ├── i18n/                          # Internationalization
+│   ├── i18n.ts                        # i18next setup
 │   └── ...                           # Other source files
 └── package.json                       # Updated with setup script
 ```
