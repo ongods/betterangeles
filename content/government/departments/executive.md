@@ -18,7 +18,7 @@ See the [City Council roster](/government/departments/legislative) for the publi
 
 ## Visits and announcements
 
-Check the [City Hall schedule advisory](/government/departments/office-schedules) before visiting and [official city news](https://angelescity.gov.ph/news/) for dated announcements. The reviewed contact page contains template addresses and example email accounts; it does not establish contact details for the Mayor's Office.
+Check the [City Hall schedule advisory](/government/departments/office-schedules) before visiting and [official city news](https://angelescity.gov.ph/) for dated announcements. The reviewed contact page contains template addresses and example email accounts; it does not establish contact details for the Mayor's Office.
 
 ## Sources
 

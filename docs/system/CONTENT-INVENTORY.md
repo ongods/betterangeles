@@ -72,3 +72,23 @@ the captured Google Doc snapshot hash. The existing source manifest is unchanged
 | housing-land-use            | [Apply for an occupancy permit](../../content/services/housing-land-use/apply-for-occupancy-permit.md)                                                                                        | publish with dated source limits |
 | housing-land-use            | [Request an annual inspection certificate](../../content/services/housing-land-use/request-annual-building-inspection-certificate.md)                                                         | publish with dated source limits |
 | housing-land-use            | [Request an electrical inspection certificate](../../content/services/housing-land-use/request-electrical-inspection-certificate.md)                                                          | publish with dated source limits |
+
+## Known limitation: retired official-site pages
+
+Checked 16 December 2026. The official site (angelescity.gov.ph) now serves
+only its home page; its former WordPress and legacy page routes return 404
+or redirect to the home page. The 404 routes include `/news/`,
+`/citizens-charter/`, `/city-council/`, `/city-profile/`, `/contact/`, the
+per-barangay pages, `/business`, `/citizen_charter`, and old `view_news`
+article links.
+
+- **Reason:** the guides cite these pages as dated evidence (for example
+  "retrieved October 15, 2026"). Rewriting the URLs would misstate what was
+  reviewed, so source citations and the saved PDF copies keep their original
+  links.
+- **Impact:** a resident following an older "source page" link reaches a 404.
+  Pointers that tell residents where to find current news or events now go to
+  the working home page, which lists news and an events calendar.
+- **Resolution:** when the city restores or relocates these pages, update the
+  source records in `content/site/city.json` and the guides' source lines, and
+  keep the saved PDFs as the evidence copy.

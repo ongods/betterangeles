@@ -10,7 +10,7 @@ Apply through [Angeles City eBPLS](https://cityofangeles.ph/bpls/), linked from 
 
 The [eBPLS portal](https://cityofangeles.ph/bpls/#services), checked December 16, 2026, lists new business applications, permit renewals, and application tracking. Its advisory says the system currently supports **LANDBANK account payments only**, with other channels planned. BPLD is at the 1st floor of City Hall, Pulung Maragul, and the portal publishes bpldangeles@yahoo.com for inquiries.
 
-The August charter listed BPLD on the ground floor of City Hall. Its Monday–Friday hours have not been reconfirmed: the city now publishes a compressed workweek advisory. Check the [current city announcements](https://angelescity.gov.ph/news/) before an in-person visit.
+The August charter listed BPLD on the ground floor of City Hall. Its Monday–Friday hours have not been reconfirmed: the city now publishes a compressed workweek advisory. Check the [current city announcements](https://angelescity.gov.ph/) before an in-person visit.
 
 ## New business requirements
 
@@ -49,6 +49,8 @@ The August walk-in charter estimated **two days** for new applications subject t
 Related services: [business zoning clearance](/services/business/request-business-zoning-compliance), [sanitary permits](/services/business/apply-for-sanitary-permit), and [building permits](/services/housing-land-use/request-zoning-land-use-or-building-permits).
 
 ## Sources
+
+- Former official site pages cited in the November 2026 review: [city news page](https://angelescity.gov.ph/news/). It returned 404 on December 16, 2026; see the [city homepage](https://angelescity.gov.ph/) for current announcements.
 
 - Current eBPLS charter: [saved PDF](/documents/angeles-updates-2026-10-15/eBPLS-Citizen-Charter.pdf) · [official PDF](https://angelescity.gov.ph/wp-content/uploads/2026/10/eBPLS-Citizen-Charter.pdf) · [source page](https://angelescity.gov.ph/citizens-charter/), retrieved October 15, 2026.
 - Current revision 33 form: [saved PDF](/documents/angeles-updates-2026-10-15/BPLD-ABP-001-Rev-33.pdf) · [official PDF](https://angelescity.gov.ph/wp-content/uploads/2026/10/BPLD-ABP-001-Rev-33.pdf), retrieved October 15, 2026.

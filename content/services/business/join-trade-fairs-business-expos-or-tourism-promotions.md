@@ -4,7 +4,7 @@ Find official Angeles tourism references and the permit guides relevant to local
 
 ## Event participation
 
-Check the [Angeles City Tourism Office](https://tourism.angelescity.gov.ph/), [city events calendar](https://angelescity.gov.ph/events/), and [city announcements](https://angelescity.gov.ph/news/) for current participation calls. Ask the organizer about event dates, eligibility, stall or booth availability, charges, and required documents. The reviewed sources do not publish an open trade-fair application, booth-fee schedule, or subsidy program.
+Check the [Angeles City Tourism Office](https://tourism.angelescity.gov.ph/), [city events calendar](https://angelescity.gov.ph/), and [city announcements](https://angelescity.gov.ph/) for current participation calls. Ask the organizer about event dates, eligibility, stall or booth availability, charges, and required documents. The reviewed sources do not publish an open trade-fair application, booth-fee schedule, or subsidy program.
 
 ## Events listed on October 15, 2026
 
@@ -36,4 +36,8 @@ The city [announces local participation in Manila FAME 2026](https://angelescity
 
 [Angeles City Tourism Office — Tourist spots](https://tourism.angelescity.gov.ph/tourist-spot/), retrieved August 9, 2026.
 
-[Angeles City events calendar](https://angelescity.gov.ph/events/) and the event pages linked above, retrieved October 15, 2026.
+[Angeles City events calendar](https://angelescity.gov.ph/) and the event pages linked above, retrieved October 15, 2026.
+
+## Sources
+
+- Former official site pages cited in the November 2026 review: [city news page](https://angelescity.gov.ph/news/) · [city events page](https://angelescity.gov.ph/events/). They returned 404 on December 16, 2026; see the [city homepage](https://angelescity.gov.ph/) for current announcements.

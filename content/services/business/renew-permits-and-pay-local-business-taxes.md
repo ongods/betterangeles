@@ -10,7 +10,7 @@ Apply through [Angeles City eBPLS](https://cityofangeles.ph/bpls/), linked from 
 
 The [eBPLS portal](https://cityofangeles.ph/bpls/#services), checked December 16, 2026, lists new business applications, permit renewals, and application tracking. Its advisory says the system currently supports **LANDBANK account payments only**, with other channels planned. BPLD is at the 1st floor of City Hall, Pulung Maragul, and the portal publishes bpldangeles@yahoo.com for inquiries.
 
-The August charter placed BPLD on the ground floor of City Hall. Its Monday–Friday hours have not been reconfirmed; check the [current city announcements](https://angelescity.gov.ph/news/) for the compressed workweek and holiday arrangements before visiting.
+The August charter placed BPLD on the ground floor of City Hall. Its Monday–Friday hours have not been reconfirmed; check the [current city announcements](https://angelescity.gov.ph/) for the compressed workweek and holiday arrangements before visiting.
 
 ## Renewal requirements
 
@@ -44,6 +44,8 @@ The August walk-in charter estimated **one day** for renewal without inspection;
 Download the [business permit form](/services/business/download-business-permit-application-form). For a separate property-tax transaction, see [real property tax payment](/services/taxes-fees/pay-real-property-tax).
 
 ## Sources
+
+- Former official site pages cited in the November 2026 review: [city news page](https://angelescity.gov.ph/news/). It returned 404 on December 16, 2026; see the [city homepage](https://angelescity.gov.ph/) for current announcements.
 
 - Current eBPLS charter: [saved PDF](/documents/angeles-updates-2026-10-15/eBPLS-Citizen-Charter.pdf) · [official PDF](https://angelescity.gov.ph/wp-content/uploads/2026/10/eBPLS-Citizen-Charter.pdf) · [source page](https://angelescity.gov.ph/citizens-charter/), retrieved October 15, 2026.
 - Current revision 33 form: [saved PDF](/documents/angeles-updates-2026-10-15/BPLD-ABP-001-Rev-33.pdf) · [official PDF](https://angelescity.gov.ph/wp-content/uploads/2026/10/BPLD-ABP-001-Rev-33.pdf), retrieved October 15, 2026.

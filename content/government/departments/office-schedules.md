@@ -10,7 +10,7 @@ The announcement does not specify clock-in, opening, or closing times. Confirm t
 
 Some service pages retain Monday–Friday hours printed in the August 2026 charter copies. Those are historical source details. This newer advisory should be checked when planning a city government transaction.
 
-For dates after this advisory's October 19–22 period, consult the [latest city announcements](https://angelescity.gov.ph/news/) for the applicable hours and holiday arrangements.
+For dates after this advisory's October 19–22 period, consult the [latest city announcements](https://angelescity.gov.ph/) for the applicable hours and holiday arrangements.
 
 ## Source
 
