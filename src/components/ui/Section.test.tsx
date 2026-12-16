@@ -28,11 +28,11 @@ describe('Section', () => {
     expect(obsidianHtml).toContain('bg-obsidian');
   });
 
-  it('preserves legacy className overrides until Phase 4 cleanup', () => {
-    const legacyHtml = renderToStaticMarkup(
-      <Section className="bg-primary-50">Legacy</Section>
+  it('allows semantic className overrides to replace the default ground', () => {
+    const customHtml = renderToStaticMarkup(
+      <Section className="bg-brand-50">Custom</Section>
     );
-    expect(legacyHtml).toContain('bg-primary-50');
-    expect(legacyHtml).not.toContain('bg-paper');
+    expect(customHtml).toContain('bg-brand-50');
+    expect(customHtml).not.toContain('bg-paper');
   });
 });
