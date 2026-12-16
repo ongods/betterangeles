@@ -1,4 +1,4 @@
-﻿/**
+/**
  * Table component with view toggle functionality
  */
 
@@ -53,29 +53,33 @@ export const TableWithToggle = ({
   const tableData = useMemo(() => readTableData(children), [children]);
 
   return (
-    <div className="-mx-4 sm:mx-0 mb-6">
+    <div className="mb-6">
       {/* View Toggle Buttons */}
-      <div className="flex justify-end mb-4 gap-2 px-4 sm:px-0">
+      <div className="mb-4 flex justify-end gap-2">
         <button
+          type="button"
+          aria-pressed={viewMode === 'table'}
           onClick={() => setViewMode('table')}
-          className={`px-3 py-2 text-sm font-medium rounded-md transition-colors flex items-center gap-2 ${
+          className={`inline-flex h-9 items-center gap-2 rounded-[2px] border px-3 text-sm font-medium transition-colors duration-150 ${
             viewMode === 'table'
-              ? 'bg-blue-600 text-white'
-              : 'bg-gray-100 text-gray-700 hover:bg-gray-200'
+              ? 'border-brand-500 bg-brand-500 text-paper'
+              : 'border-control-border bg-paper text-ink hover:border-ink hover:bg-paper-subtle'
           }`}
         >
-          <Table size={16} />
+          <Table size={16} aria-hidden="true" />
           Table
         </button>
         <button
+          type="button"
+          aria-pressed={viewMode === 'list'}
           onClick={() => setViewMode('list')}
-          className={`px-3 py-2 text-sm font-medium rounded-md transition-colors flex items-center gap-2 ${
+          className={`inline-flex h-9 items-center gap-2 rounded-[2px] border px-3 text-sm font-medium transition-colors duration-150 ${
             viewMode === 'list'
-              ? 'bg-blue-600 text-white'
-              : 'bg-gray-100 text-gray-700 hover:bg-gray-200'
+              ? 'border-brand-500 bg-brand-500 text-paper'
+              : 'border-control-border bg-paper text-ink hover:border-ink hover:bg-paper-subtle'
           }`}
         >
-          <List size={16} />
+          <List size={16} aria-hidden="true" />
           List
         </button>
       </div>
@@ -95,12 +99,12 @@ export const TableWithToggle = ({
           </table>
         </div>
       ) : (
-        <div className="space-y-4 px-4 sm:px-0">
+        <div className="space-y-4">
           {tableData?.rows && tableData.rows.length > 0 ? (
             tableData.rows.map((row, index) => (
               <div
                 key={index}
-                className="bg-white border border-gray-200 rounded-lg p-4 shadow-sm mx-2 sm:mx-0"
+                className="rounded-none border border-rule bg-paper p-4"
               >
                 <div className="grid gap-3">
                   {tableData.headers.map((header, headerIndex) => (
@@ -108,10 +112,10 @@ export const TableWithToggle = ({
                       key={headerIndex}
                       className="flex flex-col sm:flex-row sm:items-center"
                     >
-                      <div className="font-semibold text-gray-800 text-sm mb-1 sm:mb-0 sm:w-1/3 sm:pr-4">
+                      <div className="mb-1 text-sm font-semibold text-ink sm:mb-0 sm:w-1/3 sm:pr-4">
                         {header}:
                       </div>
-                      <div className="text-gray-700 text-sm sm:w-2/3">
+                      <div className="text-sm text-ink-body sm:w-2/3">
                         {row[headerIndex] ?? ''}
                       </div>
                     </div>
@@ -120,11 +124,11 @@ export const TableWithToggle = ({
               </div>
             ))
           ) : (
-            <div className="bg-yellow-50 border border-yellow-200 rounded-lg p-4 mx-2 sm:mx-0">
-              <div className="text-yellow-800 text-sm">
+            <div className="notice notice-caution p-4 text-sm">
+              <p>
                 No table rows are available. Switch to Table to view the
                 original content.
-              </div>
+              </p>
             </div>
           )}
         </div>
