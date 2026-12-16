@@ -9,16 +9,17 @@ description: Documentation upkeep, Architecture Decision Record (ADR) template, 
 
 For placement, naming, and moving documents, use `docs-organization`.
 
-| Topic                                  | Location                       |
-| -------------------------------------- | ------------------------------ |
-| Agent entry point and commands         | `AGENTS.md`                    |
-| Agent procedures (this harness)        | `.agents/skills/*/SKILL.md`    |
-| Quality harness, architecture, testing | `docs/system/DEVELOPMENT.md`   |
-| Design system                          | `docs/system/DESIGN-SYSTEM.md` |
-| Roadmap and content inventory          | `docs/system/`                 |
-| Starter-kit setup, content, deployment | `docs/starter/`                |
-| Architecture decisions                 | `docs/decisions/` (ADRs)       |
-| Environment variables (no values)      | `env.example`                  |
+| Topic                                  | Location                                         |
+| -------------------------------------- | ------------------------------------------------ |
+| Agent entry point and commands         | `AGENTS.md`                                      |
+| Agent procedures (this harness)        | `.agents/skills/*/SKILL.md`                      |
+| Quality harness, architecture, testing | `docs/system/DEVELOPMENT.md`                     |
+| Design system                          | `docs/system/DESIGN-SYSTEM.md`                   |
+| Frontend refactor orchestration        | `docs/system/FRONTEND-REFACTOR-ORCHESTRATION.md` |
+| Roadmap and content inventory          | `docs/system/`                                   |
+| Starter-kit setup, content, deployment | `docs/starter/`                                  |
+| Architecture decisions                 | `docs/decisions/` (ADRs)                         |
+| Environment variables (no values)      | `env.example`                                    |
 
 ## Keep documentation synchronized
 

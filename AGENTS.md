@@ -163,6 +163,8 @@ page, and follow it instead of ad-hoc styling.
   design system; a redesigned page must pass the quality gate in Section 10.
 - When a component or token is missing from the design system, extend the
   design system document in the same change rather than styling locally.
+- Run multi-phase or multi-agent UI refactors by
+  [docs/system/FRONTEND-REFACTOR-ORCHESTRATION.md](docs/system/FRONTEND-REFACTOR-ORCHESTRATION.md).
 
 ### Code Style
 
