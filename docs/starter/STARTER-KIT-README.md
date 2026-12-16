@@ -112,23 +112,21 @@ colors: {
 
 #### Government Information
 
-Edit `src/data/government.yaml`:
+Edit `content/site/government.yaml`. It lists the government section
+categories; set the city name and contact details in `content/site/city.json`
+and the `VITE_` variables in `.env.local`:
 
 ```yaml
-name: 'Angeles City'
-type: 'City' # or "Municipality"
-region: 'Region III'
-province: 'Pampanga'
-mayor: "Carmelo "Jon" Lazatin II"
-vice_mayor: "Vice Mayor Name"
-established: '1950'
-population: '500,000'
-area: '58.10 km²'
+categories:
+  - category: 'Departments'
+    slug: 'departments'
+    description: 'Departments, agencies, and offices with their mandates and contact details.'
+    icon: 'Building2'
 ```
 
 #### Services Configuration
 
-Edit `src/data/services.yaml` to customize service categories:
+Edit `content/site/services.yaml` to customize service categories:
 
 ```yaml
 categories:
@@ -145,7 +143,7 @@ categories:
 1. Create a new folder in `content/services/`
 2. Add an `index.yaml` file with service pages
 3. Create markdown files for each service
-4. Update `src/data/services.yaml` to include the new category
+4. Update `content/site/services.yaml` to include the new category
 
 #### Content Writing Guidelines
 
@@ -274,7 +272,6 @@ npm run build
 - `npm run lint` - Run ESLint
 - `npm run lint:fix` - Fix ESLint issues
 - `npm run format` - Format code with Prettier
-- `npm run convert-yaml` - Convert YAML to JSON
 
 ### Project Structure
 

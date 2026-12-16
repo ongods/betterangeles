@@ -101,14 +101,13 @@ async function setupStarterKit() {
 
   // Files to update
   const filesToUpdate = [
-    'src/data/government.yaml',
-    'src/data/services.yaml',
+    'content/site/government.yaml',
+    'content/site/services.yaml',
     'src/data/navigation.ts',
-    'src/i18n/locales/en.json',
-    'src/i18n/locales/fil.json',
-    'STARTER-KIT-README.md',
-    'CONTENT-GUIDE.md',
-    'DEPLOYMENT-GUIDE.md',
+    'public/locales/en/common.json',
+    'docs/starter/STARTER-KIT-README.md',
+    'docs/starter/CONTENT-GUIDE.md',
+    'docs/starter/DEPLOYMENT-GUIDE.md',
   ];
 
   // Update files
@@ -154,49 +153,6 @@ VITE_FACEBOOK_PIXEL_ID=""
   fs.writeFileSync(path.join(projectRoot, '.env.local'), envContent);
   console.log('✅ Created .env.local file');
 
-  // Create content template files
-  console.log('\n📄 Creating content templates...');
-
-  const contentTemplates = [
-    {
-      path: 'content/services/health-services/index.yaml',
-      content: `# Health Services Category Pages
-# This file contains all the pages/services available under the Health Services category
-
-pages:
-  - name: 'Get free check-ups, basic medicines, and vaccines'
-    slug: 'get-free-check-ups-basic-medicines-and-vaccines'
-    description: 'Access free medical check-ups, basic medicines, and vaccination services provided by your local government.'
-    
-  - name: 'Access maternal care and child immunization'
-    slug: 'access-maternal-care-and-child-immunization'
-    description: 'Information about maternal health services and child immunization programs available in your area.'
-    
-  - name: 'Go to the local hospital for treatment or confinement'
-    slug: 'go-to-the-local-hospital-for-treatment-or-confinement'
-    description: 'Details about local hospital services, treatment options, and confinement procedures.'
-    
-  - name: 'Join health programs (nutrition, dengue control, TB treatment)'
-    slug: 'join-health-programs-nutrition-dengue-control-tb-treatment'
-    description: 'Participate in various health programs including nutrition support, dengue control, and TB treatment initiatives.'
-`,
-    },
-  ];
-
-  for (const template of contentTemplates) {
-    const templatePath = path.join(projectRoot, template.path);
-    const templateDir = path.dirname(templatePath);
-
-    if (!fs.existsSync(templateDir)) {
-      fs.mkdirSync(templateDir, {
-        recursive: true,
-      });
-    }
-
-    fs.writeFileSync(templatePath, template.content);
-    console.log(`✅ Created template: ${template.path}`);
-  }
-
   console.log('\n🎉 Setup complete!');
   console.log('\nNext steps:');
   console.log(
@@ -205,12 +161,14 @@ pages:
   console.log('2. Customize the content in content/ with your local services');
   console.log('3. Update images and branding in public/ folder');
   console.log('4. Run "npm run dev" to start development server');
-  console.log('5. Follow the DEPLOYMENT-GUIDE.md to deploy your website');
+  console.log(
+    '5. Follow docs/starter/DEPLOYMENT-GUIDE.md to deploy your website'
+  );
 
   console.log('\n📚 Documentation:');
-  console.log('- STARTER-KIT-README.md - Complete setup guide');
-  console.log('- CONTENT-GUIDE.md - Content writing guidelines');
-  console.log('- DEPLOYMENT-GUIDE.md - Deployment instructions');
+  console.log('- docs/starter/STARTER-KIT-README.md - Complete setup guide');
+  console.log('- docs/starter/CONTENT-GUIDE.md - Content writing guidelines');
+  console.log('- docs/starter/DEPLOYMENT-GUIDE.md - Deployment instructions');
 
   rl.close();
 }
