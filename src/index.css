@@ -343,19 +343,22 @@
     @apply text-paper;
   }
   .hero-chip {
-    @apply inline-flex min-h-9 items-center rounded-[2px] border border-paper/25 bg-paper/10 px-3.5 text-sm font-medium no-underline hover:bg-paper/20;
+    @apply inline-flex h-9 items-center rounded-[2px] border border-paper/35 bg-obsidian/20 px-3.5 text-sm font-medium no-underline transition-colors duration-150 hover:border-paper hover:bg-obsidian/35;
   }
   .hero-shortcut {
-    @apply flex min-h-12 items-center justify-between gap-3 py-2 font-semibold no-underline hover:underline;
+    @apply flex min-h-11 items-center justify-between gap-3 py-2.5 text-sm font-semibold no-underline transition-colors duration-150 hover:bg-paper/10 hover:underline;
   }
   .hero-all {
-    @apply mt-2 inline-block py-2 font-semibold underline;
+    @apply mt-3 inline-flex min-h-11 items-center gap-1.5 text-sm font-semibold underline decoration-paper/60 underline-offset-[0.2em] transition-colors duration-150 hover:decoration-paper;
   }
   .topic-card {
-    @apply flex h-full flex-col items-start gap-2 rounded-none border border-rule bg-paper p-4 text-brand-700 no-underline transition-colors hover:border-brand-500 hover:bg-brand-50;
+    @apply flex h-full flex-col items-start gap-2.5 rounded-none bg-paper p-5 text-ink no-underline transition-colors duration-150 hover:bg-brand-50/40;
+  }
+  .topic-card:hover {
+    box-shadow: inset 0 3px 0 0 var(--color-brand-500);
   }
   .topic-card small {
-    @apply text-sm text-ink-muted;
+    @apply font-mono text-xs uppercase tracking-[0.08em] text-ink-muted;
   }
   .filter-tag {
     @apply inline-flex min-h-9 items-center gap-2 rounded-[2px] border border-brand-200 bg-brand-50 px-3 text-sm font-medium text-brand-700 transition-colors duration-150 hover:bg-brand-100;
