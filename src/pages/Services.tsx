@@ -1,22 +1,32 @@
 import { useState } from 'react';
-import { SlidersHorizontal, X } from 'lucide-react';
-import { useServiceCatalog } from '../hooks/useServiceCatalog';
+import { ArrowRight, SlidersHorizontal, X } from 'lucide-react';
 import { Link, useParams, useSearchParams } from 'react-router-dom';
+import { useServiceCatalog } from '../hooks/useServiceCatalog';
 import Section from '../components/ui/Section';
 import { Heading } from '../components/ui/Heading';
 import { Text } from '../components/ui/Text';
 import Breadcrumbs from '../components/ui/Breadcrumbs';
+import SubNav from '../components/sections/SubNav';
 import SEO from '../components/SEO';
 import { serviceCategories } from '../data/yamlLoader';
 import { searchServices } from '../data/serviceCatalog';
-import NotFound from './NotFound';
 import { serviceTopics } from '../data/serviceMetadata';
+import NotFound from './NotFound';
+
+const serviceSubNavItems = [
+  { label: 'All services', href: '/services' },
+  ...serviceCategories.categories.map(item => ({
+    label: item.category,
+    href: `/services/${item.slug}`,
+  })),
+];
 
 export default function Services() {
   const { category } = useParams();
   const [params, setParams] = useSearchParams();
   const { entries, error } = useServiceCatalog();
   const [filtersOpen, setFiltersOpen] = useState(false);
+
   const selectedCategory = category ?? params.get('category') ?? '';
   const query = params.get('q') ?? '';
   const onlineOnly = params.get('online') === '1';
@@ -24,9 +34,11 @@ export default function Services() {
   const office = params.get('office') ?? '';
   const audience = params.get('audience') ?? '';
   const topic = params.get('topic') ?? '';
+
   const categoryData = serviceCategories.categories.find(
     item => item.slug === selectedCategory
   );
+
   const filters = [
     [
       'category',
@@ -39,7 +51,9 @@ export default function Services() {
     ['audience', audience, audience],
     ['online', onlineOnly ? '1' : '', 'Online application link'],
   ].filter(([, value]) => value);
+
   if (category && !categoryData) return <NotFound />;
+
   const results = searchServices(
     entries ?? [],
     query,
@@ -47,17 +61,20 @@ export default function Services() {
     onlineOnly,
     { access, office, audience, topic }
   );
+
   const gaps = (entries ?? []).filter(
     item =>
       !item.available &&
       (!selectedCategory || item.categorySlug === selectedCategory)
   );
+
   const update = (key: string, value: string) => {
     const next = new URLSearchParams(params);
     if (value) next.set(key, value);
     else next.delete(key);
     setParams(next, { replace: true });
   };
+
   return (
     <>
       <SEO
@@ -65,21 +82,24 @@ export default function Services() {
         description="Find Angeles City service guides, requirements, forms, and official application links."
       />
       <main id="main-content" className="flex-grow">
-        <Section>
-          <Breadcrumbs className="mb-6" />
+        <SubNav label="Service categories" items={serviceSubNavItems} />
+
+        <Section ground="paper" border="bottom" className="py-10 md:py-12">
+          <Breadcrumbs className="mb-4" />
           <Heading>{categoryData?.category ?? 'Find a service'}</Heading>
-          <Text className="max-w-3xl text-gray-800 mb-8">
-            Search the available guides. Requirements and fees retain their
-            source dates; confirm current arrangements with the responsible
-            office.
+          <Text size="lead" measure className="mb-6">
+            {categoryData?.description ??
+              'Search the available guides. Requirements and fees retain their source dates; confirm current arrangements with the responsible office.'}
           </Text>
+
           {!category && (
             <div
-              className="topic-links mb-7"
+              className="topic-links mb-6"
               aria-label="Browse service categories"
             >
               {serviceTopics.map(item => (
                 <button
+                  type="button"
                   key={item.name}
                   aria-pressed={topic === item.name}
                   onClick={() =>
@@ -91,12 +111,13 @@ export default function Services() {
               ))}
             </div>
           )}
+
           <form
             role="search"
             onSubmit={event => event.preventDefault()}
-            className="search-panel mb-8"
+            className="search-panel"
           >
-            <div className="grid gap-5 md:grid-cols-[2fr_1fr]">
+            <div className="grid gap-4 md:grid-cols-[2fr_1fr]">
               <div>
                 <label htmlFor="service-query">Search services</label>
                 <input
@@ -125,21 +146,23 @@ export default function Services() {
                 </div>
               )}
             </div>
+
             <button
               type="button"
-              className="mt-4 inline-flex items-center gap-2 font-semibold text-primary-700 md:hidden"
+              className="mt-4 inline-flex min-h-11 items-center gap-2 rounded-[2px] border border-control-border bg-paper px-3.5 text-sm font-semibold text-ink transition-colors duration-150 hover:border-ink hover:bg-paper-subtle md:hidden"
               aria-expanded={filtersOpen}
               aria-controls="service-filters"
               onClick={() => setFiltersOpen(!filtersOpen)}
             >
               <SlidersHorizontal className="size-4" aria-hidden="true" />
-              More filters{filters.length ? ' (' + filters.length + ')' : ''}
+              More filters{filters.length ? ` (${filters.length})` : ''}
             </button>
+
             <div
               id="service-filters"
               className={filtersOpen ? 'block' : 'hidden md:block'}
             >
-              <div className="grid gap-5 md:grid-cols-3 mt-5">
+              <div className="mt-5 grid gap-4 md:grid-cols-3">
                 <div>
                   <label htmlFor="service-access">Access</label>
                   <select
@@ -196,12 +219,12 @@ export default function Services() {
                   </select>
                 </div>
               </div>
-              <p className="text-sm text-gray-700 mt-4">
+              <p className="mt-4 text-sm text-ink-muted">
                 Filters use documented information. Some guides do not yet have
                 a confirmed access mode, office, or audience.
               </p>
               <div className="mt-4 flex flex-wrap items-center gap-5">
-                <label className="inline-flex items-center gap-2 font-normal">
+                <label className="mb-0 inline-flex min-h-11 cursor-pointer items-center gap-2 font-normal">
                   <input
                     type="checkbox"
                     checked={onlineOnly}
@@ -209,29 +232,30 @@ export default function Services() {
                       update('online', event.target.checked ? '1' : '')
                     }
                   />
-                  Has an online application link
+                  <span>Has an online application link</span>
                 </label>
               </div>
             </div>
+
             {(filters.length > 0 || query) && (
               <div
-                className="mt-4 flex flex-wrap items-center gap-2"
+                className="mt-4 flex flex-wrap items-center gap-2 border-t border-rule pt-4"
                 aria-label="Selected filters"
               >
                 {filters.map(([key, , label]) => (
                   <button
                     type="button"
                     key={key}
-                    aria-label={'Remove ' + label + ' filter'}
+                    aria-label={`Remove ${label} filter`}
                     onClick={() => update(key, '')}
                     className="filter-tag"
                   >
-                    {label}
-                    <X className="size-3.5" aria-hidden="true" />
+                    <span>{label}</span>
+                    <X className="size-3.5 shrink-0" aria-hidden="true" />
                   </button>
                 ))}
                 <button
-                  className="text-link px-2"
+                  className="text-link inline-flex h-9 items-center rounded-[2px] px-2.5 text-sm font-semibold"
                   type="button"
                   onClick={() => setParams({}, { replace: true })}
                 >
@@ -240,8 +264,11 @@ export default function Services() {
               </div>
             )}
           </form>
+        </Section>
+
+        <Section ground="tint">
           {topic === 'Transportation' && (
-            <p className="notice mb-7">
+            <p className="notice notice-caution prose-links mb-6">
               The available transport permit guide is dated. Verified jeepney
               routes and fares are pending.{' '}
               <Link to="/map?layer=jeepney">
@@ -250,78 +277,103 @@ export default function Services() {
               or <Link to="/contact">find official help</Link>.
             </p>
           )}
+
           {error ? (
-            <div role="alert">
-              <Heading level={2}>Service guides could not be loaded</Heading>
+            <div role="alert" className="notice notice-error prose-links">
+              <Heading level={2} className="mb-2 text-lg md:text-xl">
+                Service guides could not be loaded
+              </Heading>
               <Text>
                 Reload this page to try again, or visit{' '}
                 <Link to="/contact">Contact & Help</Link>.
               </Text>
             </div>
           ) : entries === null ? (
-            <p role="status">Loading service guides…</p>
+            <div role="status" className="notice notice-info">
+              <p className="font-mono text-xs font-semibold uppercase tracking-[0.08em] text-ink-muted">
+                Loading
+              </p>
+              <p className="mt-1 text-sm text-ink">Loading service guides…</p>
+            </div>
           ) : (
             <>
-              <p role="status" aria-live="polite" className="mb-5 font-medium">
+              <p
+                role="status"
+                aria-live="polite"
+                className="mb-6 font-mono text-xs font-semibold uppercase tracking-[0.08em] tabular-nums text-ink-muted"
+              >
                 {results.length} {results.length === 1 ? 'guide' : 'guides'}{' '}
                 found
               </p>
-              {results.length === 0 && (
-                <div className="py-8">
-                  <Heading level={2}>No guides match these filters</Heading>
-                  <Text>
+
+              {results.length === 0 ? (
+                <div className="border border-rule bg-paper p-6">
+                  <Heading level={2} className="mb-2 text-xl">
+                    No guides match these filters
+                  </Heading>
+                  <Text measure>
                     Try a shorter search or clear the filters. Some topics are
                     still awaiting source information.
                   </Text>
                 </div>
-              )}
-              <div className="divide-y divide-gray-200">
-                {results.map(entry => (
-                  <article key={entry.href} className="py-5 max-w-4xl">
-                    <p className="text-sm text-gray-700 mb-1">
-                      {entry.categoryName}
-                      {entry.onlineUrl &&
-                        ' · Online application link available'}
-                    </p>
-                    <Heading
-                      level={2}
-                      className="text-xl md:text-xl lg:text-xl mb-2"
-                    >
+              ) : (
+                <ul className="grid grid-cols-1 gap-px border border-rule bg-rule md:grid-cols-2">
+                  {results.map(entry => (
+                    <li key={entry.href} className="bg-paper">
                       <Link
                         to={entry.href}
                         state={{
                           serviceResults: {
                             path: category
-                              ? '/services/' + category
+                              ? `/services/${category}`
                               : '/services',
                             search: params.toString(),
                           },
                         }}
+                        className="topic-card justify-between"
                       >
-                        {entry.name}
+                        <div className="w-full">
+                          <span className="mb-2 block font-mono text-xs font-medium uppercase tracking-[0.08em] text-ink-muted">
+                            {entry.categoryName}
+                            {entry.onlineUrl ? ' · Online portal' : ''}
+                          </span>
+                          <h2 className="mb-2 font-display text-base font-semibold leading-[1.35] text-ink md:text-[1.0625rem]">
+                            {entry.name}
+                          </h2>
+                          <p className="line-clamp-2 text-sm leading-normal text-ink-muted">
+                            {entry.description}
+                          </p>
+                        </div>
+                        <span className="mt-2 inline-flex items-center gap-1.5 text-sm font-semibold text-brand-600">
+                          Read guide
+                          <ArrowRight
+                            className="size-4 shrink-0"
+                            aria-hidden="true"
+                          />
+                        </span>
                       </Link>
-                    </Heading>
-                    <Text className="text-gray-800">{entry.description}</Text>
-                  </article>
-                ))}
-              </div>
+                    </li>
+                  ))}
+                </ul>
+              )}
+
               {gaps.length > 0 && (
-                <details className="mt-10 border-t border-gray-200 pt-6">
-                  <summary className="cursor-pointer font-semibold">
+                <details className="mt-10 border border-rule bg-paper p-5 sm:p-6">
+                  <summary className="cursor-pointer font-display text-base font-semibold text-ink">
                     {gaps.length} topics awaiting source information
                   </summary>
-                  <p className="mt-3 max-w-3xl text-gray-800">
+                  <p className="mt-3 max-w-[65ch] text-sm leading-relaxed text-ink-body">
                     These topics are not included in search results because a
                     supported guide is not available yet. This describes our
                     information coverage, not whether the city offers a service.
                   </p>
-                  <ul className="mt-4 list-disc pl-6 space-y-2">
+                  <ul className="mt-4 list-disc space-y-2 pl-6 text-sm text-ink-body">
                     {gaps.map(entry => (
                       <li key={entry.href}>{entry.name}</li>
                     ))}
                   </ul>
-                  <p className="mt-4">
-                    <Link to="/contact">
+                  <p className="mt-4 text-sm">
+                    <Link to="/contact" className="text-link font-semibold">
                       Help us improve the available information
                     </Link>
                   </p>

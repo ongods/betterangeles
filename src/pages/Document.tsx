@@ -1,20 +1,22 @@
+import { useEffect, useState } from 'react';
+import { ArrowLeft } from 'lucide-react';
+import ReactMarkdown from 'react-markdown';
+import remarkGfm from 'remark-gfm';
+import { Link, useLocation, useParams } from 'react-router-dom';
 import Section from '../components/ui/Section';
 import Breadcrumbs from '../components/ui/Breadcrumbs';
 import { Heading } from '../components/ui/Heading';
 import { Text } from '../components/ui/Text';
-import { Banner } from '@bettergov/kapwa/banner';
-import { Link, useLocation, useParams } from 'react-router-dom';
-import { useEffect, useState } from 'react';
-import ReactMarkdown from 'react-markdown';
-import remarkGfm from 'remark-gfm';
+import SubNav, { type SubNavItem } from '../components/sections/SubNav';
+import ServiceFacts from '../components/sections/ServiceFacts';
+import SEO from '../components/SEO';
 import {
   loadMarkdownContent,
   hasMarkdownContent,
   type MarkdownContent,
 } from '../lib/markdownLoader';
 import { createMarkdownComponents } from '../lib/markdownComponents';
-import { Card, CardContent } from '@bettergov/kapwa/card';
-import { getTypographyTheme } from '../lib/typographyThemes';
+import { type TypographyTheme } from '../lib/typographyThemes';
 import {
   serviceCategories,
   governmentCategories,
@@ -23,10 +25,8 @@ import {
   type Subcategory,
   type CategoryIndex,
 } from '../data/yamlLoader';
-import SEO from '../components/SEO';
 import { hasServicePage } from '../data/serviceCatalog';
 import { serviceResultsUrl } from '../lib/serviceResultsUrl';
-import ServiceFacts from '../components/sections/ServiceFacts';
 
 interface DocumentProps {
   theme?: string;
@@ -35,8 +35,32 @@ interface DocumentProps {
   slugOverride?: string;
 }
 
+const civicMarkdownTheme: TypographyTheme = {
+  name: 'civic',
+  components: {},
+};
+
+const serviceSubNavItems: SubNavItem[] = [
+  { label: 'All services', href: '/services' },
+  ...serviceCategories.categories.map(item => ({
+    label: item.category,
+    href: `/services/${item.slug}`,
+  })),
+];
+
+const governmentSubNavItems: SubNavItem[] = [
+  { label: 'Overview', href: '/government' },
+  { label: 'Departments', href: '/government/departments' },
+  { label: 'Barangays', href: '/government/barangays' },
+  { label: 'City directory', href: '/directory' },
+];
+
+const cityGuideSubNavItems: SubNavItem[] = [
+  { label: 'Contact & Help', href: '/contact' },
+  { label: 'Accessibility', href: '/accessibility' },
+];
+
 export default function Document({
-  theme: initialTheme = 'default',
   categoryType,
   categoryOverride,
   slugOverride,
@@ -46,6 +70,7 @@ export default function Document({
   const returnLink = serviceResultsUrl(state);
   const documentSlug = slugOverride ?? params.documentSlug;
   const category = categoryOverride ?? params.category;
+
   const [missingGuide, setMissingGuide] = useState<Subcategory | null>(null);
   const [markdownContent, setMarkdownContent] =
     useState<MarkdownContent | null>(null);
@@ -53,13 +78,18 @@ export default function Document({
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState<string | null>(null);
 
-  const markdownComponents = createMarkdownComponents(
-    getTypographyTheme(initialTheme)
-  );
+  const markdownComponents = createMarkdownComponents(civicMarkdownTheme);
 
   const [breadcrumbs, setBreadcrumbs] = useState([
     { label: 'Home', href: '/' },
   ]);
+
+  const subNav =
+    categoryOverride === 'city-guide'
+      ? { label: 'Contact and accessibility', items: cityGuideSubNavItems }
+      : categoryType === 'government'
+        ? { label: 'Government sections', items: governmentSubNavItems }
+        : { label: 'Service categories', items: serviceSubNavItems };
 
   useEffect(() => {
     if (!documentSlug || !category || !categoryType) {
@@ -124,18 +154,28 @@ export default function Document({
         );
         setMarkdownContent(content);
 
-        setBreadcrumbs([
-          { label: 'Home', href: '/' },
-          { label: sectionLabel, href: sectionHref },
-          {
-            label: categoryData?.category ?? category,
-            href: `${sectionHref}/${category}`,
-          },
-          {
-            label: content.title ?? documentSlug,
-            href: `${sectionHref}/${category}/${documentSlug}`,
-          },
-        ]);
+        if (categoryOverride === 'city-guide') {
+          setBreadcrumbs([
+            { label: 'Home', href: '/' },
+            {
+              label: content.title ?? documentSlug,
+              href: `/${documentSlug}`,
+            },
+          ]);
+        } else {
+          setBreadcrumbs([
+            { label: 'Home', href: '/' },
+            { label: sectionLabel, href: sectionHref },
+            {
+              label: categoryData?.category ?? category,
+              href: `${sectionHref}/${category}`,
+            },
+            {
+              label: content.title ?? documentSlug,
+              href: `${sectionHref}/${category}/${documentSlug}`,
+            },
+          ]);
+        }
       } catch (err) {
         setError(
           err instanceof Error ? err.message : 'Failed to load document'
@@ -146,46 +186,65 @@ export default function Document({
     };
 
     void loadContent();
-  }, [documentSlug, category, categoryType]);
+  }, [documentSlug, category, categoryType, categoryOverride]);
 
   if (loading) {
     return (
-      <Section className="p-3 mb-12">
-        <Banner type="info" description="Loading document..." />
-      </Section>
+      <main id="main-content" className="flex-grow">
+        <SubNav label={subNav.label} items={subNav.items} />
+        <Section ground="paper" className="py-10 md:py-14">
+          <div role="status" className="notice notice-info max-w-xl">
+            <p className="font-mono text-xs font-semibold uppercase tracking-[0.08em] text-ink-muted">
+              Loading
+            </p>
+            <p className="mt-1 text-sm text-ink">Loading document…</p>
+          </div>
+        </Section>
+      </main>
     );
   }
 
   if (missingGuide) {
     return (
-      <Section>
+      <main id="main-content" className="flex-grow">
         <SEO title={missingGuide.name} />
-        <Breadcrumbs className="mb-6" />
-        <Heading>{missingGuide.name}</Heading>
-        <Text className="mb-5">
-          A supported guide for this topic is not available yet. This does not
-          mean the city does not offer the service.
-        </Text>
-        <p>
-          <Link to="/services">Search available guides</Link> or use{' '}
-          <Link to="/contact">Contact & Help</Link> to find official
-          destinations and suggest a source.
-        </p>
-      </Section>
+        <SubNav label={subNav.label} items={subNav.items} />
+        <Section ground="paper" className="py-10 md:py-14">
+          <Breadcrumbs className="mb-6" />
+          <Heading>{missingGuide.name}</Heading>
+          <div className="notice notice-caution prose-links max-w-2xl">
+            <p className="mb-3 text-base text-ink">
+              A supported guide for this topic is not available yet. This does
+              not mean the city does not offer the service.
+            </p>
+            <p className="text-sm">
+              <Link to="/services">Search available guides</Link> or use{' '}
+              <Link to="/contact">Contact &amp; Help</Link> to find official
+              destinations and suggest a source.
+            </p>
+          </div>
+        </Section>
+      </main>
     );
   }
 
   if (error) {
     return (
-      <Section className="p-3 mb-12">
-        <Breadcrumbs className="mb-8" items={breadcrumbs} />
-        <Banner
-          type="error"
-          title="Document Not Found"
-          description={error}
-          icon
-        />
-      </Section>
+      <main id="main-content" className="flex-grow">
+        <SubNav label={subNav.label} items={subNav.items} />
+        <Section ground="paper" className="py-10 md:py-14">
+          <Breadcrumbs className="mb-6" items={breadcrumbs} />
+          <div
+            role="alert"
+            className="notice notice-error prose-links max-w-2xl"
+          >
+            <p className="mb-1 font-mono text-xs font-semibold uppercase tracking-[0.08em]">
+              Document not found
+            </p>
+            <p className="text-sm">{error}</p>
+          </div>
+        </Section>
+      </main>
     );
   }
 
@@ -197,52 +256,34 @@ export default function Document({
           title={documentSlug}
           keywords={`${documentSlug}, government services, local government`}
         />
-        <Section className="p-3 mb-12">
-          <Breadcrumbs className="mb-8" items={breadcrumbs} />
-          {nestedIndex.title && (
-            <Heading level={2}>{nestedIndex.title}</Heading>
-          )}
-          {nestedIndex.description && (
-            <Text className="text-gray-600 mb-4">
-              {nestedIndex.description}
-            </Text>
-          )}
-          {nestedIndex.layout === 'grid' ? (
-            <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
+        <main id="main-content" className="flex-grow">
+          <SubNav label={subNav.label} items={subNav.items} />
+          <Section ground="paper" className="py-10 md:py-14">
+            <Breadcrumbs className="mb-6" items={breadcrumbs} />
+            {nestedIndex.title && (
+              <Heading level={1}>{nestedIndex.title}</Heading>
+            )}
+            {nestedIndex.description && (
+              <Text size="lead" measure className="mb-6">
+                {nestedIndex.description}
+              </Text>
+            )}
+            <ul className="grid grid-cols-1 gap-px border border-rule bg-rule sm:grid-cols-2 lg:grid-cols-3">
               {nestedPages.map((page, i) => (
-                <Card hoverable key={page.slug ?? i} className="h-full">
-                  <CardContent>
-                    <h4 className="text-lg font-medium text-gray-900">
-                      {page.name}
-                    </h4>
-                    {page.description && (
-                      <p className="mt-2 text-sm text-gray-600">
-                        {page.description}
-                      </p>
-                    )}
-                  </CardContent>
-                </Card>
+                <li key={page.slug ?? i} className="bg-paper p-5">
+                  <h2 className="font-display text-base font-semibold leading-[1.35] text-ink md:text-[1.0625rem]">
+                    {page.name}
+                  </h2>
+                  {page.description && (
+                    <p className="mt-2 text-sm leading-normal text-ink-muted">
+                      {page.description}
+                    </p>
+                  )}
+                </li>
               ))}
-            </div>
-          ) : (
-            <div className="space-y-4">
-              {nestedPages.map((page, i) => (
-                <Card key={page.slug ?? i} className="mb-4">
-                  <CardContent>
-                    <h4 className="text-lg font-medium text-gray-900">
-                      {page.name}
-                    </h4>
-                    {page.description && (
-                      <p className="mt-2 text-sm text-gray-600">
-                        {page.description}
-                      </p>
-                    )}
-                  </CardContent>
-                </Card>
-              ))}
-            </div>
-          )}
-        </Section>
+            </ul>
+          </Section>
+        </main>
       </>
     );
   }
@@ -261,12 +302,17 @@ export default function Document({
         }
         keywords={`${documentSlug}, government services, public services, local government`}
       />
-      <main id="main-content">
-        <Section className="document-section">
-          <Breadcrumbs className="mb-8" items={breadcrumbs} />
+      <main id="main-content" className="flex-grow">
+        <SubNav label={subNav.label} items={subNav.items} />
+        <Section ground="paper" className="document-section py-10 md:py-14">
+          <Breadcrumbs className="mb-6" items={breadcrumbs} />
           {categoryType === 'service' && returnLink && (
-            <Link className="mb-5 inline-block font-semibold" to={returnLink}>
-              Back to service results
+            <Link
+              className="mb-5 inline-flex min-h-11 items-center gap-1.5 rounded-[2px] text-sm font-semibold text-brand-600 no-underline transition-colors duration-150 hover:text-brand-700 hover:underline"
+              to={returnLink}
+            >
+              <ArrowLeft className="size-4 shrink-0" aria-hidden="true" />
+              <span>Back to service results</span>
             </Link>
           )}
           <div className="document-layout">

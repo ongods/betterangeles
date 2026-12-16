@@ -361,19 +361,19 @@
     @apply font-mono text-xs uppercase tracking-[0.08em] text-ink-muted;
   }
   .filter-tag {
-    @apply inline-flex min-h-9 items-center gap-2 rounded-[2px] border border-brand-200 bg-brand-50 px-3 text-sm font-medium text-brand-700 transition-colors duration-150 hover:bg-brand-100;
+    @apply inline-flex h-9 items-center gap-2 rounded-[2px] border border-brand-200 bg-brand-50 px-3 text-sm font-medium text-brand-700 transition-colors duration-150 hover:bg-brand-100;
   }
   .topic-links {
     @apply flex flex-wrap gap-2;
   }
   .topic-links button {
-    @apply rounded-[2px] border border-control-border px-3 py-2 text-sm font-medium text-ink transition-colors duration-150 hover:bg-brand-50;
+    @apply inline-flex min-h-9 items-center rounded-[2px] border border-control-border bg-paper px-3 py-1.5 text-sm font-medium text-ink transition-colors duration-150 hover:border-ink hover:bg-paper-subtle;
   }
   .topic-links button[aria-pressed='true'] {
-    @apply border-brand-500 bg-brand-500 text-paper;
+    @apply border-brand-500 bg-brand-500 text-paper hover:border-brand-600 hover:bg-brand-600;
   }
   .document-layout {
-    @apply grid gap-10 lg:grid-cols-[minmax(0,2fr)_minmax(19rem,1fr)];
+    @apply grid gap-10 lg:grid-cols-[minmax(0,2fr)_minmax(19rem,1fr)] lg:gap-12;
   }
   .document-layout:not(:has(aside)) {
     @apply block max-w-4xl;
@@ -389,17 +389,68 @@
   }
   .markdown-content a,
   .prose-links a {
-    @apply text-brand-600 underline decoration-brand-600/50 underline-offset-[0.2em] transition-colors duration-150 hover:text-brand-700 hover:decoration-brand-700;
+    @apply font-medium text-brand-600 underline decoration-brand-600/50 underline-offset-[0.2em] transition-colors duration-150 hover:text-brand-700 hover:decoration-brand-700;
   }
   .markdown-content h1 {
-    @apply mb-7 font-display text-3xl leading-tight text-ink md:text-4xl;
+    @apply mb-6 font-display text-[1.75rem] font-bold leading-[1.18] tracking-[-0.02em] text-ink md:text-[2.25rem];
   }
-  .markdown-content blockquote {
-    @apply rounded-none border-0 bg-brand-50 p-5 not-italic;
+  .markdown-content h2 {
+    @apply mb-4 mt-10 border-t border-rule pt-6 font-display text-[1.375rem] font-bold leading-[1.22] tracking-[-0.015em] text-ink md:text-[1.75rem];
   }
-  .markdown-content p,
+  .markdown-content h3 {
+    @apply mb-3 mt-7 font-display text-[1.125rem] font-semibold leading-[1.3] tracking-[-0.01em] text-ink md:text-[1.25rem];
+  }
+  .markdown-content h4 {
+    @apply mb-2 mt-5 font-display text-base font-semibold leading-[1.35] tracking-[-0.005em] text-ink md:text-[1.0625rem];
+  }
+  .markdown-content p {
+    @apply mb-4 max-w-[65ch] text-base leading-[1.6] text-ink-body;
+  }
+  .markdown-content ul,
+  .markdown-content ol {
+    @apply mb-6 max-w-[65ch] space-y-2.5 pl-6 text-base leading-[1.6] text-ink-body;
+  }
+  .markdown-content ul {
+    @apply list-disc;
+  }
+  .markdown-content ol {
+    @apply list-decimal;
+  }
   .markdown-content li {
     @apply text-ink-body;
+  }
+  .markdown-content strong {
+    @apply font-semibold text-ink;
+  }
+  .markdown-content hr {
+    @apply my-8 border-t border-rule;
+  }
+  .markdown-content blockquote {
+    @apply my-6 max-w-[65ch] rounded-none border border-rule border-l-4 border-l-info-border bg-info-bg p-5 not-italic text-info-ink;
+  }
+  .markdown-content blockquote p:last-child {
+    @apply mb-0;
+  }
+  .markdown-content code {
+    @apply rounded-[2px] border border-rule bg-paper-subtle px-1.5 py-0.5 font-mono text-sm text-ink;
+  }
+  .markdown-content pre {
+    @apply my-6 overflow-x-auto rounded-none border border-obsidian bg-obsidian p-4 font-mono text-sm leading-relaxed text-paper;
+  }
+  .markdown-content pre code {
+    @apply border-0 bg-transparent p-0 text-inherit;
+  }
+  .markdown-content table {
+    @apply my-6 w-full border-collapse rounded-none border border-rule text-left text-sm tabular-nums;
+  }
+  .markdown-content thead th {
+    @apply border-b border-rule-strong bg-paper-subtle px-4 py-3 font-mono text-xs font-semibold uppercase tracking-[0.08em] text-ink;
+  }
+  .markdown-content td {
+    @apply border-b border-rule px-4 py-3 align-top text-ink-body;
+  }
+  .markdown-content tbody tr:hover {
+    @apply bg-paper-subtle;
   }
   .table-scroll {
     @apply overflow-x-auto;
