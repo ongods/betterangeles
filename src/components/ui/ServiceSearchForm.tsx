@@ -1,11 +1,19 @@
-import { useState } from 'react';
+import { useRef, useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 import { ArrowRight, Search } from 'lucide-react';
 import { searchServices } from '../../data/serviceCatalog';
 import { useServiceCatalog } from '../../hooks/useServiceCatalog';
 
-export default function ServiceSearchForm() {
+export interface ServiceSearchFormProps {
+  submitVariant?: 'primary' | 'obsidian';
+}
+
+export default function ServiceSearchForm({
+  submitVariant = 'primary',
+}: ServiceSearchFormProps) {
   const [query, setQuery] = useState('');
+  const [dismissed, setDismissed] = useState(false);
+  const inputRef = useRef<HTMLInputElement>(null);
   const { entries, error } = useServiceCatalog();
   const navigate = useNavigate();
   const term = query.trim();
@@ -13,6 +21,10 @@ export default function ServiceSearchForm() {
     ? '/services?' + new URLSearchParams({ q: term }).toString()
     : '/services';
   const matches = term && entries ? searchServices(entries, term) : [];
+  const submitClass =
+    submitVariant === 'obsidian'
+      ? 'inline-flex h-12 shrink-0 items-center justify-center rounded-[2px] border border-transparent bg-obsidian px-6 text-base font-semibold text-paper transition-colors duration-150 hover:bg-ink'
+      : 'action-button action-button-lg shrink-0';
 
   return (
     <form
@@ -20,8 +32,16 @@ export default function ServiceSearchForm() {
       method="get"
       role="search"
       className="mt-6"
+      onKeyDown={event => {
+        if (event.key === 'Escape' && term && !dismissed) {
+          event.preventDefault();
+          setDismissed(true);
+          inputRef.current?.focus();
+        }
+      }}
       onSubmit={event => {
         event.preventDefault();
+        setDismissed(true);
         Promise.resolve(navigate(href)).catch(() =>
           window.location.assign(href)
         );
@@ -37,54 +57,74 @@ export default function ServiceSearchForm() {
         <div className="relative min-w-0 flex-1">
           <Search
             aria-hidden="true"
-            className="pointer-events-none absolute left-4 top-1/2 size-5 -translate-y-1/2 text-gray-700"
+            className="pointer-events-none absolute left-3.5 top-1/2 size-5 -translate-y-1/2 text-ink-muted"
           />
           <input
+            ref={inputRef}
             id="home-service-query"
             name="q"
             type="search"
             value={query}
-            onChange={event => setQuery(event.target.value)}
+            onChange={event => {
+              setQuery(event.target.value);
+              setDismissed(false);
+            }}
             placeholder="Business permit, health ID, cedula…"
-            className="h-14 w-full rounded-lg bg-white pl-12 pr-4 text-gray-900"
+            className="h-12 w-full rounded-[2px] border border-control-border bg-paper pl-11 pr-4 text-base text-ink placeholder:text-ink-muted"
           />
         </div>
-        <button type="submit" className="action-button min-h-12">
+        <button type="submit" className={submitClass}>
           Search guides
         </button>
       </div>
-      <span className="sr-only" role="status">
-        {term && entries ? matches.length + ' matching guides' : ''}
+      <span className="sr-only" role="status" aria-live="polite">
+        {term && entries ? `${matches.length} matching guides` : ''}
       </span>
-      {term && (
-        <div className="mt-2 rounded-lg bg-white px-4 text-gray-900">
+      {term && !dismissed && (
+        <div className="mt-2 rounded-[2px] border border-ink bg-paper text-ink shadow-overlay">
           {matches.slice(0, 4).map(entry => (
             <Link
               key={entry.href}
               to={entry.href}
-              className="flex items-center justify-between gap-3 border-b border-gray-200 py-3 font-semibold"
+              onClick={() => setDismissed(true)}
+              className="flex items-center justify-between gap-3 border-b border-rule px-4 py-3 text-ink no-underline transition-colors duration-150 hover:bg-brand-50/40"
             >
               <span>
-                {entry.name}
-                <small className="block font-normal text-gray-700">
+                <span className="block font-display font-semibold text-ink">
+                  {entry.name}
+                </span>
+                <span className="mt-0.5 block font-mono text-xs font-medium uppercase tracking-[0.08em] text-ink-muted">
                   {entry.categoryName}
-                </small>
+                </span>
               </span>
-              <ArrowRight className="size-4 shrink-0" aria-hidden="true" />
+              <ArrowRight
+                className="size-4 shrink-0 text-brand-600"
+                aria-hidden="true"
+              />
             </Link>
           ))}
           {matches.length ? (
-            <Link className="inline-block py-3 font-semibold" to={href}>
+            <Link
+              className="inline-flex min-h-11 items-center gap-1.5 px-4 py-2 text-sm font-semibold text-brand-600 underline decoration-brand-600/50 underline-offset-[0.2em] hover:text-brand-700 hover:decoration-brand-700"
+              to={href}
+              onClick={() => setDismissed(true)}
+            >
               See all results ({matches.length})
             </Link>
           ) : (
-            <p className="py-3">
+            <p className="px-4 py-3 text-sm text-ink-body">
               {error
                 ? 'Suggestions could not be loaded.'
                 : entries
                   ? 'No matching guides.'
                   : 'Searching guides…'}{' '}
-              <Link to="/services">Browse services</Link>
+              <Link
+                to="/services"
+                className="text-link"
+                onClick={() => setDismissed(true)}
+              >
+                Browse services
+              </Link>
             </p>
           )}
         </div>

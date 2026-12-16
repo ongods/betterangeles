@@ -24,15 +24,29 @@ function App() {
     <HelmetProvider>
       <Router>
         <NuqsAdapter>
-          <div className="min-h-screen flex flex-col">
+          <div className="flex min-h-screen flex-col bg-paper text-ink-body">
             <Navbar />
             <ScrollToTop />
             <div id="page-content" tabIndex={-1} className="flex-grow">
               <Suspense
                 fallback={
-                  <p role="status" className="container mx-auto p-8">
-                    Loading page…
-                  </p>
+                  <main
+                    role="status"
+                    aria-live="polite"
+                    className="civic-container py-12 md:py-16"
+                  >
+                    <div className="max-w-xl border border-rule border-l-4 border-l-info-border bg-info-bg p-6">
+                      <p className="font-mono text-xs font-semibold uppercase tracking-[0.08em] text-ink-muted">
+                        Loading
+                      </p>
+                      <p className="mt-2 font-display text-lg font-semibold text-ink">
+                        Loading page content…
+                      </p>
+                      <p className="mt-1 text-sm text-ink-body">
+                        Preparing the requested Angeles City guide.
+                      </p>
+                    </div>
+                  </main>
                 }
               >
                 <Routes>

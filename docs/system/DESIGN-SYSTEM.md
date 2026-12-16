@@ -68,14 +68,16 @@ Derived directly from `https://angelescity.gov.ph/`'s global palette (`#D20404`,
 
 > **Guardrail:** Because Angeles City's primary brand color is Crimson (`#D20404`), **red must never be used for emergency alerts or warning banners**—otherwise urgent public advisories visually blend into brand chrome.
 
-| Semantic Role                   | Ground                          | Border (Left 4px) | Ink       | Contrast               | Usage                                                                                                                   |
-| :------------------------------ | :------------------------------ | :---------------- | :-------- | :--------------------- | :---------------------------------------------------------------------------------------------------------------------- |
-| **Emergency / Urgent Advisory** | `#FEF3C7` (or `#FACC15` banner) | `#111111`         | `#111111` | `12.33:1` on `#FACC15` | Real verified city advisories, weather warnings, suspensions (always paired with `[ADVISORY]` or `[URGENT]` mono flag). |
-| **Caution / Verification Gap**  | `#FFFBEB`                       | `#B45309`         | `#78350F` | `7.80:1`               | Dated records, unverified contacts, incomplete source data notices.                                                     |
-| **Success / Verified**          | `#F0FDF4`                       | `#15803D`         | `#14532D` | `9.20:1`               | Confirmed online portals, quiz correct answers, live feed synced state.                                                 |
-| **Informational / Neutral**     | `#F0F5FA`                       | `#1E293B`         | `#1E293B` | `13.40:1`              | Community-guide disclaimers, methodology notes, empty states.                                                           |
-| **Form Error**                  | `#FDF2F2`                       | `#960303`         | `#7F1D1D` | `9.40:1`               | Inline form validation errors (always paired with icon + explicit error text, never color alone).                       |
-| **Editorial Gold Accent**       | —                               | `#B4832C`         | —         | Non-text only          | Rare non-interactive heritage accent (Antipulu Gold); never used for body text or links.                                |
+| Semantic Role                   | Ground                          | Border (Left 4px) | Ink       | Contrast               | CSS Tokens                                                                                          | Usage                                                                                                                   |
+| :------------------------------ | :------------------------------ | :---------------- | :-------- | :--------------------- | :-------------------------------------------------------------------------------------------------- | :---------------------------------------------------------------------------------------------------------------------- |
+| **Emergency / Urgent Advisory** | `#FEF3C7` (or `#FACC15` banner) | `#111111`         | `#111111` | `12.33:1` on `#FACC15` | `--color-advisory-bg`, `--color-advisory-banner`, `--color-advisory-border`, `--color-advisory-ink` | Real verified city advisories, weather warnings, suspensions (always paired with `[ADVISORY]` or `[URGENT]` mono flag). |
+| **Caution / Verification Gap**  | `#FFFBEB`                       | `#B45309`         | `#78350F` | `7.80:1`               | `--color-caution-bg`, `--color-caution-border`, `--color-caution-ink`                               | Dated records, unverified contacts, incomplete source data notices.                                                     |
+| **Success / Verified**          | `#F0FDF4`                       | `#15803D`         | `#14532D` | `9.20:1`               | `--color-success-bg`, `--color-success-border`, `--color-success-ink`                               | Confirmed online portals, quiz correct answers, live feed synced state.                                                 |
+| **Informational / Neutral**     | `#F0F5FA`                       | `#1E293B`         | `#1E293B` | `13.40:1`              | `--color-info-bg`, `--color-info-border`, `--color-info-ink`                                        | Community-guide disclaimers, methodology notes, empty states.                                                           |
+| **Form Error**                  | `#FDF2F2`                       | `#960303`         | `#7F1D1D` | `9.40:1`               | `--color-form-error-bg`, `--color-form-error-border`, `--color-form-error-ink`                      | Inline form validation errors (always paired with icon + explicit error text, never color alone).                       |
+| **Editorial Gold Accent**       | —                               | `#B4832C`         | —         | Non-text only          | `--color-accent-gold`                                                                               | Rare non-interactive heritage accent (Antipulu Gold); never used for body text or links.                                |
+
+Shared `.notice` classes: `.notice` (default neutral info), `.notice-info`, `.notice-advisory`, `.notice-advisory-banner`, `.notice-caution`, `.notice-success`, `.notice-error`.
 
 ---
 
@@ -83,13 +85,13 @@ Derived directly from `https://angelescity.gov.ph/`'s global palette (`#D20404`,
 
 This project uses a strict **two-tier geometric system**: architectural sharpness for layout structure, paired with subtle micro-rounding exclusively on interactive form/action controls.
 
-| Surface Class                                                                                                                | Border Radius               | Border Rule                                                                        | Shadow                              |
-| :--------------------------------------------------------------------------------------------------------------------------- | :-------------------------- | :--------------------------------------------------------------------------------- | :---------------------------------- |
-| **Structural Containers** (sections, masthead, cards, info panels, callouts, notices, tables, map frame, quiz panel, footer) | **`0px`** (`rounded-none`)  | `1px solid var(--color-rule)` (or full-bleed hairline between bands)               | `none`                              |
-| **Metadata Stamps** (eyebrows, status flags, date tags)                                                                      | **`0px`** (`rounded-none`)  | `1px solid` semantic border (optional)                                             | `none`                              |
-| **Interactive Controls** (`button`, `input`, `select`, `textarea`, `checkbox`, filter tags/chips, quick-search chips)        | **`2px`** (`rounded-[2px]`) | `1px solid var(--color-control-border)` (or `transparent` on solid primary button) | `none`                              |
-| **Transient Overlays** (search autocomplete dropdown, mobile menu drawer, popovers)                                          | **`2px`** (`rounded-[2px]`) | `1px solid var(--color-ink)` or `var(--color-control-border)`                      | `0 4px 12px rgba(17, 17, 17, 0.12)` |
-| **Circular Exceptions** (radio buttons, validated map point markers)                                                         | `9999px` (`rounded-full`)   | `2px solid`                                                                        | `none`                              |
+| Surface Class                                                                                                                | Border Radius               | Border Rule                                                                        | Shadow                                                                     |
+| :--------------------------------------------------------------------------------------------------------------------------- | :-------------------------- | :--------------------------------------------------------------------------------- | :------------------------------------------------------------------------- |
+| **Structural Containers** (sections, masthead, cards, info panels, callouts, notices, tables, map frame, quiz panel, footer) | **`0px`** (`rounded-none`)  | `1px solid var(--color-rule)` (or full-bleed hairline between bands)               | `none`                                                                     |
+| **Metadata Stamps** (eyebrows, status flags, date tags)                                                                      | **`0px`** (`rounded-none`)  | `1px solid` semantic border (optional)                                             | `none`                                                                     |
+| **Interactive Controls** (`button`, `input`, `select`, `textarea`, `checkbox`, filter tags/chips, quick-search chips)        | **`2px`** (`rounded-[2px]`) | `1px solid var(--color-control-border)` (or `transparent` on solid primary button) | `none`                                                                     |
+| **Transient Overlays** (search autocomplete dropdown, mobile menu drawer, popovers)                                          | **`2px`** (`rounded-[2px]`) | `1px solid var(--color-ink)` or `var(--color-control-border)`                      | `--shadow-overlay` (`shadow-overlay`: `0 4px 12px rgba(17, 17, 17, 0.12)`) |
+| **Circular Exceptions** (radio buttons, validated map point markers)                                                         | `9999px` (`rounded-full`)   | `2px solid`                                                                        | `none`                                                                     |
 
 **Prohibited Patterns:**
 
@@ -176,6 +178,7 @@ Three typefaces with non-overlapping roles, loaded with `display=swap` and clean
   - **Ghost (dark/crimson ground):** `bg-transparent text-white border border-white/50 hover:bg-white/10 hover:border-white`
   - **Inline Link:** `text-brand-600 underline decoration-brand-600/50 underline-offset-[0.2em] hover:text-brand-700 hover:decoration-brand-700`
   - **Arrow Link (section CTA):** Inline flex with `16px` `ArrowRight`, `font-semibold text-brand-600`, underline on hover.
+- **Shared `.action-button` classes:** `.action-button` (default `md` `44px` primary), `.action-button-sm` (`36px`), `.action-button-md` (`44px`), `.action-button-lg` (`48px`), `.action-button-primary`, `.action-button-ghost`, `.action-button-ghost-dark`.
 
 ### 7.2 Form Controls & Search Bar
 

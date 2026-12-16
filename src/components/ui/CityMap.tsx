@@ -1,9 +1,11 @@
 import { useEffect, useRef, useState } from 'react';
+import { ExternalLink } from 'lucide-react';
 import { map as createMap, tileLayer, marker, divIcon } from 'leaflet';
 import 'leaflet/dist/leaflet.css';
 import { mapConfig, validatedCoordinates, type MapPlace } from '../../data/map';
 
 const noPlaces: MapPlace[] = [];
+
 export default function CityMap({
   places = noPlaces,
   compact = false,
@@ -14,6 +16,7 @@ export default function CityMap({
   const container = useRef<HTMLDivElement>(null);
   const [state, setState] = useState<'loading' | 'ready' | 'error'>('loading');
   const [attempt, setAttempt] = useState(0);
+
   useEffect(() => {
     if (!container.current) return;
     const instance = createMap(container.current, {
@@ -42,6 +45,7 @@ export default function CityMap({
       const popup = document.createElement('a');
       popup.textContent = place.name;
       popup.href = place.href;
+      popup.className = 'text-link font-medium';
       marker([place.coordinates.latitude, place.coordinates.longitude], {
         title: place.name,
         icon: divIcon({
@@ -61,6 +65,7 @@ export default function CityMap({
       instance.remove();
     };
   }, [places, attempt]);
+
   return (
     <div className="map-frame">
       <div
@@ -69,18 +74,22 @@ export default function CityMap({
         aria-label="Interactive street map of the Angeles City area"
       />
       {state === 'loading' && (
-        <p className="map-status" role="status">
+        <p className="map-status" role="status" aria-live="polite">
+          <span className="mr-2 font-mono text-xs font-semibold uppercase tracking-[0.08em] text-ink-muted">
+            Map
+          </span>
           Loading street map…
         </p>
       )}
       {state === 'error' && (
-        <div className="map-status" role="status">
-          <p>
+        <div className="map-status" role="status" aria-live="polite">
+          <p className="text-ink-body">
             Map tiles could not be fully loaded. The place list remains
             available.
           </p>
           <button
-            className="text-link mt-2"
+            type="button"
+            className="action-button action-button-sm action-button-ghost mt-2"
             onClick={() => {
               setState('loading');
               setAttempt(value => value + 1);
@@ -90,11 +99,20 @@ export default function CityMap({
           </button>
         </div>
       )}
-      <p className="text-sm text-gray-700 p-3">
+      <p className="border-t border-rule bg-paper-subtle px-3 py-2.5 text-sm text-ink-muted">
         OpenStreetMap street context. Official boundaries, hazards, routes, and
         facility positions are pending.{' '}
-        <a href="https://www.openstreetmap.org/#map=12/15.15/120.58333">
+        <a
+          href="https://www.openstreetmap.org/#map=12/15.15/120.58333"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="text-link inline-flex items-baseline gap-1"
+        >
           Open larger street map
+          <ExternalLink
+            className="inline size-3.5 shrink-0 self-center"
+            aria-hidden="true"
+          />
         </a>
         .
       </p>
