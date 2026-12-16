@@ -30,7 +30,7 @@ layout is documented in `docs/system/DEVELOPMENT.md`.
 
 1. Restate the requested behavior and identify affected modules.
 2. Note integration points: routes in `src/App.tsx`, `categoryIndexMap` in
-   `src/data/yamlLoader.ts`, top-level YAML, locales, and content indexes.
+   `src/data/yamlLoader.ts` (globs category indexes), `content/site` YAML, locales, and content indexes.
 3. Consider security, data integrity, and edge cases (empty, missing,
    malformed, network failure).
 4. Decide which tests prove the behavior and which regressions are possible.

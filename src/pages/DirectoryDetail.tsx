@@ -6,7 +6,7 @@ import SourceLinks from '../components/ui/SourceLinks';
 import SEO from '../components/SEO';
 import { directoryEntries, directoryHref } from '../data/directory';
 import { cityData, formatNumber } from '../data/cityData';
-import officials from '../data/barangayOfficials.json';
+import officials from '../../content/site/barangay-officials.json';
 import { contactText } from '../lib/contacts';
 import NotFound from './NotFound';
 

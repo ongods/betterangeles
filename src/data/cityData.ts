@@ -1,4 +1,4 @@
-import data from './angeles.json';
+import data from '../../content/site/city.json';
 
 export const cityData = data;
 

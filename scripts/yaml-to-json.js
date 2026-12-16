@@ -8,7 +8,7 @@ import { fileURLToPath } from 'url';
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 
-const yamlPath = path.join(__dirname, '../src/data/services.yaml');
+const yamlPath = path.join(__dirname, '../content/site/services.yaml');
 const jsonPath = path.join(__dirname, '../src/data/services.json');
 
 try {

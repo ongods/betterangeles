@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import crypto from 'node:crypto';
 
 const readJson = path => JSON.parse(fs.readFileSync(path, 'utf8'));
-const data = readJson('src/data/angeles.json');
+const data = readJson('content/site/city.json');
 const inventory = readJson(
   'content/reference/angeles-city/publication-inventory-2026-11-07.json'
 );

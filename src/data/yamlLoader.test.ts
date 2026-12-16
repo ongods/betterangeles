@@ -50,4 +50,11 @@ describe('category loading', () => {
     expect(first.pages.length).toBeGreaterThan(0);
     expect(second).toBe(first);
   });
+
+  it('auto-registers government and nested category indexes', () => {
+    for (const slug of ['departments', 'legislative', 'city-guide']) {
+      expect(isNestedCategory(slug)).toBe(true);
+    }
+    expect(isNestedCategory('not-a-category')).toBe(false);
+  });
 });

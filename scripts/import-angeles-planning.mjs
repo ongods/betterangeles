@@ -130,7 +130,10 @@ const data = {
     ],
   })),
 };
-fs.writeFileSync('src/data/angeles.json', `${JSON.stringify(data, null, 2)}\n`);
+fs.writeFileSync(
+  'content/site/city.json',
+  `${JSON.stringify(data, null, 2)}\n`
+);
 console.log(
   `Curated ${barangays.length} barangays, ${publicSchools.length} public schools, 8 private-school seeds, 6 health units, 5 offices and 6 heritage places.`
 );

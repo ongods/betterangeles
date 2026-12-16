@@ -44,6 +44,7 @@ Application flow is `pages/composed components -> shared modules -> content`.
 - `src/data`: curated navigation, categories, and YAML loading.
 - `src/lib`: shared rendering and content utilities.
 - `src/hooks` and `src/types`: shared hooks and types.
+- `content/site`: curated structured data (category lists, city facts, officials).
 - `content/services` and `content/government`: publishable Markdown and indexes.
 - `content/reference`: retained evidence and source review snapshots.
 
@@ -82,8 +83,8 @@ Focused tests (`it.only` / `describe.only`) fail in CI.
 
 Government categories without registered indexes and incomplete source drafts
 already exist. The harness preserves the documented source gaps rather than
-inventing content. When adding a category, register its index in `yamlLoader.ts`
-and update the appropriate top-level YAML. A source-gap entry requires actual
+inventing content. When adding a category, create its folder with an `index.yaml`
+(discovered automatically) and update the top-level YAML in `content/site`. A source-gap entry requires actual
 source review; do not add one merely to silence a failure.
 
 ## Formatting and saved evidence
@@ -97,7 +98,7 @@ Published content and application code remain checked.
 The November planning import adds a separate immutable Google Doc snapshot and
 publication inventory under `content/reference/angeles-city`. The offline
 `scripts/import-angeles-planning.mjs` produces curated records in
-`src/data/angeles.json`; it does not make reference evidence a runtime dependency.
+`content/site/city.json`; it does not make reference evidence a runtime dependency.
 `scripts/qa-angeles-planning.mjs` is included in content QA and checks source
 identifiers, canonical barangay rows, snapshot integrity, inventory consistency,
 and planning-evidence exclusion from the build.

@@ -27,45 +27,23 @@ export interface CategoryIndexData {
   pages: Subcategory[];
 }
 
-// Import the YAML file as raw text
-import servicesYamlContent from './services.yaml?raw';
-import governmentActivitiesYamlContent from './government.yaml?raw';
+// Top-level category lists live in content/site/.
+import servicesYamlContent from '../../content/site/services.yaml?raw';
+import governmentActivitiesYamlContent from '../../content/site/government.yaml?raw';
 
-// Import all category index files statically
-import healthServicesIndex from '../../content/services/health-services/index.yaml?raw';
-import educationIndex from '../../content/services/education/index.yaml?raw';
-import businessIndex from '../../content/services/business/index.yaml?raw';
-import socialWelfareIndex from '../../content/services/social-welfare/index.yaml?raw';
-import agricultureFisheriesIndex from '../../content/services/agriculture-fisheries/index.yaml?raw';
-import infrastructurePublicWorksIndex from '../../content/services/infrastructure-public-works/index.yaml?raw';
-import garbageWasteDisposalIndex from '../../content/services/garbage-waste-disposal/index.yaml?raw';
-import environmentIndex from '../../content/services/environment/index.yaml?raw';
-import disasterPreparednessIndex from '../../content/services/disaster-preparedness/index.yaml?raw';
-import housingLandUseIndex from '../../content/services/housing-land-use/index.yaml?raw';
-import civilDocumentsIndex from '../../content/services/civil-documents/index.yaml?raw';
-import taxesFeesIndex from '../../content/services/taxes-fees/index.yaml?raw';
-import governmentDepartmentsIndex from '../../content/government/departments/index.yaml?raw';
-import governmentDepartmentsLegislativeIndex from '../../content/government/departments/legislative/index.yaml?raw';
-import cityGuideIndex from '../../content/government/city-guide/index.yaml?raw';
+// Every category folder under content/ with an index.yaml is registered
+// automatically; the folder name is the category slug.
+const categoryIndexFiles = import.meta.glob<string>(
+  '../../content/{services,government}/**/index.yaml',
+  { query: '?raw', import: 'default', eager: true }
+);
 
-// Create a mapping of category slugs to their YAML content
-const categoryIndexMap: { [key: string]: string } = {
-  'health-services': healthServicesIndex,
-  education: educationIndex,
-  business: businessIndex,
-  'social-welfare': socialWelfareIndex,
-  'agriculture-fisheries': agricultureFisheriesIndex,
-  'infrastructure-public-works': infrastructurePublicWorksIndex,
-  'garbage-waste-disposal': garbageWasteDisposalIndex,
-  environment: environmentIndex,
-  'disaster-preparedness': disasterPreparednessIndex,
-  'housing-land-use': housingLandUseIndex,
-  'civil-documents': civilDocumentsIndex,
-  'taxes-fees': taxesFeesIndex,
-  departments: governmentDepartmentsIndex,
-  legislative: governmentDepartmentsLegislativeIndex,
-  'city-guide': cityGuideIndex,
-};
+const categoryIndexMap: Record<string, string> = Object.fromEntries(
+  Object.entries(categoryIndexFiles).map(([path, content]) => [
+    path.split('/').slice(-2, -1)[0],
+    content,
+  ])
+);
 
 // Parse the YAML content
 export const serviceCategories: CategoryData = yaml.load(

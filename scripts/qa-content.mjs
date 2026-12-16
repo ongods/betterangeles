@@ -10,7 +10,9 @@ const sha256 = value => crypto.createHash('sha256').update(value).digest('hex');
 const normalize = text =>
   text.replace(/[*_`]/g, '').replace(/\s+/g, ' ').toLowerCase();
 const manifest = json(`${referenceDirectory}/source-manifest.json`);
-const categories = yaml.load(fs.readFileSync('src/data/services.yaml', 'utf8'));
+const categories = yaml.load(
+  fs.readFileSync('content/site/services.yaml', 'utf8')
+);
 const pages = new Map();
 const missing = [];
 const knownMissing = new Set(

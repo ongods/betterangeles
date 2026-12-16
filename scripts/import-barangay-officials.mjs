@@ -6,7 +6,7 @@ const snapshot = JSON.parse(
     'utf8'
   )
 );
-const city = JSON.parse(await readFile('src/data/angeles.json', 'utf8'));
+const city = JSON.parse(await readFile('content/site/city.json', 'utf8'));
 const rows = snapshot.tabs
   .find(tab => tab.title === 'Scraped website data')
   .text.map(item => item.text.trim());
@@ -35,7 +35,7 @@ const officials = Array.from({ length: 33 }, (_, index) => {
 if (new Set(officials.map(item => item.barangayId)).size !== 33)
   throw new Error('Expected 33 unique barangays.');
 await writeFile(
-  'src/data/barangayOfficials.json',
+  'content/site/barangay-officials.json',
   JSON.stringify(officials, null, 2) + '\n'
 );
 console.log(

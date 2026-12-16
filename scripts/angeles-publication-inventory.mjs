@@ -6,7 +6,7 @@ const root = 'content/reference/angeles-city';
 const snapshotPath = `${root}/planning-document-2026-11-07.json`;
 const snapshot = JSON.parse(fs.readFileSync(snapshotPath, 'utf8'));
 const categories = yaml.load(
-  fs.readFileSync('src/data/services.yaml', 'utf8')
+  fs.readFileSync('content/site/services.yaml', 'utf8')
 ).categories;
 const pages = categories.flatMap(category => {
   const index = yaml.load(

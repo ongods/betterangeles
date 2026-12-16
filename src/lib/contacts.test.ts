@@ -1,6 +1,6 @@
 import { expect, it } from 'vitest';
 import { contactText, telephoneHref } from './contacts';
-import officials from '../data/barangayOfficials.json';
+import officials from '../../content/site/barangay-officials.json';
 import { cityData } from '../data/cityData';
 it('keeps the 33 captain rows qualified and never enables unverified call links', () => {
   expect(new Set(officials.map(item => item.barangayId)).size).toBe(33);
