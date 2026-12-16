@@ -16,7 +16,7 @@ import {
   type MarkdownContent,
 } from '../lib/markdownLoader';
 import { createMarkdownComponents } from '../lib/markdownComponents';
-import { type TypographyTheme } from '../lib/typographyThemes';
+import { getTypographyTheme } from '../lib/typographyThemes';
 import {
   serviceCategories,
   governmentCategories,
@@ -34,11 +34,6 @@ interface DocumentProps {
   categoryOverride?: string;
   slugOverride?: string;
 }
-
-const civicMarkdownTheme: TypographyTheme = {
-  name: 'civic',
-  components: {},
-};
 
 const serviceSubNavItems: SubNavItem[] = [
   { label: 'All services', href: '/services' },
@@ -61,6 +56,7 @@ const cityGuideSubNavItems: SubNavItem[] = [
 ];
 
 export default function Document({
+  theme,
   categoryType,
   categoryOverride,
   slugOverride,
@@ -78,7 +74,9 @@ export default function Document({
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState<string | null>(null);
 
-  const markdownComponents = createMarkdownComponents(civicMarkdownTheme);
+  const markdownComponents = createMarkdownComponents(
+    getTypographyTheme(theme)
+  );
 
   const [breadcrumbs, setBreadcrumbs] = useState([
     { label: 'Home', href: '/' },

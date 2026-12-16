@@ -33,38 +33,37 @@ export interface TypographyTheme {
   };
 }
 
-// Default theme with Tailwind classes
+// Default civic theme using Angeles City design system tokens
 export const defaultTheme: TypographyTheme = {
   name: 'default',
   components: {
-    h1: 'text-3xl font-bold mb-6 mt-2',
-    h2: 'text-2xl font-semibold mb-4 mt-10',
-    h3: 'text-2xl font-medium text-gray-800 mb-4 mt-6 ',
-    h4: 'text-xl text-gray-800 mb-3 mt-5 ',
-    h5: 'text-lg text-gray-800 mb-3 mt-4 ',
-    h6: 'text-base text-gray-800 mb-3 mt-4 ',
-    p: 'text-base text-gray-700 mb-4 leading-relaxed ',
-    small: 'text-sm text-gray-600 mb-3 ',
-    ul: 'list-none mb-6 space-y-4 pl-0',
-    ol: 'list-none mb-6 space-y-4 pl-0',
-    li: 'text-base text-gray-700 leading-relaxed relative pl-6 mb-2 before:content-["•"] before:absolute before:left-0 before:text-gray-700 before:font-bold before:text-lg ',
-    'li.ordered':
-      'text-base text-gray-700 leading-relaxed relative pl-8 mb-2 before:content-[counter(list-item)] before:absolute before:left-0 before:text-gray-700 before:font-bold before:text-base before:counter-increment-[list-item] ',
+    h1: 'mb-6 font-display text-[1.75rem] font-bold leading-[1.18] tracking-[-0.02em] text-ink md:text-[2.25rem]',
+    h2: 'mb-4 mt-10 border-t border-rule pt-6 font-display text-[1.375rem] font-bold leading-[1.22] tracking-[-0.015em] text-ink md:text-[1.75rem]',
+    h3: 'mb-3 mt-7 font-display text-[1.125rem] font-semibold leading-[1.3] tracking-[-0.01em] text-ink md:text-[1.25rem]',
+    h4: 'mb-2 mt-5 font-display text-base font-semibold leading-[1.35] tracking-[-0.005em] text-ink md:text-[1.0625rem]',
+    h5: 'mb-2 mt-4 font-display text-sm font-semibold text-ink',
+    h6: 'mb-2 mt-4 font-display text-sm font-medium text-ink-muted',
+    p: 'mb-4 max-w-[65ch] text-base leading-[1.6] text-ink-body',
+    small: 'mb-3 text-sm text-ink-muted',
+    ul: 'mb-6 max-w-[65ch] list-disc space-y-2.5 pl-6 text-base leading-[1.6] text-ink-body',
+    ol: 'mb-6 max-w-[65ch] list-decimal space-y-2.5 pl-6 text-base leading-[1.6] text-ink-body',
+    li: 'text-ink-body',
+    'li.ordered': 'text-ink-body',
     blockquote:
-      'border-l-4 border-blue-600 pl-6 py-4 mb-6 bg-blue-50 text-gray-700 italic text-base leading-relaxed ',
-    code: 'bg-gray-100 text-gray-800 px-2 py-1 rounded text-sm font-mono border',
-    pre: 'bg-gray-900 text-gray-100 p-4 rounded-lg overflow-x-auto mb-6 border font-mono text-sm leading-relaxed',
-    a: 'text-blue-600 hover:text-blue-800 underline font-medium transition-colors duration-200 ',
-    strong: 'font-bold text-gray-900 ',
-    em: 'italic text-gray-700 ',
-    hr: 'border-t-2 border-gray-300 my-8',
+      'my-6 max-w-[65ch] rounded-none border border-rule border-l-4 border-l-info-border bg-info-bg p-5 not-italic text-info-ink',
+    code: 'rounded-[2px] border border-rule bg-paper-subtle px-1.5 py-0.5 font-mono text-sm text-ink',
+    pre: 'my-6 overflow-x-auto rounded-none border border-obsidian bg-obsidian p-4 font-mono text-sm leading-relaxed text-paper',
+    a: 'font-medium text-brand-600 underline decoration-brand-600/50 underline-offset-[0.2em] transition-colors duration-150 hover:text-brand-700 hover:decoration-brand-700',
+    strong: 'font-semibold text-ink',
+    em: 'italic text-ink-body',
+    hr: 'my-8 border-t border-rule',
     table:
-      'w-full border-collapse border border-gray-300 rounded-lg overflow-hidden min-w-max',
-    thead: 'bg-gray-50',
+      'my-6 w-full border-collapse rounded-none border border-rule text-left text-sm tabular-nums',
+    thead: '',
     tbody: '',
-    tr: 'border-b border-gray-200 hover:bg-gray-50 transition-colors [&:hover_td:first-child]:bg-gray-100',
-    th: 'text-left py-4 px-6 font-semibold text-gray-800 border-r border-gray-300 text-base ',
-    td: 'py-4 px-6 text-gray-700 border-r border-gray-300 text-base ',
+    tr: 'border-b border-rule transition-colors hover:bg-paper-subtle',
+    th: 'border-b border-rule-strong bg-paper-subtle px-4 py-3 font-mono text-xs font-semibold uppercase tracking-[0.08em] text-ink',
+    td: 'border-b border-rule px-4 py-3 align-top text-ink-body',
   },
 };
 
