@@ -3,6 +3,7 @@ import crypto from 'node:crypto';
 import fs from 'node:fs';
 import vm from 'node:vm';
 import yaml from 'js-yaml';
+import { pageStructureProblems } from './qa-page-structure.mjs';
 
 const referenceDirectory = 'content/reference/angeles-city';
 const json = file => JSON.parse(fs.readFileSync(file, 'utf8'));
@@ -47,6 +48,12 @@ for (const category of categories.categories) {
       continue;
     }
     const text = fs.readFileSync(file, 'utf8');
+    const structureProblems = pageStructureProblems(text);
+    assert.deepEqual(
+      structureProblems,
+      [],
+      `Page structure: ${file}\n- ${structureProblems.join('\n- ')}`
+    );
     assert(
       !/lapu.?lapu|cebu|\{[A-Z_]+\}/i.test(text),
       `Wrong locality or unresolved template: ${file}`
