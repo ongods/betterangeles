@@ -136,7 +136,7 @@ export default function Culture() {
               type="button"
               onClick={refresh}
               disabled={refreshing}
-              className="action-button action-button-md"
+              className="action-button action-button-md action-button-ghost"
             >
               <RefreshCw className="size-4 shrink-0" aria-hidden="true" />
               {refreshing ? 'Refreshing…' : 'Refresh updates'}

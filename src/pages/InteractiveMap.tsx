@@ -1,6 +1,7 @@
 import { useMemo, useState } from 'react';
-import { ExternalLink } from 'lucide-react';
+import { ChevronDown, ExternalLink, SlidersHorizontal } from 'lucide-react';
 import { Link, useSearchParams } from 'react-router-dom';
+import { useUrlQueryParam } from '../hooks/useUrlQueryParam';
 import SEO from '../components/SEO';
 import Breadcrumbs from '../components/ui/Breadcrumbs';
 import CityMap from '../components/ui/CityMap';
@@ -21,9 +22,19 @@ const layerLabelById = new Map<string, string>(mapLayers);
 
 export default function InteractiveMap() {
   const [params, setParams] = useSearchParams();
-  const query = params.get('q') ?? '';
+  const urlQuery = params.get('q') ?? '';
   const layers = params.getAll('layer');
   const [showMap, setShowMap] = useState(true);
+  const [layersOpen, setLayersOpen] = useState(false);
+
+  const updateQuery = (value: string) => {
+    const next = new URLSearchParams(params);
+    if (value) next.set('q', value);
+    else next.delete('q');
+    setParams(next, { replace: true });
+  };
+
+  const [query, setQuery] = useUrlQueryParam(urlQuery, updateQuery);
   const [locationStatus, setLocationStatus] = useState('');
   const [origin, setOrigin] = useState<{
     latitude: number;
@@ -33,8 +44,8 @@ export default function InteractiveMap() {
   const [longitude, setLongitude] = useState('');
 
   const entries = useMemo(
-    () => searchMapPlaces(params.get('q') ?? '', params.getAll('layer')),
-    [params]
+    () => searchMapPlaces(query, params.getAll('layer')),
+    [query, params]
   );
   const verified = useMemo(
     () => entries.filter(item => validatedCoordinates(item.coordinates)),
@@ -53,13 +64,6 @@ export default function InteractiveMap() {
         return first - second;
       })
     : entries;
-
-  const updateQuery = (value: string) => {
-    const next = new URLSearchParams(params);
-    if (value) next.set('q', value);
-    else next.delete('q');
-    setParams(next, { replace: true });
-  };
 
   const toggleLayer = (id: string) => {
     const next = new URLSearchParams(params);
@@ -146,10 +150,42 @@ export default function InteractiveMap() {
                   id="map-search"
                   type="search"
                   value={query}
-                  onChange={event => updateQuery(event.target.value)}
-                  placeholder="School, office, or heritage place"
+                  onChange={event => setQuery(event.target.value)}
+                  placeholder="School, office, or place…"
                 />
-                <fieldset className="mt-6 border-t border-rule pt-5">
+                <button
+                  type="button"
+                  className={`mt-4 inline-flex min-h-11 w-full items-center justify-between gap-2 rounded-[2px] border px-3.5 text-sm font-semibold text-ink transition-colors duration-150 lg:hidden ${
+                    layersOpen
+                      ? 'border-ink bg-paper-tint'
+                      : 'border-control-border bg-paper hover:border-ink hover:bg-paper-subtle'
+                  }`}
+                  aria-expanded={layersOpen}
+                  aria-controls="map-layer-filters"
+                  onClick={() => setLayersOpen(prev => !prev)}
+                >
+                  <span className="inline-flex items-center gap-2">
+                    <SlidersHorizontal className="size-4" aria-hidden="true" />
+                    <span>
+                      {layersOpen ? 'Hide map layers' : 'Map layers'}
+                      {layers.length ? ` (${layers.length})` : ''}
+                    </span>
+                  </span>
+                  <ChevronDown
+                    className={`size-4 shrink-0 transition-transform duration-150 ${
+                      layersOpen ? 'rotate-180' : ''
+                    }`}
+                    aria-hidden="true"
+                  />
+                </button>
+                <fieldset
+                  id="map-layer-filters"
+                  className={
+                    layersOpen
+                      ? 'mt-5 border-t border-rule pt-5'
+                      : 'mt-5 hidden border-t border-rule pt-5 lg:block'
+                  }
+                >
                   <legend className="font-mono text-xs font-semibold uppercase tracking-[0.08em] text-ink">
                     Map layers
                   </legend>
@@ -229,9 +265,13 @@ export default function InteractiveMap() {
                 </Text>
               </div>
 
-              <details className="my-6 rounded-none border border-rule bg-paper p-5 sm:p-6">
-                <summary className="flex min-h-11 cursor-pointer items-center justify-between gap-3 font-display text-lg font-semibold text-ink">
-                  Find nearby services
+              <details className="group my-6 rounded-none border border-rule bg-paper p-5 sm:p-6">
+                <summary className="flex min-h-11 cursor-pointer list-none items-center justify-between gap-3 font-display text-lg font-semibold text-ink [&::-webkit-details-marker]:hidden">
+                  <span>Find nearby services</span>
+                  <ChevronDown
+                    className="size-4 shrink-0 text-ink-muted transition-transform duration-150 group-open:rotate-180"
+                    aria-hidden="true"
+                  />
                 </summary>
                 <Text size="sm" measure className="mb-4 mt-2 text-ink-muted">
                   Distance sorting becomes available as facility positions are

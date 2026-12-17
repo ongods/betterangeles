@@ -115,7 +115,7 @@ export default function BrowseTopics() {
               <li key={to}>
                 <Link
                   to={to}
-                  className="inline-flex h-9 items-center gap-1.5 rounded-[2px] border border-control-border bg-paper px-3 text-sm font-medium text-ink no-underline transition-colors duration-150 hover:border-ink hover:bg-paper-subtle"
+                  className="inline-flex min-h-11 items-center gap-1.5 rounded-[2px] border border-control-border bg-paper px-3 text-sm font-medium text-ink no-underline transition-colors duration-150 hover:border-ink hover:bg-paper-subtle"
                 >
                   <span>{label}</span>
                   <ArrowRight

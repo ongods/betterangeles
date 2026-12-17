@@ -1,5 +1,6 @@
 import { ArrowRight } from 'lucide-react';
 import { Link, useSearchParams } from 'react-router-dom';
+import { useUrlQueryParam } from '../hooks/useUrlQueryParam';
 import Section from '../components/ui/Section';
 import { Heading } from '../components/ui/Heading';
 import { Text } from '../components/ui/Text';
@@ -15,10 +16,9 @@ import {
 
 export default function Transparency() {
   const [params, setParams] = useSearchParams();
-  const query = params.get('q') ?? '';
+  const urlQuery = params.get('q') ?? '';
   const kind = params.get('kind') ?? '';
   const year = params.get('year') ?? '';
-  const records = searchPublicRecords(query, kind, year);
 
   const update = (key: string, value: string) => {
     const next = new URLSearchParams(params);
@@ -26,6 +26,11 @@ export default function Transparency() {
     else next.delete(key);
     setParams(next, { replace: true });
   };
+
+  const [query, setQuery] = useUrlQueryParam(urlQuery, value =>
+    update('q', value)
+  );
+  const records = searchPublicRecords(query, kind, year);
 
   return (
     <>
@@ -66,7 +71,7 @@ export default function Transparency() {
                 id="record-query"
                 type="search"
                 value={query}
-                onChange={event => update('q', event.target.value)}
+                onChange={event => setQuery(event.target.value)}
                 placeholder="Project, notice, or document"
               />
             </div>
@@ -148,61 +153,72 @@ export default function Transparency() {
           )}
 
           {records.length > 0 && (
-            <div
-              className="table-scroll"
-              role="region"
-              aria-label="Public record table"
-              tabIndex={0}
-            >
-              <table className="records-table">
-                <caption>
+            <>
+              <div className="border border-b-0 border-rule bg-paper-subtle px-4 py-3 font-mono text-xs font-medium uppercase tracking-[0.08em] text-ink-muted">
+                <p>
                   Available records · Amounts describe different financial
                   measures and must not be added together
-                </caption>
-                <thead>
-                  <tr>
-                    <th scope="col">Record</th>
-                    <th scope="col">Period / date</th>
-                    <th scope="col">Amount and type</th>
-                    <th scope="col">Evidence</th>
-                  </tr>
-                </thead>
-                <tbody>
-                  {records.map(item => (
-                    <tr key={item.id}>
-                      <th scope="row">
-                        <span className="mb-1.5 block font-mono text-xs font-medium uppercase tracking-[0.08em] text-ink-muted">
-                          {item.kind}
-                        </span>
-                        <Link
-                          to={`/transparency/${item.id}`}
-                          className="text-link font-display text-base font-semibold"
-                        >
-                          {item.title}
-                        </Link>
-                      </th>
-                      <td className="text-sm tabular-nums text-ink-body">
-                        {item.referenceDate}
-                      </td>
-                      <td>
-                        <span className="mb-1 block font-display text-base font-semibold tabular-nums text-ink">
-                          {formatRecordAmount(item)}
-                        </span>
-                        <span className="block text-sm text-ink-muted">
-                          {item.amountType ?? 'Document; no monetary figure'}
-                        </span>
-                      </td>
-                      <td>
-                        <span className="inline-block border border-rule bg-paper-subtle px-2 py-0.5 font-mono text-xs font-medium uppercase tracking-[0.08em] text-ink-muted">
-                          {item.evidence}
-                        </span>
-                        <SourceLinks ids={item.sourceIds} />
-                      </td>
+                </p>
+                <p className="mt-1 text-ink sm:hidden">
+                  Swipe table sideways to view all columns →
+                </p>
+              </div>
+              <div
+                className="table-scroll"
+                role="region"
+                aria-label="Public record table"
+                tabIndex={0}
+              >
+                <table className="records-table">
+                  <caption className="sr-only">
+                    Available records · Amounts describe different financial
+                    measures and must not be added together
+                  </caption>
+                  <thead>
+                    <tr>
+                      <th scope="col">Record</th>
+                      <th scope="col">Period / date</th>
+                      <th scope="col">Amount and type</th>
+                      <th scope="col">Evidence</th>
                     </tr>
-                  ))}
-                </tbody>
-              </table>
-            </div>
+                  </thead>
+                  <tbody>
+                    {records.map(item => (
+                      <tr key={item.id}>
+                        <th scope="row">
+                          <span className="mb-1.5 block font-mono text-xs font-medium uppercase tracking-[0.08em] text-ink-muted">
+                            {item.kind}
+                          </span>
+                          <Link
+                            to={`/transparency/${item.id}`}
+                            className="text-link font-display text-base font-semibold"
+                          >
+                            {item.title}
+                          </Link>
+                        </th>
+                        <td className="text-sm tabular-nums text-ink-body">
+                          {item.referenceDate}
+                        </td>
+                        <td>
+                          <span className="mb-1 block font-display text-base font-semibold tabular-nums text-ink">
+                            {formatRecordAmount(item)}
+                          </span>
+                          <span className="block text-sm text-ink-muted">
+                            {item.amountType ?? 'Document; no monetary figure'}
+                          </span>
+                        </td>
+                        <td>
+                          <span className="inline-block border border-rule bg-paper-subtle px-2 py-0.5 font-mono text-xs font-medium uppercase tracking-[0.08em] text-ink-muted">
+                            {item.evidence}
+                          </span>
+                          <SourceLinks ids={item.sourceIds} />
+                        </td>
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
+            </>
           )}
         </Section>
 

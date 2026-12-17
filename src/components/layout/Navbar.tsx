@@ -51,12 +51,14 @@ export default function Navbar() {
   useEffect(() => {
     if (!open) return;
 
-    const getFocusables = () =>
-      Array.from(
+    const getFocusables = () => [
+      ...(toggle.current ? [toggle.current] : []),
+      ...Array.from(
         nav.current?.querySelectorAll<HTMLElement>(focusableSelector) ?? []
-      );
+      ),
+    ];
 
-    getFocusables()[0]?.focus();
+    nav.current?.querySelector<HTMLElement>(focusableSelector)?.focus();
 
     const handleKeyDown = (event: KeyboardEvent) => {
       if (event.key === 'Escape') {
@@ -73,8 +75,12 @@ export default function Navbar() {
 
       const first = focusables[0];
       const last = focusables[focusables.length - 1];
+      const insideDrawer = Boolean(
+        nav.current?.contains(document.activeElement) ||
+        document.activeElement === toggle.current
+      );
 
-      if (!nav.current?.contains(document.activeElement)) {
+      if (!insideDrawer) {
         event.preventDefault();
         first.focus();
       } else if (event.shiftKey && document.activeElement === first) {
@@ -123,8 +129,9 @@ export default function Navbar() {
         Skip to main content
       </a>
       <div className="bg-obsidian text-gray-200">
-        <div className="civic-container flex min-h-9 flex-wrap items-center justify-between gap-x-4 gap-y-1 py-2 text-xs">
-          <span>
+        <div className="civic-container flex min-h-9 flex-wrap items-center justify-between gap-x-4 gap-y-1 py-0.5 text-xs">
+          <span className="sm:hidden">BetterAngeles · Angeles City guide</span>
+          <span className="hidden sm:inline">
             BetterAngeles · Independent community guide to Angeles City,
             Pampanga
           </span>
@@ -136,7 +143,7 @@ export default function Navbar() {
               href={site.officialUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-1 rounded-[2px] text-paper underline decoration-paper/50 underline-offset-[0.2em] transition-colors duration-150 hover:decoration-paper"
+              className="inline-flex min-h-11 items-center gap-1 rounded-[2px] text-paper underline decoration-paper/50 underline-offset-[0.2em] transition-colors duration-150 hover:decoration-paper"
             >
               angelescity.gov.ph
               <ExternalLink className="size-3.5 shrink-0" aria-hidden="true" />

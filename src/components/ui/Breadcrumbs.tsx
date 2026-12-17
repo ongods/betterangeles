@@ -48,34 +48,34 @@ const Breadcrumbs: React.FC<BreadcrumbsProps> = ({ items, className }) => {
       className={cn('text-sm text-ink-muted', className)}
       aria-label="Breadcrumb"
     >
-      <ol className="flex flex-wrap items-center gap-x-1.5 gap-y-1">
+      <ol className="flex flex-wrap items-start gap-x-1.5 gap-y-1">
         {breadcrumbItems.map((item, index) => (
           <li
             key={item.href ?? `${item.label}-${index}`}
-            className="inline-flex items-center gap-1.5"
+            className="inline-flex items-start gap-1.5"
           >
             {index === 0 && (
               <Home
-                className="size-4 shrink-0 text-ink-muted"
+                className="mt-2.5 size-4 shrink-0 text-ink-muted"
                 aria-hidden="true"
               />
             )}
             {index > 0 && (
               <ChevronRight
-                className="size-4 shrink-0 text-rule-strong"
+                className="mt-2.5 size-4 shrink-0 text-rule-strong"
                 aria-hidden="true"
               />
             )}
             {item.href ? (
               <Link
                 to={item.href}
-                className="inline-flex min-h-11 items-center rounded-[2px] text-brand-600 underline decoration-brand-600/50 underline-offset-[0.2em] transition-colors duration-150 hover:text-brand-700 hover:decoration-brand-700"
+                className="-my-1 inline-flex min-h-11 items-center rounded-[2px] py-2 leading-snug text-brand-600 underline decoration-brand-600/50 underline-offset-[0.2em] transition-colors duration-150 hover:text-brand-700 hover:decoration-brand-700"
               >
                 {formatLabel(item.label)}
               </Link>
             ) : (
               <span
-                className="inline-flex min-h-11 items-center font-medium text-ink"
+                className="-my-1 inline-flex min-h-11 items-center py-2 font-medium leading-snug text-ink"
                 aria-current="page"
               >
                 {formatLabel(item.label)}

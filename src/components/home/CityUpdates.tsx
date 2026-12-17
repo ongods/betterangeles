@@ -97,7 +97,7 @@ export default function CityUpdates() {
         </div>
         <button
           type="button"
-          className="action-button action-button-sm action-button-ghost"
+          className="action-button action-button-md action-button-ghost"
           disabled={isRefreshing}
           onClick={refresh}
         >

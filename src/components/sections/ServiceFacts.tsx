@@ -1,4 +1,4 @@
-import { ExternalLink } from 'lucide-react';
+import { ChevronDown, ExternalLink } from 'lucide-react';
 import { Heading } from '../ui/Heading';
 import SourceLinks from '../ui/SourceLinks';
 import { serviceMetadata } from '../../data/serviceMetadata';
@@ -11,7 +11,11 @@ export default function ServiceFacts({ serviceKey }: { serviceKey: string }) {
   const unknown = 'Not confirmed. Check with the responsible office.';
 
   return (
-    <section className="service-facts mb-8" aria-label="Plan your application">
+    <section
+      id="service-facts"
+      className="service-facts mb-8"
+      aria-label="Plan your application"
+    >
       <p className="mb-1 font-mono text-xs font-semibold uppercase tracking-[0.08em] text-ink-muted">
         Official service summary
       </p>
@@ -111,9 +115,13 @@ export default function ServiceFacts({ serviceKey }: { serviceKey: string }) {
               </Heading>
               <div className="divide-y divide-rule border-t border-rule">
                 {details.faqs.map(faq => (
-                  <details key={faq.question} className="py-2">
-                    <summary className="flex min-h-11 cursor-pointer items-center justify-between gap-3 py-1 text-sm font-semibold text-ink">
-                      {faq.question}
+                  <details key={faq.question} className="group py-2">
+                    <summary className="flex min-h-11 cursor-pointer list-none items-center justify-between gap-3 py-1 text-sm font-semibold text-ink [&::-webkit-details-marker]:hidden">
+                      <span>{faq.question}</span>
+                      <ChevronDown
+                        className="size-4 shrink-0 text-ink-muted transition-transform duration-150 group-open:rotate-180"
+                        aria-hidden="true"
+                      />
                     </summary>
                     <p className="mt-2 pb-2 text-sm leading-relaxed text-ink-body">
                       {faq.answer}

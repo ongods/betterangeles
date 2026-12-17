@@ -184,6 +184,18 @@
   }
   * {
     scrollbar-color: var(--color-rule-strong) var(--color-paper-subtle);
+    outline-color: var(--color-brand-600);
+  }
+  .dark-surface *,
+  .bg-obsidian *,
+  .bg-brand-800 * {
+    outline-color: var(--color-paper);
+  }
+  .dark-surface .bg-paper *,
+  .dark-surface .bg-heritage-cream *,
+  .bg-obsidian .bg-paper *,
+  .bg-brand-800 .bg-paper * {
+    outline-color: var(--color-brand-600);
   }
   a {
     text-underline-offset: 0.2em;
@@ -228,6 +240,21 @@
   }
   .civic-nav-link[aria-current] {
     @apply border-brand-500 font-semibold text-ink;
+  }
+  #mobile-navigation .civic-nav-link {
+    @apply border-b-0 border-l-[3px] border-l-transparent;
+  }
+  #mobile-navigation .civic-nav-link[aria-current] {
+    @apply border-l-brand-500 bg-paper-tint;
+  }
+  .subnav-list {
+    scrollbar-width: none;
+  }
+  .subnav-list::-webkit-scrollbar {
+    display: none;
+  }
+  .subnav-rail a:focus-visible {
+    outline-offset: -3px;
   }
   .action-button {
     @apply inline-flex h-11 items-center justify-center gap-2 whitespace-nowrap rounded-[2px] border border-transparent bg-brand-500 px-5 py-2.5 text-sm font-semibold text-paper no-underline transition-colors duration-150 hover:bg-brand-600 active:bg-brand-700 disabled:cursor-not-allowed disabled:opacity-50;
@@ -299,6 +326,15 @@
   .facts-grid > div {
     @apply border-b border-rule py-4;
   }
+  .facts-grid > div:last-child {
+    @apply border-b-0;
+  }
+  @media (min-width: 40rem) {
+    .facts-grid:not(.service-facts .facts-grid)
+      > div:nth-last-child(2):nth-child(odd) {
+      @apply border-b-0;
+    }
+  }
   .facts-grid dt {
     @apply mb-1.5 font-mono text-xs font-medium uppercase tracking-[0.08em] text-ink-muted;
   }
@@ -332,7 +368,7 @@
     @apply text-paper;
   }
   .hero-chip {
-    @apply inline-flex h-9 items-center rounded-[2px] border border-paper/35 bg-obsidian/20 px-3.5 text-sm font-medium no-underline transition-colors duration-150 hover:border-paper hover:bg-obsidian/35;
+    @apply inline-flex min-h-11 items-center rounded-[2px] border border-paper/35 bg-obsidian/20 px-3.5 text-sm font-medium no-underline transition-colors duration-150 hover:border-paper hover:bg-obsidian/35;
   }
   .hero-shortcut {
     @apply flex min-h-11 items-center justify-between gap-3 py-2.5 text-sm font-semibold no-underline transition-colors duration-150 hover:bg-paper/10 hover:underline;
@@ -350,13 +386,13 @@
     @apply font-mono text-xs uppercase tracking-[0.08em] text-ink-muted;
   }
   .filter-tag {
-    @apply inline-flex h-9 items-center gap-2 rounded-[2px] border border-brand-200 bg-brand-50 px-3 text-sm font-medium text-brand-700 transition-colors duration-150 hover:bg-brand-100;
+    @apply inline-flex min-h-11 items-center gap-2 rounded-[2px] border border-brand-200 bg-brand-50 px-3 text-sm font-medium text-brand-700 transition-colors duration-150 hover:bg-brand-100;
   }
   .topic-links {
     @apply flex flex-wrap gap-2;
   }
   .topic-links button {
-    @apply inline-flex min-h-9 items-center rounded-[2px] border border-control-border bg-paper px-3 py-1.5 text-sm font-medium text-ink transition-colors duration-150 hover:border-ink hover:bg-paper-subtle;
+    @apply inline-flex min-h-11 items-center rounded-[2px] border border-control-border bg-paper px-3 py-1.5 text-sm font-medium text-ink transition-colors duration-150 hover:border-ink hover:bg-paper-subtle;
   }
   .topic-links button[aria-pressed='true'] {
     @apply border-brand-500 bg-brand-500 text-paper hover:border-brand-600 hover:bg-brand-600;
@@ -488,7 +524,7 @@
     @apply block text-sm font-normal text-ink-muted;
   }
   .map-results {
-    @apply max-h-[42rem] divide-y divide-rule overflow-y-auto border-y border-rule pr-2;
+    @apply divide-y divide-rule border-y border-rule lg:max-h-[42rem] lg:overflow-y-auto lg:pl-1 lg:pr-2;
   }
   .quiz-panel {
     @apply rounded-none border border-rule bg-paper p-6 sm:p-8;
