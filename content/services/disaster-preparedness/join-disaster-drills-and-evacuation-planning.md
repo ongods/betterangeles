@@ -1,6 +1,6 @@
 # Join disaster drills and evacuation planning — Angeles City
 
-Information about participating in disaster drills and evacuation planning activities.
+See how ACDRRMO coordinates DRRM trainings and planning in Angeles City, and where to ask about upcoming drills.
 
 > Based on Angeles City Government public information articles published October 7 and October 15, 2026, emergency hotline listings retrieved December 16, 2026, and a legacy April 2014 office portal page where noted. Current drill schedules, sign-up steps, and direct office contact lines are not published in 2026 city documents; confirm arrangements with the office before visiting.
 

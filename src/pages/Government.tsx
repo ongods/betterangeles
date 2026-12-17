@@ -53,6 +53,13 @@ const sections = [
     description:
       'Read the available eBPLS charter. Its scope is business permits; it does not cover every city office.',
   },
+  {
+    eyebrow: 'Schedule',
+    title: 'Office Schedules',
+    href: '/government/departments/office-schedules',
+    description:
+      'City Hall compressed workweek guidance and department schedule notes.',
+  },
 ];
 
 export default function Government() {
@@ -140,13 +147,15 @@ export default function Government() {
 
             <Section ground="paper">
               <p className="mb-2 font-mono text-xs font-semibold uppercase tracking-[0.08em] text-ink-muted">
-                October 2026 collection
+                Published office records
               </p>
               <Heading level={2}>Published office contacts</Heading>
               <Text measure className="mb-6">
-                These records were collected in October 2026. Confirm current
-                staff, working lines, locations, and hours with the office. They
-                are not a verified current hotline directory.
+                These records combine October 2026 baseline collections and
+                December 2026 research updates. Each card cites its dated
+                sources; confirm current staff, working lines, locations, and
+                hours with the office. They are not a verified current hotline
+                directory.
               </Text>
               <div className="grid grid-cols-1 gap-px border border-rule bg-rule md:grid-cols-2">
                 {cityData.offices.map(office => (

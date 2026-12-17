@@ -298,14 +298,6 @@
       "title": "Angeles City Water District Contact Us page, retrieved December 16, 2026",
       "url": "https://www.angelescitywd.gov.ph/contactus.php"
     },
-    "research20261217:S24": {
-      "title": "Pag-IBIG Fund 4PH registration portal, retrieved December 16, 2026",
-      "url": "https://www.pagibigfundservices.com/MagpalistaSa4PH/"
-    },
-    "research20261217:S25": {
-      "title": "Angeles City Stable Internal Peace and Security proclamation, October 15, 2026 (CIO Angeles City)",
-      "url": "https://angelescity.gov.ph/%f0%9d%90%80%f0%9d%90%a7%f0%9d%90%a0%f0%9d%90%9e%f0%9d%90%a5%f0%9d%90%9e%f0%9d%90%ac-%f0%9d%90%82%f0%9d%90%a2%f0%9d%90%ad%f0%9d%90%b2-%f0%9d%90%8e%f0%9d%90%9f%f0%9d%90%9f%f0%9d%90%a2%f0%9d%90%9c/"
-    },
     "research20261217:S26": {
       "title": "Angeles City Tourism Office contact page, modified September 15, 2026, retrieved December 16, 2026",
       "url": "https://tourism.angelescity.gov.ph/contact-us/"
@@ -1084,8 +1076,8 @@
       "id": "office-1",
       "name": "Tourism",
       "details": "(045) 625 2286; acto@angelescity.gov.ph; City Hall, Pulung Maragul",
-      "evidence": "S35 • Verified published contact",
-      "sourceIds": ["doc20261028:S35"]
+      "evidence": "S35, research20261217:S26 • Verified published contact (reconfirmed December 16, 2026)",
+      "sourceIds": ["doc20261028:S35", "research20261217:S26"]
     },
     {
       "id": "office-2",

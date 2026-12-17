@@ -1,6 +1,6 @@
 # Get veterinary services for livestock — Angeles City
 
-Access veterinary services for your livestock and farm animals from local government veterinarians.
+Learn about Angeles City Veterinary Office livestock support and free anti-rabies vaccination services.
 
 > Based on Angeles City Government public information reports published October 5 and October 15, 2026. The city has not published a Citizen's Charter checklist, clinical livestock fee schedule, processing time, or direct office telephone and email for the City Veterinary Office; confirm current arrangements before visiting.
 

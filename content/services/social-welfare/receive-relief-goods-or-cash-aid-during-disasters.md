@@ -1,6 +1,6 @@
 # Receive relief goods or cash aid during disasters — Angeles City
 
-How to access relief goods and cash assistance during natural disasters and emergencies.
+See how CSWDO, Angeles City barangays, and DSWD Field Office III handle disaster relief and calamity assistance.
 
 > Based on an Angeles City Government report published October 7, 2026 and the Department of Social Welfare and Development (DSWD) Field Office III portal retrieved December 16, 2026. The city has not published a Citizen's Charter checklist, relief-goods distribution schedule, or flat cash-aid entitlement for disasters; confirm current procedures with your barangay or the City Social Welfare and Development Office (CSWDO).
 

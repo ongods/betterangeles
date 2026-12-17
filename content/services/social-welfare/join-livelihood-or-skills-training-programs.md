@@ -1,6 +1,6 @@
 # Join livelihood or skills training programs — Angeles City
 
-Participate in livelihood and skills training programs offered by your local government.
+Find Angeles City livelihood programs through PESO, City College of Angeles, and TESDA Region III.
 
 > Based on Angeles City Government public information pages published October 5 and October 15, 2026 and the Technical Education and Skills Development Authority (TESDA) Region III portal retrieved December 16, 2026. The city has not published a standalone City Livelihood Office Citizen's Charter, enrollment checklist, or local training schedule; confirm current openings with City Hall, the City College of Angeles (CCA), or TESDA Region III before visiting.
 
