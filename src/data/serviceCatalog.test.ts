@@ -51,8 +51,8 @@ describe('published service discovery', () => {
   });
   it('separates supported pages from indexed source gaps', async () => {
     const catalog = await loadServiceCatalog();
-    expect(catalog.filter(item => item.available)).toHaveLength(43);
-    expect(catalog.filter(item => !item.available)).toHaveLength(17);
+    expect(catalog.filter(item => item.available)).toHaveLength(46);
+    expect(catalog.filter(item => !item.available)).toHaveLength(14);
     const gap = catalog.find(
       item => item.slug === 'join-livelihood-or-skills-training-programs'
     );
@@ -76,7 +76,7 @@ describe('published service discovery', () => {
     expect(searchServices(catalog, 'health ID', 'business', true)).toEqual([]);
     expect(searchServices(catalog, 'xyz-no-matching-service')).toEqual([]);
     expect(searchServices(catalog, '', '', true)).toHaveLength(3);
-    expect(searchServices(catalog, '')).toHaveLength(43);
+    expect(searchServices(catalog, '')).toHaveLength(46);
   });
 });
 
