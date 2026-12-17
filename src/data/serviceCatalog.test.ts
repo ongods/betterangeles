@@ -51,14 +51,15 @@ describe('published service discovery', () => {
   });
   it('separates supported pages from indexed source gaps', async () => {
     const catalog = await loadServiceCatalog();
-    expect(catalog.filter(item => item.available)).toHaveLength(46);
-    expect(catalog.filter(item => !item.available)).toHaveLength(14);
+    expect(catalog.filter(item => item.available)).toHaveLength(52);
+    expect(catalog.filter(item => !item.available)).toHaveLength(8);
     const gap = catalog.find(
-      item => item.slug === 'join-livelihood-or-skills-training-programs'
+      item => item.slug === 'borrow-farm-tools-or-equipment-from-the-lgu'
     );
     expect(gap?.available).toBe(false);
+    expect(searchServices(catalog, 'borrow')).toEqual([]);
     expect(
-      searchServices(catalog, 'livelihood').every(item => item.available)
+      searchServices(catalog, 'veterinary').every(item => item.available)
     ).toBe(true);
     expect(hasServicePage('business', 'not-a-published-guide')).toBe(false);
   });
@@ -76,7 +77,7 @@ describe('published service discovery', () => {
     expect(searchServices(catalog, 'health ID', 'business', true)).toEqual([]);
     expect(searchServices(catalog, 'xyz-no-matching-service')).toEqual([]);
     expect(searchServices(catalog, '', '', true)).toHaveLength(3);
-    expect(searchServices(catalog, '')).toHaveLength(46);
+    expect(searchServices(catalog, '')).toHaveLength(52);
   });
 });
 

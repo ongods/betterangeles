@@ -528,21 +528,30 @@
       "category": "social-welfare",
       "slug": "receive-relief-goods-or-cash-aid-during-disasters",
       "name": "Receive relief goods or cash aid during disasters",
-      "file": null,
-      "disposition": "awaiting_source",
-      "basis": "Indexed draft without a supported Markdown guide.",
-      "sourceUrls": [],
+      "file": "content/services/social-welfare/receive-relief-goods-or-cash-aid-during-disasters.md",
+      "disposition": "publish_with_dated_source_limits",
+      "basis": "Existing archived evidence and source QA; current office confirmation not performed.",
+      "sourceUrls": [
+        "https://angelescity.gov.ph/%f0%9d%90%80%f0%9d%90%a7%f0%9d%90%a0%f0%9d%90%9e%f0%9d%90%a5%f0%9d%90%9e%f0%9d%90%ac-%f0%9d%90%8b%f0%9d%90%86%f0%9d%90%94-%f0%9d%90%82%f0%9d%90%a8%f0%9d%90%a7%f0%9d%90%ad%f0%9d%90%a2%f0%9d%90%a7/",
+        "https://fo3.dswd.gov.ph/"
+      ],
       "documentSourceIds": []
     },
     {
       "category": "social-welfare",
       "slug": "join-livelihood-or-skills-training-programs",
       "name": "Join livelihood or skills training programs",
-      "file": null,
-      "disposition": "awaiting_source",
-      "basis": "Indexed draft without a supported Markdown guide.",
-      "sourceUrls": [],
-      "documentSourceIds": []
+      "file": "content/services/social-welfare/join-livelihood-or-skills-training-programs.md",
+      "disposition": "publish_with_dated_source_limits",
+      "basis": "Existing archived evidence and source QA; current office confirmation not performed.",
+      "sourceUrls": [
+        "https://angelescity.gov.ph/angeles-city-mayor/",
+        "https://angelescity.gov.ph/%f0%9d%90%84%f0%9d%90%a5%f0%9d%90%9d%f0%9d%90%9e%f0%9d%90%ab%f0%9d%90%a5%f0%9d%90%b2-%f0%9d%90%96%f0%9d%90%9e%f0%9d%90%9e%f0%9d%90%a4-%f0%9d%9f%90%f0%9d%9f%8e%f0%9d%9f%90%f0%9d%9f%94-%f0%9d%90%92/",
+        "https://www.tesda3.com.ph/"
+      ],
+      "documentSourceIds": [
+        "doc20261028:S05"
+      ]
     },
     {
       "category": "social-welfare",
@@ -588,31 +597,45 @@
       "category": "agriculture-fisheries",
       "slug": "ask-for-free-seeds-seedlings-fertilizers-or-fingerlings",
       "name": "Ask for free seeds, seedlings, fertilizers, or fingerlings",
-      "file": null,
-      "disposition": "awaiting_source",
-      "basis": "Indexed draft without a supported Markdown guide.",
-      "sourceUrls": [],
-      "documentSourceIds": []
+      "file": "content/services/agriculture-fisheries/ask-for-free-seeds-seedlings-fertilizers-or-fingerlings.md",
+      "disposition": "publish_with_dated_source_limits",
+      "basis": "Existing archived evidence and source QA; current office confirmation not performed.",
+      "sourceUrls": [
+        "https://angelescity.gov.ph/%f0%9d%90%80%f0%9d%90%a7%f0%9d%90%a0%f0%9d%90%9e%f0%9d%90%a5%f0%9d%90%9e%f0%9d%90%ac-%f0%9d%90%82%f0%9d%90%a2%f0%9d%90%ad%f0%9d%90%b2-%f0%9d%90%80%f0%9d%90%a0%f0%9d%90%ab%f0%9d%90%a2%f0%9d%90%9c/",
+        "https://angelescity.gov.ph/angeles-city-mayor/"
+      ],
+      "documentSourceIds": [
+        "doc20261028:S05"
+      ]
     },
     {
       "category": "agriculture-fisheries",
       "slug": "get-veterinary-services-for-livestock",
       "name": "Get veterinary services for livestock",
-      "file": null,
-      "disposition": "awaiting_source",
-      "basis": "Indexed draft without a supported Markdown guide.",
-      "sourceUrls": [],
+      "file": "content/services/agriculture-fisheries/get-veterinary-services-for-livestock.md",
+      "disposition": "publish_with_dated_source_limits",
+      "basis": "Existing archived evidence and source QA; current office confirmation not performed.",
+      "sourceUrls": [
+        "https://angelescity.gov.ph/%f0%9d%90%82%f0%9d%90%a2%f0%9d%90%ad%f0%9d%90%b2-%f0%9d%90%95%f0%9d%90%9e%f0%9d%90%ad%f0%9d%90%9e%f0%9d%90%ab%f0%9d%90%a2%f0%9d%90%a7%f0%9d%90%9a%f0%9d%90%ab%f0%9d%90%b2-%f0%9d%90%8e%f0%9d%90%9f/",
+        "https://angelescity.gov.ph/%f0%9d%97%9d%f0%9d%97%a2%f0%9d%97%9c%f0%9d%97%a1-%f0%9d%98%81%f0%9d%97%ae%f0%9d%97%bb%f0%9d%97%ae-%f0%9d%97%94%f0%9d%97%a1%f0%9d%97%9a%f0%9d%97%98%f0%9d%97%9f%f0%9d%97%98n%f0%9d%97%a2%f0%9d%97%a6-2/"
+      ],
       "documentSourceIds": []
     },
     {
       "category": "agriculture-fisheries",
       "slug": "attend-farming-or-fishing-training",
       "name": "Attend farming or fishing training",
-      "file": null,
-      "disposition": "awaiting_source",
-      "basis": "Indexed draft without a supported Markdown guide.",
-      "sourceUrls": [],
-      "documentSourceIds": []
+      "file": "content/services/agriculture-fisheries/attend-farming-or-fishing-training.md",
+      "disposition": "publish_with_dated_source_limits",
+      "basis": "Existing archived evidence and source QA; current office confirmation not performed.",
+      "sourceUrls": [
+        "https://angelescity.gov.ph/%f0%9d%90%81%f0%9d%90%9e%f0%9d%90%9e%f0%9d%90%a4%f0%9d%90%9e%f0%9d%90%9e%f0%9d%90%a9%f0%9d%90%a2%f0%9d%90%a7%f0%9d%90%a0-%f0%9d%90%8b%f0%9d%90%a2%f0%9d%90%af%f0%9d%90%9e%f0%9d%90%a5%f0%9d%90%a2/",
+        "https://angelescity.gov.ph/%f0%9d%90%80%f0%9d%90%a7%f0%9d%90%a0%f0%9d%90%9e%f0%9d%90%a5%f0%9d%90%9e%f0%9d%90%ac-%f0%9d%90%82%f0%9d%90%a2%f0%9d%90%ad%f0%9d%90%b2-%f0%9d%90%80%f0%9d%90%a0%f0%9d%90%ab%f0%9d%90%a2%f0%9d%90%9c/",
+        "https://angelescity.gov.ph/angeles-city-mayor/"
+      ],
+      "documentSourceIds": [
+        "doc20261028:S05"
+      ]
     },
     {
       "category": "agriculture-fisheries",
@@ -638,10 +661,14 @@
       "category": "infrastructure-public-works",
       "slug": "request-access-to-barangay-water-supply-systems",
       "name": "Request access to barangay water supply systems",
-      "file": null,
-      "disposition": "awaiting_source",
-      "basis": "Indexed draft without a supported Markdown guide.",
-      "sourceUrls": [],
+      "file": "content/services/infrastructure-public-works/request-access-to-barangay-water-supply-systems.md",
+      "disposition": "publish_with_dated_source_limits",
+      "basis": "Existing archived evidence and source QA; current office confirmation not performed.",
+      "sourceUrls": [
+        "https://www.angelescitywd.gov.ph/pdf/ACWD%20CC-HANDBOOK%20FOR%20WEBSITE.pdf",
+        "https://www.angelescitywd.gov.ph/contactus.php",
+        "https://www.angelescitywd.gov.ph/customerservices.php"
+      ],
       "documentSourceIds": []
     },
     {
