@@ -1,6 +1,6 @@
 # Access disaster preparedness information and early warning systems — Angeles City
 
-How to access disaster preparedness information and early warning systems.
+Check DOST-PAGASA, HazardHunterPH, UP Project NOAH, and Angeles City emergency advisories and hotlines.
 
 > Based on national weather and hazard monitoring portals retrieved December 16, 2026, Angeles City Government news reports from October 2026, emergency hotline listings retrieved December 16, 2026, and legacy office portal pages dated April 2014 and April 2015 where noted. Local multi-hazard early warning operating procedures and current direct office contact lines are not published in 2026 city documents.
 

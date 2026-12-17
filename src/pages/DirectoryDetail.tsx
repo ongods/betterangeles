@@ -35,6 +35,17 @@ export default function DirectoryDetail({
   const official = barangay
     ? officials.find(item => item.barangayId === id)
     : undefined;
+  const hasDecemberResearch = entry.sourceIds.some(sourceId =>
+    sourceId.startsWith('research20261217:')
+  );
+  const onlyDecemberResearch =
+    hasDecemberResearch &&
+    entry.sourceIds.every(sourceId => sourceId.startsWith('research20261217:'));
+  const provenanceDateLabel = onlyDecemberResearch
+    ? 'Source collection: 16 December 2026'
+    : hasDecemberResearch
+      ? 'Source extraction: 28 October 2026 baseline · updated 16 December 2026'
+      : 'Source extraction: 28 October 2026';
 
   return (
     <>
@@ -101,9 +112,12 @@ export default function DirectoryDetail({
           <p className="mb-2 font-mono text-xs font-semibold uppercase tracking-[0.08em] text-ink-muted">
             Provenance
           </p>
+          <Heading level={2} className="mb-3">
+            Source records
+          </Heading>
           <SourceLinks ids={entry.sourceIds} />
           <p className="mt-3 font-mono text-xs font-medium uppercase tracking-[0.08em] text-ink-muted">
-            Source extraction: 28 October 2026
+            {provenanceDateLabel}
           </p>
           <Text measure className="mt-1 text-sm text-ink-muted">
             Source-specific school years and older records retain their stated

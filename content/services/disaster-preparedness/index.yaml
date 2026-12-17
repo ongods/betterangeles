@@ -4,12 +4,12 @@
 pages:
   - name: 'Join disaster drills and evacuation planning'
     slug: 'join-disaster-drills-and-evacuation-planning'
-    description: 'Information about participating in disaster drills and evacuation planning activities.'
+    description: 'See how ACDRRMO coordinates DRRM trainings and planning in Angeles City, and where to ask about upcoming drills.'
 
   - name: 'Learn about emergency response procedures and evacuation routes'
     slug: 'learn-about-emergency-response-procedures-and-evacuation-routes'
-    description: 'Details about emergency response procedures and evacuation routes in your area.'
+    description: 'Check Angeles City’s 911 emergency response line, ACDRRMO role, and what evacuation details are currently published.'
 
   - name: 'Access disaster preparedness information and early warning systems'
     slug: 'access-disaster-preparedness-information-and-early-warning-systems'
-    description: 'How to access disaster preparedness information and early warning systems.'
+    description: 'Check DOST-PAGASA, HazardHunterPH, UP Project NOAH, and Angeles City emergency advisories and hotlines.'

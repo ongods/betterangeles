@@ -19,3 +19,23 @@ it('retains conditional business processing and the official service destination
   expect(html).toContain('https://www.cityofangeles.ph/bpls/#services');
   expect(html).toContain('revision 33');
 });
+
+it('renders verified ACWD water connection details while keeping unconfirmed hours explicit', () => {
+  const html = renderToStaticMarkup(
+    <ServiceFacts serviceKey="infrastructure-public-works/request-access-to-barangay-water-supply-systems" />
+  );
+  expect(html).toContain('Angeles City Water District (ACWD)');
+  expect(html).toContain('₱150');
+  expect(html).toContain('2 hours and 15 minutes');
+  expect(html).toContain('Pampang Road');
+  expect(html).toContain('Not confirmed. Check with the responsible office.');
+});
+
+it('renders ACDRRMO early-warning summary with 911 and explicit unpublished fees/hours', () => {
+  const html = renderToStaticMarkup(
+    <ServiceFacts serviceKey="disaster-preparedness/access-disaster-preparedness-information-and-early-warning-systems" />
+  );
+  expect(html).toContain('ACDRRMO');
+  expect(html).toContain('911');
+  expect(html).toContain('Not confirmed. Check with the responsible office.');
+});

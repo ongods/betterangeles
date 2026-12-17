@@ -1,6 +1,6 @@
 # Request access to barangay water supply systems — Angeles City
 
-Information about requesting access to barangay water supply systems and water connections.
+Apply for a new water connection through the Angeles City Water District (ACWD), including fees, steps, and contacts.
 
 > Based on Angeles City Water District (ACWD) Citizen's Charter and portal pages retrieved December 16, 2026. The ACWD Citizen's Charter handbook PDF is undated, and the Angeles City Government has not published procedures for barangay-managed water supply systems; confirm current requirements, hours, and service coverage with ACWD before visiting.
 

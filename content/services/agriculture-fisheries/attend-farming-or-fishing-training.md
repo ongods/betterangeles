@@ -1,6 +1,6 @@
 # Attend farming or fishing training — Angeles City
 
-Join training programs for farming and fishing techniques offered by your local government.
+Find Angeles City Agriculture Office gardening orientations, BAI beekeeping visits, and farmer training information.
 
 > Based on Angeles City Government public information pages published October 15, 2026. The city has not published a training calendar, enrollment form, standalone fishing training schedule, or direct City Agriculture Office phone and email contacts; confirm upcoming barangay visits and training batches with your barangay or City Hall.
 

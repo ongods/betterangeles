@@ -61,6 +61,20 @@ describe('published service discovery', () => {
     expect(
       searchServices(catalog, 'veterinary').every(item => item.available)
     ).toBe(true);
+    expect(
+      searchServices(catalog, '', '', false, {
+        office: 'Angeles City Water District (ACWD)',
+      }).map(item => item.slug)
+    ).toEqual(['request-access-to-barangay-water-supply-systems']);
+    expect(
+      searchServices(catalog, 'ACDRRMO')
+        .map(item => item.slug)
+        .sort()
+    ).toEqual([
+      'access-disaster-preparedness-information-and-early-warning-systems',
+      'join-disaster-drills-and-evacuation-planning',
+      'learn-about-emergency-response-procedures-and-evacuation-routes',
+    ]);
     expect(hasServicePage('business', 'not-a-published-guide')).toBe(false);
   });
 
@@ -116,5 +130,14 @@ describe('directory search', () => {
         item.details.includes('DOH TB-program')
       )
     ).toBe(true);
+  });
+
+  it('formats school address punctuation and office provenance cleanly', () => {
+    const school = searchDirectory('107061', 'Public school')[0];
+    expect(school?.details).toContain('. National Inventory Dashboard records');
+    const office = searchDirectory('ACDRRMO', 'City office')[0];
+    expect(office?.details).not.toContain('research20261217:');
+    expect(office?.details).not.toContain('October source extraction');
+    expect(office?.details).toContain('December 2026 research records');
   });
 });

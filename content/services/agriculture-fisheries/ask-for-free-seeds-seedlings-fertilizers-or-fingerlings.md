@@ -1,6 +1,6 @@
 # Ask for free seeds, seedlings, fertilizers, or fingerlings — Angeles City
 
-How to request free agricultural inputs like seeds, seedlings, fertilizers, and fingerlings from your local government.
+See how the Angeles City Agriculture Office supports urban gardening and farmers, and what input details are unpublished.
 
 > Based on Angeles City Government public information pages published October 15, 2026. The city has not published a Citizen's Charter procedure, free-input distribution checklist, standalone fingerling dispersal program, or direct City Agriculture Office phone and email contacts; confirm current availability with your barangay or the office before visiting.
 

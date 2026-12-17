@@ -1,6 +1,6 @@
 # Learn about emergency response procedures and evacuation routes — Angeles City
 
-Details about emergency response procedures and evacuation routes in your area.
+Check Angeles City’s 911 emergency response line, ACDRRMO role, and what evacuation details are currently published.
 
 > Based on Angeles City Government public information articles published October 7 and October 15, 2026, emergency hotline listings retrieved December 16, 2026, and legacy office portal pages dated April 2014, June 2014, and April 2015 where noted. Current evacuation center lists, route maps, and direct office contact lines are not published in 2026 city documents; confirm current arrangements with the office or your barangay.
 
