@@ -61,7 +61,8 @@ casts that hide uncertain external data.
 
 ## Testing changes
 
-Place focused `*.test.ts` or `*.test.tsx` files beside the behavior being tested.
+Place focused `*.test.ts` or `*.test.tsx` files beside the behavior being tested
+(`*.test.mjs` for modules under `scripts/`).
 Import test APIs from `vitest`; globals are intentionally disabled. The test
 configuration shares the application Vite configuration so raw Markdown, YAML,
 JSON, and dynamic content imports are exercised through the same transforms.
@@ -71,7 +72,8 @@ accessibility coverage.
 Existing tests cover metadata with LF/CRLF line endings, optional JSON,
 JSON/environment interpolation precedence, missing documents, service index
 registration, government loading, unknown categories, and cache reuse. The
-existing content QA command checks real pages, local links, reference hashes,
+existing content QA command checks real pages, page structure and dated
+provenance (`scripts/qa-page-structure.mjs`), local links, reference hashes,
 directory entries, and PDFs. Its `--build` mode also checks emitted page chunks,
 download bytes, and excluded reference datasets.
 

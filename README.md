@@ -79,11 +79,12 @@ harness.
 
 ## 📚 Documentation
 
-- **[STARTER-KIT-README.md](docs/starter/STARTER-KIT-README.md)** - Complete setup and customization guide
-- **[CONTENT-GUIDE.md](docs/starter/CONTENT-GUIDE.md)** - Content writing and contribution guidelines
-- **[CONTENT-MANAGEMENT.md](docs/starter/CONTENT-MANAGEMENT.md)** - Guide for non-technical users to edit and manage website content
+- **[STANDARDS.md](docs/starter/STANDARDS.md)** - Contribution standards for content, code, UI, and docs (start here)
+- **[CONTENT-GUIDE.md](docs/starter/CONTENT-GUIDE.md)** - Content standard: page anatomy, writing style, formatting, and sourcing
+- **[CONTENT-MANAGEMENT.md](docs/starter/CONTENT-MANAGEMENT.md)** - Editing content through the GitHub website, for non-technical contributors
+- **[STARTER-KIT-README.md](docs/starter/STARTER-KIT-README.md)** - Setting up and adapting the kit for your LGU
 - **[DEPLOYMENT-GUIDE.md](docs/starter/DEPLOYMENT-GUIDE.md)** - Deployment instructions for Vercel and other platforms
-- **[STARTER-KIT-SUMMARY.md](docs/starter/STARTER-KIT-SUMMARY.md)** - Audit results and implementation summary
+- **[STARTER-KIT-SUMMARY.md](docs/starter/STARTER-KIT-SUMMARY.md)** - Document map and what each adopter must replace
 - **[CHANGELOG.md](CHANGELOG.md)** - Version history and release notes
 
 ## 🎯 Perfect For
@@ -303,6 +304,7 @@ git push origin main
 
 ### 🆘 Need Help?
 
+- **For Contribution Rules**: Read [STANDARDS.md](docs/starter/STANDARDS.md)
 - **For Content Questions**: Check [CONTENT-MANAGEMENT.md](docs/starter/CONTENT-MANAGEMENT.md)
 - **For Technical Issues**: Open an issue on GitHub
 - **For General Questions**: Contact the project maintainers

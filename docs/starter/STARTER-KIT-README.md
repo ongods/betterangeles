@@ -1,398 +1,184 @@
-# 🏛️ Local Government Website Starter Kit
+# Local government website starter kit
 
-A modern, multilingual, and accessible website template designed specifically for local government units (LGUs) in the Philippines. Built with React, TypeScript, and Tailwind CSS.
+This guide explains how a Philippine local government unit (LGU) or civic team
+adapts this repository into its own resident-facing website: setup, branding,
+content, and contribution. It is generic; replace every `<placeholder>` with
+your LGU's values.
 
-## ✨ Features
+## What you get
 
-- **🌐 Multilingual Support**: English, Filipino, Pampangaano, and other Philippine languages
-- **📱 Responsive Design**: Mobile-first approach with modern UI/UX
-- **♿ Accessibility**: WCAG 2.1 compliant design
-- **📝 Content Management**: YAML-based content system for easy updates
-- **🎨 Customizable**: Easy theming and branding customization
-- **⚡ Fast Performance**: Built with Vite for optimal loading speeds
-- **🔍 SEO Optimized**: Built-in SEO best practices
+- **Task-first service guides** grouped by category, written in Markdown with
+  YAML indexes, editable through the GitHub website.
+- **Government section** for departments, officials, and advisories.
+- **Content QA** that checks page structure, links, downloads, and source
+  evidence before every merge.
+- **Accessible, mobile-first UI** built on a documented design system
+  (WCAG 2.2 AA target).
+- **Translation-ready interface** with i18next. English ships today; other
+  languages are added as locale files.
+- **Static hosting:** the build is plain files that run on Vercel, Netlify,
+  GitHub Pages, S3, or any web server.
 
-## 🚀 Quick Start
+Built with React 19, TypeScript, Vite, Tailwind CSS v4,
+[@bettergov/kapwa](https://github.com/bettergov/kapwa), React Router, i18next,
+and Lucide icons.
+
+## Quick start
 
 ### Prerequisites
 
-- Node.js 18+
-- npm or yarn
+- Node.js at the version in `.nvmrc` (22.14.0 or later)
+- npm (comes with Node.js)
 - Git
 
-### Installation
-
-1. **Fork the repository**
-   - Visit https://github.com/iyanski/betterlocalgov
-   - Click the "Fork" button in the top right
-   - This creates your own copy of the repository
-
-2. **Clone your forked repository**
-
-   ```bash
-   git clone https://github.com/YOUR-USERNAME/betterlocalgov.git
-   cd betterlocalgov
-   ```
-
-   Replace `YOUR-USERNAME` with your GitHub username.
-
-3. **Add upstream remote** (to get updates from the original repo)
-
-   ```bash
-   git remote add upstream https://github.com/iyanski/betterlocalgov.git
-   ```
-
-4. **Install dependencies**
-
-   ```bash
-   npm install
-   # or
-   yarn install
-   ```
-
-5. **Set up environment variables**
-
-   ```bash
-   cp .env.example .env.local
-   ```
-
-   Edit `.env.local` with your government information:
-
-   ```env
-   VITE_GOVERNMENT_NAME="Angeles City"
-   VITE_GOVERNMENT_TYPE="City" # or "Municipality"
-   VITE_REGION="Region III"
-   VITE_PROVINCE="Pampanga"
-   VITE_WEBSITE_URL="https://www.angelescity.gov.ph/"
-   VITE_CONTACT_EMAIL="info@www.angelescity.gov.ph/"
-   VITE_CONTACT_PHONE="N/A"
-   ```
-
-6. **Start development server**
-
-   ```bash
-   npm run dev
-   # or
-   yarn dev
-   ```
-
-7. **Open your browser**
-   Navigate to `http://localhost:5173`
-
-## 🛠️ Customization Guide
-
-### 1. Government Branding
-
-#### Update Colors and Theme
-
-Edit `tailwind.config.js` to match your government's colors:
-
-```javascript
-colors: {
-  primary: {
-    500: '#your-primary-color',
-    // ... other shades
-  },
-  secondary: {
-    500: '#your-secondary-color',
-    // ... other shades
-  }
-}
-```
-
-#### Update Logo and Images
-
-- Replace `public/logo.svg` with your government logo
-- Update `public/favicon.ico` with your government's favicon
-- Add your government's images to `public/images/`
-- Create a custom Open Graph image (`public/og-image.jpg`) for social media sharing
-- Use `public/og-image-template.html` as a starting point for your OG image
-
-### 2. Content Configuration
-
-#### Government Information
-
-Edit `content/site/government.yaml`. It lists the government section
-categories; set the city name and contact details in `content/site/city.json`
-and the `VITE_` variables in `.env.local`:
-
-```yaml
-categories:
-  - category: 'Departments'
-    slug: 'departments'
-    description: 'Departments, agencies, and offices with their mandates and contact details.'
-    icon: 'Building2'
-```
-
-#### Services Configuration
-
-Edit `content/site/services.yaml` to customize service categories:
-
-```yaml
-categories:
-  - category: 'Health Services'
-    slug: 'health-services'
-    description: 'Your health services description'
-    icon: 'Heart'
-```
-
-### 3. Content Management
-
-#### Adding New Services
-
-1. Create a new folder in `content/services/`
-2. Add an `index.yaml` file with service pages
-3. Create markdown files for each service
-4. Update `content/site/services.yaml` to include the new category
-
-#### Content Writing Guidelines
-
-- Use clear, simple language
-- Include step-by-step instructions
-- Add contact information and requirements
-- Use tables for structured information
-- Include relevant links and resources
-
-## 📝 Content Writing Guide
-
-### Service Page Structure
-
-Each service page should follow this structure:
-
-```markdown
-# Service Title — Angeles City
-
-Brief description of the service.
-
----
-
-## 1. Service Details
-
-| Information  | Details         |
-| ------------ | --------------- |
-| Where        | Location/Office |
-| When         | Schedule/Hours  |
-| Requirements | What to bring   |
-| Cost         | Fees (if any)   |
-
----
-
-## How to Apply
-
-1. Step 1
-2. Step 2
-3. Step 3
-
----
-
-## Contact Information
-
-- **Office**: [Office Name]
-- **Address**: [Full Address]
-- **Phone**: [Phone Number]
-- **Email**: [Email Address]
-- **Hours**: [Operating Hours]
-```
-
-### Content Best Practices
-
-1. **Use Local Language**: Write in the language your constituents understand
-2. **Be Specific**: Include exact locations, phone numbers, and requirements
-3. **Keep Updated**: Regularly review and update information
-4. **Use Visuals**: Add images, maps, and diagrams when helpful
-5. **Test User Journey**: Walk through the process as a citizen would
-
-## 🌐 Multilingual Support
-
-### Adding New Languages
-
-1. **Register the language**
-   - Add its code to `LanguageType` in `src/types/index.ts` if it is not
-     already listed.
-   - Add the code to `supportedLngs` in `src/i18n.ts`.
-
-2. **Create translation files**
-   - Copy `public/locales/en/common.json` to
-     `public/locales/your_lang/common.json`
-   - Translate all text content
-
-3. **Update content files**
-   - Create translated versions of your content files
-   - Use the same folder structure with language prefixes
-
-## 🚀 Deployment
-
-### Deploy to Vercel (Recommended)
-
-1. **Connect to Vercel**
-   - Push your code to GitHub
-   - Connect your repository to Vercel
-   - Set environment variables in Vercel dashboard
-
-2. **Environment Variables**
-   Set these in your Vercel project settings:
-
-   ```
-   VITE_GOVERNMENT_NAME=Angeles City
-   VITE_GOVERNMENT_TYPE=City
-   VITE_REGION=Your Region
-   VITE_PROVINCE=Your Province
-   VITE_WEBSITE_URL=https://your-domain.vercel.app
-   VITE_CONTACT_EMAIL=info@www.angelescity.gov.ph/
-   VITE_CONTACT_PHONE=N/A
-   ```
-
-3. **Deploy**
-   - Vercel will automatically deploy on every push to main branch
-   - Custom domain can be configured in Vercel dashboard
-
-### Deploy to Other Platforms
-
-#### Netlify
+### Install
 
 ```bash
-npm run build
-# Upload dist/ folder to Netlify
+git clone https://github.com/<your-account>/<your-repository>.git
+cd <your-repository>
+npm ci                  # Reproducible install; also installs Git hooks
+cp env.example .env.local
+npm run dev             # http://localhost:5173
 ```
 
-#### GitHub Pages
+Edit `.env.local` with your LGU's values, or run `npm run setup` for an
+interactive version. `.env.local` is never committed.
+
+### Check your work
 
 ```bash
-npm run build
-# Push dist/ folder to gh-pages branch
+npm run check      # Formatting, lint, types, tests, content QA
+npm run check:ci   # Everything above plus production build and built-content QA
 ```
 
-## 🔧 Development
+CI runs `npm run check:ci` on every push and pull request.
 
-### Available Scripts
+## Adapting the kit to your LGU
 
-- `npm run dev` - Start development server
-- `npm run build` - Build for production
-- `npm run preview` - Preview production build
-- `npm run lint` - Run ESLint
-- `npm run lint:fix` - Fix ESLint issues
-- `npm run format` - Format code with Prettier
+Work through these in order. Each step is a separate, reviewable pull request.
 
-### Project Structure
+### 1. Identity and configuration
+
+| What                             | Where                                                                                    |
+| -------------------------------- | ---------------------------------------------------------------------------------------- |
+| LGU name, type, region, contacts | `.env.local` / hosting environment (see `env.example`)                                   |
+| City facts and structured data   | `content/site/city.json`                                                                 |
+| Interface text                   | `public/locales/en/common.json`                                                          |
+| Favicon                          | Replace `public/favicon.svg`, keeping the file name                                      |
+| Social sharing image             | `public/og-image.jpg` or `VITE_OG_IMAGE_URL`; start from `public/og-image-template.html` |
+
+### 2. Brand and design
+
+Colors, type, spacing, and shape are design tokens in the `@theme` block of
+`src/index.css`, specified by the design system document
+([docs/system/DESIGN-SYSTEM.md](../system/DESIGN-SYSTEM.md)).
+
+- Change brand colors by editing the tokens, not component classes.
+- Keep text contrast at 4.5:1 or higher against its background.
+- Record your brand tokens in your copy of the design system document so later
+  contributors use them.
+
+See the UI rules in [STANDARDS.md](STANDARDS.md#ui-changes).
+
+### 3. Categories
+
+- Service categories: `content/site/services.yaml`
+- Government categories: `content/site/government.yaml`
+
+Each category has a `category` name, `slug`, `description`, and Lucide `icon`.
+Each slug needs a folder with an `index.yaml`. See
+[CONTENT-GUIDE.md](CONTENT-GUIDE.md#2-files-and-naming).
+
+### 4. Content
+
+Replace every inherited page with your own LGU's verified content, following
+[CONTENT-GUIDE.md](CONTENT-GUIDE.md). Start with the services residents use
+most (civil registry, business permits, real property tax, health), using your
+Citizen's Charter as the primary source.
+
+- Remove pages you cannot source yet from `index.yaml`, or record them as known
+  source gaps; do not publish another LGU's procedure.
+- Downloadable forms go in `public/documents/<collection>/`.
+- Update the LGU name in `scripts/qa-content.mjs`, which checks page titles and
+  rejects text about other localities.
+
+### 5. Languages
+
+1. Add the language code to `LanguageType` in `src/types/index.ts` if missing.
+2. Add it to `supportedLngs` in `src/i18n.ts`.
+3. Copy `public/locales/en/common.json` to `public/locales/<code>/common.json`
+   and translate it.
+
+Translated pages follow the rules in
+[CONTENT-GUIDE.md](CONTENT-GUIDE.md#10-translations).
+
+### 6. Deploy
+
+Follow [DEPLOYMENT-GUIDE.md](DEPLOYMENT-GUIDE.md).
+
+## Project structure
 
 ```
+content/            Editable content (see content/README.md)
+  site/             Category lists and structured city data
+  services/         Service guides by category
+  government/       Government pages by category
+  reference/        Saved source evidence (read-only)
+docs/
+  starter/          Generic guides for any LGU (this folder)
+  system/           Engineering, design, and planning docs for this site
+public/             Static files served as-is (locales, documents, icons)
+scripts/            Content QA, setup, and import scripts
 src/
-├── components/          # Reusable UI components
-│   ├── home/           # Home page components
-│   ├── layout/         # Layout components (Navbar, Footer)
-│   ├── sections/       # Page sections
-│   └── ui/             # Basic UI components
-├── data/               # Content and configuration
-│   ├── content/        # Markdown content files
-│   └── *.yaml          # Configuration files
-├── hooks/              # Custom React hooks
-├── i18n.ts             # i18next setup (translations: public/locales)
-├── lib/                # Utility functions
-├── pages/              # Page components
-└── types/              # TypeScript type definitions
+  pages/            Route-level pages
+  components/
+    layout/         Navbar and footer
+    home/           Home page sections
+    sections/       Other composed sections
+    ui/             Reusable primitives (Section, Heading, Text, ...)
+  data/             Content loading, navigation, curated data
+  lib/              Shared rendering and content utilities
+  hooks/            Shared React hooks
+  types/            Shared TypeScript types
+.agents/skills/     Procedures for coding agents
+terraform/          Optional AWS S3 hosting
 ```
 
-## 🤝 Contributing
+Architecture boundaries and testing conventions are in
+[docs/system/DEVELOPMENT.md](../system/DEVELOPMENT.md).
 
-### For Content Contributors
+## Contributing
 
-1. **Fork the repository** on GitHub (click "Fork" at https://github.com/iyanski/betterlocalgov)
-2. **Clone your fork**: `git clone https://github.com/YOUR-USERNAME/betterlocalgov.git`
-3. **Add upstream remote**: `git remote add upstream https://github.com/iyanski/betterlocalgov.git`
-4. **Create a content branch**: `git checkout -b content/update-health-services`
-5. **Edit content files** in `content/`
-6. **Test your changes**: `npm run dev`
-7. **Submit a pull request**
+All contributions follow [STANDARDS.md](STANDARDS.md):
 
-### For Developers
+- **Content contributors:** edit through the GitHub website using
+  [CONTENT-MANAGEMENT.md](CONTENT-MANAGEMENT.md).
+- **Developers and designers:** branch from `main`, make a focused change,
+  run `npm run check:ci`, and open a pull request using the template.
 
-1. **Fork the repository** on GitHub (click "Fork" at https://github.com/iyanski/betterlocalgov)
-2. **Clone your fork**: `git clone https://github.com/YOUR-USERNAME/betterlocalgov.git`
-3. **Add upstream remote**: `git remote add upstream https://github.com/iyanski/betterlocalgov.git`
-4. **Create a feature branch**: `git checkout -b feature/new-component`
-5. **Make your changes**
-6. **Run tests**: `npm run lint && npm run build`
-7. **Submit a pull request**
-
-### Keeping Your Fork Updated
-
-To get the latest changes from the original repository:
+### Keeping a fork up to date
 
 ```bash
-# Fetch the latest changes from upstream
+git remote add upstream https://github.com/<upstream-account>/<upstream-repository>.git
 git fetch upstream
-
-# Switch to your main branch
-git checkout main
-
-# Merge upstream changes into your main branch
+git switch main
 git merge upstream/main
-
-# Push updates to your fork on GitHub
 git push origin main
 ```
 
-**Best Practice**: Always sync your fork before creating a new branch for contributions.
+Sync before starting a new branch.
 
-## 📋 Content Checklist
+## Troubleshooting
 
-Before publishing content, ensure:
+| Symptom                     | Check                                                                                |
+| --------------------------- | ------------------------------------------------------------------------------------ |
+| Install fails               | Node version matches `.nvmrc`; use `npm ci`, not `npm install`                       |
+| A category shows no pages   | Its folder has `index.yaml` and the slug matches the category YAML                   |
+| A page shows "not found"    | The page is listed in `index.yaml` and the file name equals the slug                 |
+| `{TOKEN}` appears on a page | Add the key to the page's JSON file or set `VITE_<TOKEN>`                            |
+| Content QA fails            | Read the message; see [CONTENT-MANAGEMENT.md](CONTENT-MANAGEMENT.md#troubleshooting) |
 
-- [ ] All contact information is current
-- [ ] Requirements and procedures are accurate
-- [ ] Links are working
-- [ ] Content is in appropriate languages
-- [ ] Images have alt text
-- [ ] Tables are properly formatted
-- [ ] Contact information is consistent
+## License
 
-## 🆘 Support
-
-### Getting Help
-
-- **Documentation**: Check this README and inline code comments
-- **Issues**: Create an issue on GitHub for bugs or feature requests
-- **Discussions**: Use GitHub Discussions for questions and ideas
-
-### Common Issues
-
-**Build Errors**
-
-- Ensure all environment variables are set
-- Check that all YAML files are valid
-- Verify all required files exist
-
-**Content Not Loading**
-
-- Check file paths in YAML configuration
-- Ensure markdown files are properly formatted
-- Verify content file permissions
-
-**Styling Issues**
-
-- Check Tailwind CSS classes
-- Verify custom CSS is properly imported
-- Ensure responsive design is working
-
-## 📄 License
-
-This project is licensed under the Creative Commons Zero (CC0) License - see the [LICENSE](../../LICENSE) file for details.
-
-**CC0 License Benefits:**
-
-- **Public Domain**: No restrictions on use, modification, or distribution
-- **Government Friendly**: Perfect for public sector projects
-- **Maximum Reusability**: Anyone can use, modify, and distribute freely
-- **No Attribution Required**: Though attribution is appreciated
-
-## 🙏 Acknowledgments
-
-- Built with [React](https://reactjs.org/)
-- Styled with [Tailwind CSS](https://tailwindcss.com/)
-- Icons by [Lucide React](https://lucide.dev/)
-- Content management with [YAML](https://yaml.org/)
-- Internationalization with [i18next](https://www.i18next.com/)
-
----
-
-**Made with ❤️ for Philippine Local Government Units**
+Released under CC0 1.0 (public domain dedication); see [LICENSE](../../LICENSE).
+Attribution is appreciated but not required.
