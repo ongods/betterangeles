@@ -1,6 +1,7 @@
 import type { ReactNode } from 'react';
 import { ExternalLink } from 'lucide-react';
 import { getSource } from '../../data/cityData';
+import { cn } from '../../lib/utils';
 
 const isExternalUrl = (url: string) => /^https?:\/\//i.test(url);
 
@@ -24,11 +25,11 @@ export function SourceLink({
         href={href}
         target="_blank"
         rel="noopener noreferrer"
-        className="text-link inline-flex items-baseline gap-1"
+        className="text-link"
       >
         {children}
         <ExternalLink
-          className="inline size-3.5 shrink-0 self-center"
+          className="ml-1 inline size-3.5 shrink-0 align-[-0.125em]"
           aria-hidden="true"
         />
       </a>
@@ -45,9 +46,11 @@ export function SourceLink({
 export default function SourceLinks({
   ids = [],
   items = [],
+  className,
 }: {
   ids?: string[];
   items?: SourceLinkItem[];
+  className?: string;
 }) {
   const sources = [
     ...ids.flatMap(id => {
@@ -63,7 +66,7 @@ export default function SourceLinks({
   if (!sources.length) return null;
 
   return (
-    <p className="mt-3 text-sm text-ink-muted">
+    <p className={cn('mt-3 text-sm text-ink-muted', className)}>
       Sources:{' '}
       {sources.map((source, index) => (
         <span key={source.key}>

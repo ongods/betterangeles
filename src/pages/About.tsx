@@ -1,7 +1,7 @@
-import { ArrowRight, ExternalLink } from 'lucide-react';
+import { ArrowRight } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import SEO from '../components/SEO';
-import HeritageQuiz from '../components/sections/HeritageQuiz';
+import HeritageExhibition from '../components/sections/heritage/HeritageExhibition';
 import SubNav from '../components/sections/SubNav';
 import Breadcrumbs from '../components/ui/Breadcrumbs';
 import { Heading } from '../components/ui/Heading';
@@ -31,14 +31,14 @@ export default function About() {
           <SourceLinks ids={['doc20261028:S51']} />
         </Section>
 
-        <Section ground="tint" border="bottom">
+        <Section ground="tint">
           <p className="mb-2 font-mono text-xs font-semibold uppercase tracking-[0.08em] text-ink-muted">
             PSA civic profile
           </p>
           <Heading level={2} className="mb-6">
             City profile
           </Heading>
-          <dl className="grid gap-px border border-rule bg-rule sm:grid-cols-3">
+          <dl className="grid gap-px border border-rule bg-rule sm:grid-cols-2 lg:grid-cols-3">
             <div className="bg-paper p-5">
               <dt className="font-mono text-xs font-medium uppercase tracking-[0.08em] text-ink-muted">
                 Population
@@ -61,7 +61,7 @@ export default function About() {
                 PSA listing
               </dd>
             </div>
-            <div className="bg-paper p-5">
+            <div className="bg-paper p-5 sm:col-span-2 lg:col-span-1">
               <dt className="font-mono text-xs font-medium uppercase tracking-[0.08em] text-ink-muted">
                 City PSGC
               </dt>
@@ -87,115 +87,40 @@ export default function About() {
           </Link>
         </Section>
 
-        <Section ground="paper" border="bottom">
-          <div>
-            <p className="mb-2 font-mono text-xs font-semibold uppercase tracking-[0.08em] text-ink-muted">
-              Historical milestones
-            </p>
-            <Heading level={2}>A brief history through its buildings</Heading>
-            <Text measure>
-              The city’s surviving buildings offer a window into local history.
-              Holy Rosary Church was completed in{' '}
-              <span className="tabular-nums">1896</span>. The former city hall,
-              built in <span className="tabular-nums">1922</span>, later became
-              Museo ning Angeles. At Pamintuan Mansion, the Museum of Philippine
-              Social History opened in{' '}
-              <span className="tabular-nums">2015</span>.
-            </Text>
-            <SourceLinks ids={['doc20261028:S34', 'doc20261028:S36']} />
-            <p className="mt-2 text-sm text-ink-muted">
-              These are selected documented milestones, rather than a complete
-              city history.
-            </p>
-          </div>
+        <HeritageExhibition />
 
-          <div id="heritage" className="mt-12 border-t border-rule pt-10">
-            <p className="mb-2 font-mono text-xs font-semibold uppercase tracking-[0.08em] text-ink-muted">
-              Documented sites
-            </p>
-            <Heading level={2}>Heritage places</Heading>
-            <div className="notice notice-caution mb-6 max-w-[65ch] p-4 text-sm">
-              <p className="mb-1 font-mono text-xs font-semibold uppercase tracking-[0.08em]">
-                Unconfirmed visitor details
-              </p>
-              <p>
-                These selected records introduce local history. Visitor hours,
-                fees, and accessibility have not been confirmed; check with the
-                venue before visiting.
-              </p>
-            </div>
-            <div className="divide-y divide-rule border-y border-rule">
-              {cityData.heritage.map(place => (
-                <article key={place.id} id={place.id} className="py-5">
-                  <Heading level={3} className="mb-2">
-                    {place.name}
-                  </Heading>
-                  <Text measure>{place.summary}</Text>
-                  <p className="mt-2 text-sm text-ink-muted">
-                    Published location: {place.address}
-                  </p>
-                  <SourceLinks ids={place.sourceIds} />
-                </article>
-              ))}
-            </div>
+        <Section
+          id="after-exhibition"
+          ground="paper"
+          border="top"
+          className="py-10 md:py-12"
+        >
+          <p className="mb-2 font-mono text-xs font-semibold uppercase tracking-[0.08em] text-ink-muted">
+            Next steps
+          </p>
+          <Heading level={2} className="mb-3">
+            Continue exploring Angeles
+          </Heading>
+          <Text measure className="mb-5">
+            Check upcoming official city events and news, or locate documented
+            heritage sites on the interactive map.
+          </Text>
+          <div className="flex flex-wrap gap-6">
             <Link
               to="/culture"
-              className="mt-4 inline-flex min-h-11 items-center gap-1.5 rounded-[2px] text-sm font-semibold text-brand-600 no-underline transition-colors duration-150 hover:text-brand-700 hover:underline"
+              className="inline-flex min-h-11 items-center gap-1.5 rounded-[2px] text-sm font-semibold text-brand-600 no-underline transition-colors duration-150 hover:text-brand-700 hover:underline"
             >
-              See current events and city updates
+              Culture and events
+              <ArrowRight className="size-4 shrink-0" aria-hidden="true" />
+            </Link>
+            <Link
+              to="/map"
+              className="inline-flex min-h-11 items-center gap-1.5 rounded-[2px] text-sm font-semibold text-brand-600 no-underline transition-colors duration-150 hover:text-brand-700 hover:underline"
+            >
+              Interactive map
               <ArrowRight className="size-4 shrink-0" aria-hidden="true" />
             </Link>
           </div>
-        </Section>
-
-        <Section ground="tint">
-          <div>
-            <p className="mb-2 font-mono text-xs font-semibold uppercase tracking-[0.08em] text-ink-muted">
-              Kapampangan heritage
-            </p>
-            <Heading level={2}>
-              Festivals, food, and Kapampangan heritage
-            </Heading>
-            <Text measure>
-              The city tourism office traces the Sisig Festival to{' '}
-              <span className="tabular-nums">2003</span> and describes Lucia
-              Cunanan’s role in popularizing sizzling sisig. Festival history is
-              distinct from this year’s event schedule; use the official
-              calendar for upcoming dates.
-            </Text>
-            <SourceLinks ids={['doc20261028:S43']} />
-            <Heading level={3} className="mt-8">
-              Explore the Kapampangan language
-            </Heading>
-            <Text measure>
-              Holy Angel University’s Center for Kapampangan Studies provides
-              cultural research and language resources. Reviewed dictionary
-              entries and Kulitan teaching materials are still being gathered
-              for this guide.
-            </Text>
-            <div className="mt-4 flex flex-col items-start gap-1">
-              <a
-                href={cityData.sources['doc20261028:S37'].url}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="text-link inline-flex min-h-11 items-center gap-1.5 rounded-[2px] text-sm font-semibold"
-              >
-                Visit the Center for Kapampangan Studies
-                <ExternalLink className="size-4 shrink-0" aria-hidden="true" />
-              </a>
-              <a
-                href={cityData.sources['doc20261028:S39'].url}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="text-link inline-flex min-h-11 items-center gap-1.5 rounded-[2px] text-sm font-semibold"
-              >
-                Explore its community-contributed translator
-                <ExternalLink className="size-4 shrink-0" aria-hidden="true" />
-              </a>
-            </div>
-          </div>
-
-          <HeritageQuiz />
         </Section>
       </main>
     </>
