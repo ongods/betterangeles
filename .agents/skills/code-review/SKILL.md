@@ -47,10 +47,10 @@ Flow is `pages/composed components -> shared modules -> content`.
 ## UI and design system
 
 - `docs/system/DESIGN-SYSTEM.md` governs all UI: tokens, shape, typography,
-  spacing, component specifications (Section 7), accessibility (Section 8),
-  and the per-page quality gate (Section 10).
+  spacing, component specifications (Section 6), and accessibility and
+  performance standards (Section 7).
 - Reuse `src/components/ui` primitives and Kapwa components before writing
-  new markup; use the semantic tokens from Section 3, never raw hex colors.
+  new markup; use the semantic tokens from Section 2, never raw hex colors.
   The spec's tokens are not all in `src/index.css` yet; add them to `@theme`
   when a change first needs them.
 - Extend the design system document when a needed component or token is
@@ -93,8 +93,8 @@ Flow is `pages/composed components -> shared modules -> content`.
 - [ ] Are dependencies appropriate and the lockfile consistent?
 - [ ] Are errors handled and async failures covered?
 - [ ] Is external input validated?
-- [ ] Do UI changes follow `docs/system/DESIGN-SYSTEM.md` and pass its
-      quality gate?
+- [ ] Do UI changes follow `docs/system/DESIGN-SYSTEM.md`, including its
+      accessibility and performance standards?
 - [ ] Are security expectations preserved (see `security-review`)?
 - [ ] Are edge cases covered by tests (see `testing`)?
 - [ ] Do any files or functions exceed the limits in `refactor-structure`?

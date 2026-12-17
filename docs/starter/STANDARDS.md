@@ -103,7 +103,8 @@ Follow [DESIGN-SYSTEM.md](../system/DESIGN-SYSTEM.md). In short:
 - **Honest states:** loading, error, empty, and stale data are designed states.
   Never show fabricated live data.
 - **Verification:** check 375, 768, 1024, and 1440px widths with no horizontal
-  overflow, and pass the page quality gate in the design system.
+  overflow, and meet the accessibility and performance standards in the design
+  system.
 - **Interface text** lives in `public/locales/<lang>/common.json`, not hard-coded
   in components.
 
