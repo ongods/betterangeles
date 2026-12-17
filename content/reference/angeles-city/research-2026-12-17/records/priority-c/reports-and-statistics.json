@@ -1,0 +1,14 @@
+{
+  "category": "reports-and-statistics",
+  "count": 1,
+  "items": [
+    {
+      "title": "PSA Region III Portal",
+      "issuing_office": "PSA RSSO III",
+      "date": "undated",
+      "url": "https://rsso03.psa.gov.ph/",
+      "sha256": null,
+      "note": "HTTP 403"
+    }
+  ]
+}

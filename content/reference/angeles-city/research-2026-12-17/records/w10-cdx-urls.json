@@ -1,0 +1,18 @@
+{
+  "checked_at": "2026-12-17",
+  "wayback_cdx_reachable": false,
+  "wayback_error": "DNS resolution failed: socket.gaierror [Errno -2] Name or service not known for web.archive.org",
+  "direct_probes": [
+    {
+      "url": "https://angelescity.gov.ph/",
+      "status": 200,
+      "note": "Homepage loads; legacy routes return 404 per known constraint"
+    },
+    {
+      "url": "https://angelescity.gov.ph/sitemap_index.xml",
+      "status": 404,
+      "note": "WordPress sitemap index returns 404"
+    }
+  ],
+  "urls": []
+}

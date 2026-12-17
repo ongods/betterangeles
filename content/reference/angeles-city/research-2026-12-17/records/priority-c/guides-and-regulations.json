@@ -1,0 +1,21 @@
+{
+  "category": "guides-and-regulations",
+  "count": 2,
+  "items": [
+    {
+      "title": "eBPLS Citizen's Charter",
+      "issuing_office": "BPLD Angeles City",
+      "date": "2026-10",
+      "url": "https://angelescity.gov.ph/wp-content/uploads/2026/10/eBPLS-Citizen-Charter.pdf",
+      "sha256": null,
+      "note": "Archived in refresh-2026-10-15"
+    },
+    {
+      "title": "ACWD Citizen's Charter Handbook",
+      "issuing_office": "Angeles City Water District",
+      "date": "undated",
+      "url": "https://www.angelescitywd.gov.ph/pdf/ACWD%20CC-HANDBOOK%20FOR%20WEBSITE.pdf",
+      "sha256": "4546637a7335e5f1003b2b57d3d56c81e2e393aeb349a9a365e1a482a14fe3f0"
+    }
+  ]
+}

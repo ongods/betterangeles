@@ -1,0 +1,18 @@
+{
+  "slug": "report-illegal-logging-quarrying-or-fishing",
+  "office": {
+    "value": "City ENRO / DENR Region III / MGB Region III / BFAR Region III",
+    "claim_ids": []
+  },
+  "eligibility": [],
+  "requirements": [],
+  "steps": [],
+  "fees": [],
+  "processing_time": null,
+  "schedule": null,
+  "location": null,
+  "contacts": [],
+  "caveats": [
+    "DENR Region III and MGB Region III portals returned HTTP 403 and BFAR Region III failed SSL chain verification during capture."
+  ]
+}

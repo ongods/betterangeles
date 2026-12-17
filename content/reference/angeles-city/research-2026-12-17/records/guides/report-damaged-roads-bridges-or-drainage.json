@@ -1,0 +1,18 @@
+{
+  "slug": "report-damaged-roads-bridges-or-drainage",
+  "office": {
+    "value": "City Engineering Office (local roads) / DPWH Pampanga 3rd DEO (national roads)",
+    "claim_ids": []
+  },
+  "eligibility": [],
+  "requirements": [],
+  "steps": [],
+  "fees": [],
+  "processing_time": null,
+  "schedule": null,
+  "location": null,
+  "contacts": [],
+  "caveats": [
+    "No T1/T2 direct City Engineering Office reporting hotline or captured DPWH 3rd DEO page was saved in sources/ yet."
+  ]
+}

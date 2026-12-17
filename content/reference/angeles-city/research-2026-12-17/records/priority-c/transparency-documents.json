@@ -1,0 +1,37 @@
+{
+  "category": "transparency-documents",
+  "count": 4,
+  "items": [
+    {
+      "title": "DILG Full Disclosure Policy Portal — City of Angeles",
+      "issuing_office": "DILG / Angeles City",
+      "date": "undated",
+      "url": "https://fdpp.dilg.gov.ph",
+      "sha256": null,
+      "note": "DNS unreachable from this host"
+    },
+    {
+      "title": "COA Annual Audit Reports Portal (Region III)",
+      "issuing_office": "Commission on Audit",
+      "date": "CY 2014-2025",
+      "url": "https://www.coa.gov.ph",
+      "sha256": null,
+      "note": "HTTP 403"
+    },
+    {
+      "title": "BLGF Local Finance / SRE Portal",
+      "issuing_office": "DOF-BLGF",
+      "date": "undated",
+      "url": "https://blgf.gov.ph",
+      "sha256": null,
+      "note": "HTTP 403"
+    },
+    {
+      "title": "PhilGEPS Open Opportunities Portal",
+      "issuing_office": "PS-DBM",
+      "date": "live",
+      "url": "https://notices.philgeps.gov.ph/",
+      "sha256": "5c309b08da2f09192d0e310e4a384d1a822fd4b7d69e75afdb52761523874efa"
+    }
+  ]
+}

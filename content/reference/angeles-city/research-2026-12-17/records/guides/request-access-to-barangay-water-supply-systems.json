@@ -1,0 +1,68 @@
+{
+  "slug": "request-access-to-barangay-water-supply-systems",
+  "office": {
+    "value": "Angeles City Water District (ACWD) — separate Local Water District under PD 198, not an LGU barangay water system",
+    "claim_ids": [
+      "w3-0001",
+      "w3-0002"
+    ]
+  },
+  "eligibility": [
+    {
+      "value": "All bona fide residents of Angeles City",
+      "claim_ids": [
+        "w3-0002"
+      ]
+    }
+  ],
+  "requirements": [
+    {
+      "value": "1 government-issued ID (1 photocopy & 1 original for verification) and 1 photocopy proof of ownership (Land Title, Barangay Certificate of Residency, or Authorization Letter if on lease)",
+      "claim_ids": [
+        "w3-0003"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "value": "Submit requirements to Customer Care Management Division / ACWD-CMU, undergo 30-min site inspection, pay applicable fees and purchase materials, sign contract for job-order execution.",
+      "claim_ids": [
+        "w3-0002",
+        "w3-0004",
+        "w3-0005"
+      ]
+    }
+  ],
+  "fees": [
+    {
+      "value": "Inspection Fee ₱150, Application Fee ₱100, Tapping Fee ₱150 (residential) / ₱200 (commercial), Installation Fee ₱15/m, Excavation Fee ₱40/m, Processing Fee ₱800 (plus concrete breaking/jetting/cutting if applicable)",
+      "claim_ids": [
+        "w3-0004"
+      ]
+    }
+  ],
+  "processing_time": {
+    "value": "2 hours and 15 minutes (application, inspection, payment, and job-order endorsement)",
+    "claim_ids": [
+      "w3-0005"
+    ]
+  },
+  "schedule": null,
+  "location": {
+    "value": "ACWD Main Office and Mabini / Sto. Cristo Sub-Offices",
+    "claim_ids": [
+      "w3-0006"
+    ]
+  },
+  "contacts": [
+    {
+      "value": "+63 45 458 0384 / 458 0382 / 458 0371 / 458 0372 / 323 6422; Mabini +63 45 322-4390; Sto. Cristo +63 45 322-8055; angelescitywd@gmail.com; acwaterdistrict@yahoo.com.ph",
+      "claim_ids": [
+        "w3-0006"
+      ]
+    }
+  ],
+  "caveats": [
+    "Some areas (e.g., Balibago) may be served by separate private water utilities; ACWD Citizen's Charter PDF is undated."
+  ]
+}

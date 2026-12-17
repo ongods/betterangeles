@@ -1,0 +1,17 @@
+{
+  "checked_on": "2026-12-17",
+  "published_guides_checked": 43,
+  "newer_charter_pdfs_found": 0,
+  "notable_delta": [
+    {
+      "slug": "health-services/apply-for-worker-health-certificate-cards",
+      "baseline_date": "2026-08-11 / 2026-12-16",
+      "source_url": "https://www.cityofangeles.ph/healthcard/documents/health-id-application-form",
+      "claim_ids": [
+        "w10-0001"
+      ],
+      "delta": "Captured Health ID Application Form specifies Cream (Food Establishments & Non-CCA Entertainment) and Green (Non-food) cards instead of White/Pink in Aug 2026 charters, plus Hepatitis A IgM for food handlers, TESDA NCII + Basic STI/HIV cert for massage therapists (City Ord. 106 s. 2000), and Drug Screening Test + Hiring/Offer Letter for Non-CCA entertainment."
+    }
+  ],
+  "no_change_count": 42
+}

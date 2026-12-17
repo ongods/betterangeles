@@ -1,0 +1,40 @@
+{
+  "slug": "receive-relief-goods-or-cash-aid-during-disasters",
+  "office": {
+    "value": "CSWDO and ACDRRMO, with DSWD Field Office III",
+    "claim_ids": [
+      "w1-0001",
+      "w1-0002"
+    ]
+  },
+  "eligibility": [
+    {
+      "value": "Calamity-affected families and individuals in Angeles City",
+      "claim_ids": [
+        "w1-0001"
+      ]
+    }
+  ],
+  "requirements": [],
+  "steps": [
+    {
+      "value": "Coordinate with your barangay / CSWDO for calamity assessment; LGU-funded CSWDO assistance disbursed ₱10,000 each to 18 calamity victims in the Oct 7, 2026 report.",
+      "claim_ids": [
+        "w1-0001"
+      ]
+    }
+  ],
+  "fees": [],
+  "processing_time": null,
+  "schedule": null,
+  "location": {
+    "value": "CSWDO, City Hall Compound, Angeles City; DSWD FO III, Brgy. Maimpis, City of San Fernando, Pampanga 2000",
+    "claim_ids": [
+      "w1-0002"
+    ]
+  },
+  "contacts": [],
+  "caveats": [
+    "No published Citizen's Charter checklist or flat entitlement schedule for disaster relief goods or cash aid; Oct 2026 ₱10,000 figure is a reported disbursement."
+  ]
+}

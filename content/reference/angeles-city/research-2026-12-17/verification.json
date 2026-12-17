@@ -1,0 +1,404 @@
+{
+  "verification_date": "2026-12-17",
+  "workstreams_verified": [
+    "W1",
+    "W2",
+    "W3",
+    "W4",
+    "W5",
+    "W6",
+    "W7",
+    "W8",
+    "W10"
+  ],
+  "total_claims": 76,
+  "status_counts": {
+    "verified": 66,
+    "single-source": 0,
+    "conflicting": 0,
+    "stale": 5,
+    "rejected": 5
+  },
+  "results": [
+    {
+      "claim_id": "w5-0001",
+      "status": "verified",
+      "verifier_note": "Exact quote verified in refresh-2026-10-15/sources/5e3de997a88f2c22.text.txt line 5 (S02, CIO Angeles City, published 2026-10-07, T1, <=24 months from 2026-12-17). In scope (Angeles City LGU); value matches quote."
+    },
+    {
+      "claim_id": "w5-0002",
+      "status": "verified",
+      "verifier_note": "Exact quote verified in refresh-2026-10-15/sources/5e3de997a88f2c22.text.txt line 7, with 'One-Day Disaster Risk Reduction and Management (DRRM) Course' on line 5 (S02, published 2026-10-07, T1, <=24 months). Source also notes participation of other community stakeholders."
+    },
+    {
+      "claim_id": "w5-0003",
+      "status": "verified",
+      "verifier_note": "Exact quote verified in refresh-2026-10-15/sources/bc26ec9632a75f16.text.txt line 5 (S01, CIO Angeles City, published 2026-10-15, T1, <=24 months). Establishes ACEDCC as the venue of the 4th Quarter ACDRRMC meeting without overclaiming street address."
+    },
+    {
+      "claim_id": "w5-0004",
+      "status": "verified",
+      "verifier_note": "All six plan titles appear verbatim in refresh-2026-10-15/sources/bc26ec9632a75f16.text.txt line 6 (S01, published 2026-10-15, T1, <=24 months). Note: S01 frames them as agenda items for discussion and approval of proposed Local DRRMC Resolutions rather than downloadable files."
+    },
+    {
+      "claim_id": "w5-0005",
+      "status": "rejected",
+      "verifier_note": "Unsupported extension beyond source text (and stale 2015 source): S04 (sources/0ab5151a877cd199.text.txt, acdrrmo.wordpress.com/about/, modified 2015-04-29, >24 months old) supports EO 03, S-2011 creation on line 76, but 'community drills' does not appear in S04 or 2026 S02."
+    },
+    {
+      "claim_id": "w5-0006",
+      "status": "stale",
+      "verifier_note": "Exact quote verified in sources/65a4e8ac8422ec4b.text.txt line 82 (S05, acdrrmo.wordpress.com/hazard-maps-of-angeles-city/, modified 2014-04-06). Older than 24 months from 2026-12-17 with no 2024-2026 T1 corroboration."
+    },
+    {
+      "claim_id": "w5-0007",
+      "status": "verified",
+      "verifier_note": "Exact quote 'Emergency Response: 911' verified under Emergency Hotlines in sources/740e94e27815f416.text.txt line 708 (S03, cityofangeles.ph/healthcard/, Angeles City Government ICTD portal © 2026, retrieved 2026-12-16, T1)."
+    },
+    {
+      "claim_id": "w5-0008",
+      "status": "stale",
+      "verifier_note": "Exact quote verified in sources/9e1003457d73a913.text.txt line 74 (S06, acdrrmo.wordpress.com, modified 2014-06-03). Older than 24 months from 2026-12-17 with no 2024-2026 corroboration."
+    },
+    {
+      "claim_id": "w5-0009",
+      "status": "rejected",
+      "verifier_note": "Claim value misparses and exceeds the quote in refresh-2026-10-15/sources/bc26ec9632a75f16.text.txt line 6 (S01, 2026-10-15): Evacuation Management Plan is listed separately from Contingency Plans."
+    },
+    {
+      "claim_id": "w5-0010",
+      "status": "stale",
+      "verifier_note": "Supported within S04 (sources/0ab5151a877cd199.text.txt, modified 2015-04-29) lines 114 and 116. Marked stale because S04 is >24 months old with no 2024-2026 corroboration."
+    },
+    {
+      "claim_id": "w5-0011",
+      "status": "stale",
+      "verifier_note": "Supported within S04 (sources/0ab5151a877cd199.text.txt, modified 2015-04-29) lines 92-94. Marked stale because S04 is >24 months old and 2026 S01 only mentions a proposed MHEWS-SOP resolution."
+    },
+    {
+      "claim_id": "w5-0012",
+      "status": "stale",
+      "verifier_note": "Exact quote verified in sources/65a4e8ac8422ec4b.text.txt lines 86-100 (S05, modified 2014-04-06). Marked stale because S05 is >24 months old with no 2024-2026 corroboration."
+    },
+    {
+      "claim_id": "w5-0013",
+      "status": "verified",
+      "verifier_note": "Exact quote verified in sources/2d6d24844c9cffaf.text.txt line 2043 under TCWS #1 with 36 hours lead time on line 2046, corroborated in S08. Standing DOST-PAGASA T2 scale live 2026-12-16."
+    },
+    {
+      "claim_id": "w5-0014",
+      "status": "verified",
+      "verifier_note": "Exact quote verified in sources/2d6d24844c9cffaf.text.txt line 2241 under TCWS #5 with 12 hours lead time on line 2244, corroborated in S08. Standing DOST-PAGASA T2 scale live 2026-12-16."
+    },
+    {
+      "claim_id": "w5-0015",
+      "status": "verified",
+      "verifier_note": "Exact quote verified in sources/3804f82c62a89565.text.txt lines 2312, 2319, 2326. Standing DOST-PAGASA T2 scale live 2026-12-16."
+    },
+    {
+      "claim_id": "w5-0016",
+      "status": "verified",
+      "verifier_note": "Exact quote verified verbatim in sources/3804f82c62a89565.text.txt line 2358. Standing DOST-PAGASA T2 warning definition live 2026-12-16."
+    },
+    {
+      "claim_id": "w5-0017",
+      "status": "verified",
+      "verifier_note": "Exact quote and 'almost whole of Pampanga' verified in sources/58addac1b4649abb.text.txt line 1978 under 'Pampanga River Basin'. Standing DOST-PAGASA T2 portal live 2026-12-16."
+    },
+    {
+      "claim_id": "w5-0018",
+      "status": "rejected",
+      "verifier_note": "Cited file 4ffa7bdb85020159.text.txt could not be read as plain text by verifier (binary bytes in extracted file); no other captured text corroborates it."
+    },
+    {
+      "claim_id": "w5-0019",
+      "status": "verified",
+      "verifier_note": "Exact quote verified in sources/5eda0fc7d4ba085a.text.txt line 59; DOST-PHIVOLCS / GeoRiskPH attribution confirmed at lines 195-197 and 313. Standing T2 portal live 2026-12-16."
+    },
+    {
+      "claim_id": "w5-0020",
+      "status": "verified",
+      "verifier_note": "Exact quote 'NOAH - Nationwide Operational Assessment of Hazards' verified in sources/e8fbf49b0cbe8359.text.txt lines 1 and 3 (T2, retrieved 2026-12-16). Caveat: unrendered SPA title shell."
+    },
+    {
+      "claim_id": "w1-0001",
+      "status": "verified",
+      "verifier_note": "Exact quote verified in refresh-2026-10-15/sources/86dd1b832445944c.text.txt line 10 (S13, CIO Angeles City, published 2026-10-07, T1, <=24 months)."
+    },
+    {
+      "claim_id": "w1-0002",
+      "status": "verified",
+      "verifier_note": "Exact quote verified in sources/2ab12a63179355d5.text.txt line 2532 (S16, fo3.dswd.gov.ph, T2, live 2026-12-16)."
+    },
+    {
+      "claim_id": "w1-0003",
+      "status": "verified",
+      "verifier_note": "Exact quote verified in refresh-2026-10-15/sources/b4aec67676e903d8.text.txt line 49 (S14, published 2026-10-15, T1)."
+    },
+    {
+      "claim_id": "w1-0004",
+      "status": "verified",
+      "verifier_note": "Exact quote verified in refresh-2026-10-15/sources/b4aec67676e903d8.text.txt line 54 (S14, published 2026-10-15, T1)."
+    },
+    {
+      "claim_id": "w1-0005",
+      "status": "verified",
+      "verifier_note": "Exact quote verified in refresh-2026-10-15/sources/b4aec67676e903d8.text.txt line 69 (S14, published 2026-10-15, T1)."
+    },
+    {
+      "claim_id": "w1-0006",
+      "status": "verified",
+      "verifier_note": "Exact quote verified in refresh-2026-10-15/sources/e883a9f4bdf9fec9.text.txt line 5 (S15, published 2026-10-05, T1); describes Elderly Week 2026 wellness event."
+    },
+    {
+      "claim_id": "w1-0007",
+      "status": "verified",
+      "verifier_note": "Exact quote verified in sources/57d2a609c8a9f532.text.txt line 193 (S17, tesda3.com.ph, T2, modified 2025-05-23, live 2026-12-16)."
+    },
+    {
+      "claim_id": "w2-0001",
+      "status": "verified",
+      "verifier_note": "Exact quote verified in refresh-2026-10-15/sources/5ba189f4eea1c894.text.txt line 6 (S18, published 2026-10-15, T1)."
+    },
+    {
+      "claim_id": "w2-0002",
+      "status": "verified",
+      "verifier_note": "Exact quote verified in refresh-2026-10-15/sources/b4aec67676e903d8.text.txt line 73 (S14, published 2026-10-15, T1)."
+    },
+    {
+      "claim_id": "w2-0003",
+      "status": "verified",
+      "verifier_note": "Exact quote verified in refresh-2026-10-15/sources/1f110c25fc61ac76.text.txt line 9 (S19, published 2026-10-15, T1), corroborated by a50ba369a4d29f66.text.txt."
+    },
+    {
+      "claim_id": "w2-0004",
+      "status": "verified",
+      "verifier_note": "Dr. Mario Samson Jr. and exact anti-rabies quote verified in refresh-2026-10-15/sources/cb696d7d3ed1e6c3.text.txt lines 7-11 (S20, published 2026-10-05, T1)."
+    },
+    {
+      "claim_id": "w2-0005",
+      "status": "verified",
+      "verifier_note": "Exact quote verified in refresh-2026-10-15/sources/f848ba04c63a00f7.text.txt line 5 (S21, published 2026-10-15, T1)."
+    },
+    {
+      "claim_id": "w2-0006",
+      "status": "verified",
+      "verifier_note": "Exact quote verified in refresh-2026-10-15/sources/b4aec67676e903d8.text.txt line 76 (S14, published 2026-10-15, T1)."
+    },
+    {
+      "claim_id": "w3-0001",
+      "status": "rejected",
+      "verifier_note": "Unsupported extension beyond source text: '(not an LGU barangay water system)' does not appear in S22 (4546637a7335e5f1.text.txt lines 13-18)."
+    },
+    {
+      "claim_id": "w3-0002",
+      "status": "verified",
+      "verifier_note": "Exact quote verified in sources/4546637a7335e5f1.text.txt lines 88 and 93 (S22, ACWD Citizen's Charter PDF, T2, retrieved 2026-12-16)."
+    },
+    {
+      "claim_id": "w3-0003",
+      "status": "verified",
+      "verifier_note": "Exact quote and checklist verified in sources/4546637a7335e5f1.text.txt lines 95-101 (S22, T2, retrieved 2026-12-16)."
+    },
+    {
+      "claim_id": "w3-0004",
+      "status": "verified",
+      "verifier_note": "All listed new-connection fees verified in sources/4546637a7335e5f1.text.txt lines 150-180 (S22, T2), corroborated by 32c1822b678c68cd.text.txt."
+    },
+    {
+      "claim_id": "w3-0005",
+      "status": "verified",
+      "verifier_note": "Exact '2 Hour & 15 Minutes' total verified in sources/4546637a7335e5f1.text.txt lines 221-222 (S22, T2); customerservices.php notes 3 to 4 days activation."
+    },
+    {
+      "claim_id": "w3-0006",
+      "status": "verified",
+      "verifier_note": "All listed phone numbers, sub-office numbers, and emails verified in sources/171a02bd61980d93.text.txt lines 253-317 (S23, ACWD contactus.php, T2)."
+    },
+    {
+      "claim_id": "w4-0001",
+      "status": "verified",
+      "verifier_note": "Exact quote verified in refresh-2026-10-15/sources/b4aec67676e903d8.text.txt line 86 (S14, published 2026-10-15, T1)."
+    },
+    {
+      "claim_id": "w6-0001",
+      "status": "verified",
+      "verifier_note": "Hotline and email verified in sources/cc8cdc7d8eaeb29e.text.txt lines 56 and 60 (S24, Pag-IBIG 4PH portal, T2, live 2026-12-16)."
+    },
+    {
+      "claim_id": "w7-0001",
+      "status": "rejected",
+      "verifier_note": "Value misstates attendance: refresh-2026-10-15/sources/bd1b62b46fdb0a25.text.txt line 8 states 'representative ni Ms. Yvette R. Cosio', not Cosio personally."
+    },
+    {
+      "claim_id": "w7-0002",
+      "status": "verified",
+      "verifier_note": "Exact quote verified in refresh-2026-10-15/sources/bd1b62b46fdb0a25.text.txt line 9 with Oct 14, 2026 date on line 5 (S25, T1)."
+    },
+    {
+      "claim_id": "w7-0003",
+      "status": "verified",
+      "verifier_note": "Phone, email, and address verified in sources/720724e59ff5b728.text.txt lines 178-192 (S26, tourism.angelescity.gov.ph/contact-us/, T1, modified 2026-09-15)."
+    },
+    {
+      "claim_id": "w10-0001",
+      "status": "verified",
+      "verifier_note": "All listed card types and requirements verified verbatim in sources/35e6337231a9d2e7.text.txt lines 30-52 (S28, EHS Health ID Application Form PDF, T1, retrieved 2026-12-16)."
+    },
+    {
+      "claim_id": "w10-0002",
+      "status": "verified",
+      "verifier_note": "Exact quote verified in refresh-2026-10-15/sources/6f781b54144452de.text.txt line 31 (S29, angelescity.gov.ph/citizens-charter/, published 2026-10-15, T1)."
+    },
+    {
+      "claim_id": "w8-0001",
+      "status": "verified",
+      "verifier_note": "Exact row and address verified in sources/1acc83ec5ea477a7.text.txt (S27, T1 DepEd SDO Angeles City, live 2026-12-16); DepEd School ID 107052 matches content/site/city.json."
+    },
+    {
+      "claim_id": "w8-0002",
+      "status": "verified",
+      "verifier_note": "Exact row and address verified in sources/1acc83ec5ea477a7.text.txt (S27, T1 DepEd SDO Angeles City, live 2026-12-16); DepEd School ID 107024 matches content/site/city.json."
+    },
+    {
+      "claim_id": "w8-0003",
+      "status": "verified",
+      "verifier_note": "Exact row and address verified in sources/1acc83ec5ea477a7.text.txt (S27, T1 DepEd SDO Angeles City, live 2026-12-16); DepEd School ID 107055 matches content/site/city.json."
+    },
+    {
+      "claim_id": "w8-0004",
+      "status": "verified",
+      "verifier_note": "Exact row and address verified in sources/1acc83ec5ea477a7.text.txt (S27, T1 DepEd SDO Angeles City, live 2026-12-16); DepEd School ID 107027 matches content/site/city.json."
+    },
+    {
+      "claim_id": "w8-0005",
+      "status": "verified",
+      "verifier_note": "Exact row and address verified in sources/1acc83ec5ea477a7.text.txt (S27, T1 DepEd SDO Angeles City, live 2026-12-16); DepEd School ID 107041 matches content/site/city.json."
+    },
+    {
+      "claim_id": "w8-0006",
+      "status": "verified",
+      "verifier_note": "Exact row and address verified in sources/1acc83ec5ea477a7.text.txt (S27, T1 DepEd SDO Angeles City, live 2026-12-16); DepEd School ID 107057 matches content/site/city.json."
+    },
+    {
+      "claim_id": "w8-0007",
+      "status": "verified",
+      "verifier_note": "Exact row and address verified in sources/1acc83ec5ea477a7.text.txt (S27, T1 DepEd SDO Angeles City, live 2026-12-16); DepEd School ID 107058 matches content/site/city.json."
+    },
+    {
+      "claim_id": "w8-0008",
+      "status": "verified",
+      "verifier_note": "Exact row and address verified in sources/1acc83ec5ea477a7.text.txt (S27, T1 DepEd SDO Angeles City, live 2026-12-16); DepEd School ID 107043 matches content/site/city.json."
+    },
+    {
+      "claim_id": "w8-0009",
+      "status": "verified",
+      "verifier_note": "Exact row and address verified in sources/1acc83ec5ea477a7.text.txt (S27, T1 DepEd SDO Angeles City, live 2026-12-16); DepEd School ID 107030 matches content/site/city.json."
+    },
+    {
+      "claim_id": "w8-0010",
+      "status": "verified",
+      "verifier_note": "Exact row and address verified in sources/1acc83ec5ea477a7.text.txt (S27, T1 DepEd SDO Angeles City, live 2026-12-16); DepEd School ID 107032 matches content/site/city.json."
+    },
+    {
+      "claim_id": "w8-0011",
+      "status": "verified",
+      "verifier_note": "Exact row and address verified in sources/1acc83ec5ea477a7.text.txt (S27, T1 DepEd SDO Angeles City, live 2026-12-16); DepEd School ID 107033 matches content/site/city.json."
+    },
+    {
+      "claim_id": "w8-0012",
+      "status": "verified",
+      "verifier_note": "Exact row and address verified in sources/1acc83ec5ea477a7.text.txt (S27, T1 DepEd SDO Angeles City, live 2026-12-16); DepEd School ID 107034 matches content/site/city.json."
+    },
+    {
+      "claim_id": "w8-0013",
+      "status": "verified",
+      "verifier_note": "Exact row and address verified in sources/1acc83ec5ea477a7.text.txt (S27, T1 DepEd SDO Angeles City, live 2026-12-16); DepEd School ID 107035 matches content/site/city.json."
+    },
+    {
+      "claim_id": "w8-0014",
+      "status": "verified",
+      "verifier_note": "Exact row and address verified in sources/1acc83ec5ea477a7.text.txt (S27, T1 DepEd SDO Angeles City, live 2026-12-16); DepEd School ID 107036 matches content/site/city.json."
+    },
+    {
+      "claim_id": "w8-0015",
+      "status": "verified",
+      "verifier_note": "Exact row and address verified in sources/1acc83ec5ea477a7.text.txt (S27, T1 DepEd SDO Angeles City, live 2026-12-16); DepEd School ID 107037 matches content/site/city.json."
+    },
+    {
+      "claim_id": "w8-0016",
+      "status": "verified",
+      "verifier_note": "Exact row and address verified in sources/1acc83ec5ea477a7.text.txt (S27, T1 DepEd SDO Angeles City, live 2026-12-16); DepEd School ID 107044 matches content/site/city.json."
+    },
+    {
+      "claim_id": "w8-0017",
+      "status": "verified",
+      "verifier_note": "Exact row and address verified in sources/1acc83ec5ea477a7.text.txt (S27, T1 DepEd SDO Angeles City, live 2026-12-16); DepEd School ID 107046 matches content/site/city.json."
+    },
+    {
+      "claim_id": "w8-0018",
+      "status": "verified",
+      "verifier_note": "Exact row and address verified in sources/1acc83ec5ea477a7.text.txt (S27, T1 DepEd SDO Angeles City, live 2026-12-16); DepEd School ID 107048 matches content/site/city.json."
+    },
+    {
+      "claim_id": "w8-0019",
+      "status": "verified",
+      "verifier_note": "Exact row and address verified in sources/1acc83ec5ea477a7.text.txt (S27, T1 DepEd SDO Angeles City, live 2026-12-16); DepEd School ID 107061 matches content/site/city.json."
+    },
+    {
+      "claim_id": "w8-0020",
+      "status": "verified",
+      "verifier_note": "Exact row and address verified in sources/1acc83ec5ea477a7.text.txt (S27, T1 DepEd SDO Angeles City, live 2026-12-16); DepEd School ID 107049 matches content/site/city.json."
+    },
+    {
+      "claim_id": "w8-0021",
+      "status": "verified",
+      "verifier_note": "Exact row and address verified in sources/1acc83ec5ea477a7.text.txt (S27, T1 DepEd SDO Angeles City, live 2026-12-16); DepEd School ID 107050 matches content/site/city.json."
+    },
+    {
+      "claim_id": "w8-0022",
+      "status": "verified",
+      "verifier_note": "Exact row and address verified in sources/1acc83ec5ea477a7.text.txt (S27, T1 DepEd SDO Angeles City, live 2026-12-16); DepEd School ID 107051 matches content/site/city.json."
+    },
+    {
+      "claim_id": "w8-0023",
+      "status": "verified",
+      "verifier_note": "Exact row and address verified in sources/1acc83ec5ea477a7.text.txt (S27, T1 DepEd SDO Angeles City, live 2026-12-16); DepEd School ID 307203 matches content/site/city.json."
+    },
+    {
+      "claim_id": "w8-0024",
+      "status": "verified",
+      "verifier_note": "Exact row and address verified in sources/1acc83ec5ea477a7.text.txt (S27, T1 DepEd SDO Angeles City, live 2026-12-16); DepEd School ID 305554 matches content/site/city.json."
+    },
+    {
+      "claim_id": "w8-0025",
+      "status": "verified",
+      "verifier_note": "Exact row and address verified in sources/1acc83ec5ea477a7.text.txt (S27, T1 DepEd SDO Angeles City, live 2026-12-16); DepEd School ID 301042 matches content/site/city.json."
+    },
+    {
+      "claim_id": "w8-0026",
+      "status": "verified",
+      "verifier_note": "Exact row and address verified in sources/1acc83ec5ea477a7.text.txt (S27, T1 DepEd SDO Angeles City, live 2026-12-16); DepEd School ID 301040 matches content/site/city.json."
+    },
+    {
+      "claim_id": "w8-0027",
+      "status": "verified",
+      "verifier_note": "Exact row and address verified in sources/1acc83ec5ea477a7.text.txt (S27, T1 DepEd SDO Angeles City, live 2026-12-16); DepEd School ID 307201 matches content/site/city.json."
+    },
+    {
+      "claim_id": "w8-0028",
+      "status": "verified",
+      "verifier_note": "Exact row and address verified in sources/1acc83ec5ea477a7.text.txt (S27, T1 DepEd SDO Angeles City, live 2026-12-16); DepEd School ID 301043 matches content/site/city.json."
+    },
+    {
+      "claim_id": "w8-0029",
+      "status": "verified",
+      "verifier_note": "Exact row and address verified in sources/1acc83ec5ea477a7.text.txt (S27, T1 DepEd SDO Angeles City, live 2026-12-16); DepEd School ID 500129 matches content/site/city.json."
+    },
+    {
+      "claim_id": "w8-0030",
+      "status": "verified",
+      "verifier_note": "Exact row and address verified in sources/1acc83ec5ea477a7.text.txt (S27, T1 DepEd SDO Angeles City, live 2026-12-16); DepEd School ID 500133 matches content/site/city.json."
+    }
+  ]
+}

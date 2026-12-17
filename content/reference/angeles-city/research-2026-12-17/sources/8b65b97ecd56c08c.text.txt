@@ -1,0 +1,4469 @@
+TITLE: PAGASA
+
+PAGASA
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+
+ 
+
+ 
+ Toggle navigation
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+GOVPH
+
+ 
+ 
+ 
+ 
+
+ 
+ 
+Home
+
+ 
+
+ 
+ Weather 
+ 
+ 
+ 
+
+ 
+ General Weather 
+ 
+ 
+Daily Weather Forecast
+
+ 
+Weather Outlook Selected Philippine Cities
+
+ 
+Asian Cities Weather Forecast
+
+ 
+Weather Outlook Selected Tourist Areas
+
+ 
+Weekly Weather Outlook
+
+ 
+Weather Advisory
+
+ 
+ 
+
+ 
+ 
+
+ 
+ Aviation 
+ 
+ 
+SIGMET
+
+ 
+METAR
+
+ 
+Terminal Aerodome Forecast
+
+ 
+Airways and Terminal Forecast
+
+ 
+ 
+
+ 
+ 
+
+ 
+ Marine 
+ 
+ 
+High Seas and Offshore Waters Forecast
+
+ 
+Gale Warning
+
+ 
+ 
+
+ 
+ 
+
+ 
+ Heat Index
+ 
+ 
+
+ 
+ 
+
+ 
+ Daily Temperature
+ 
+ 
+
+ 
+ 
+
+ 
+
+ 
+ Flood 
+ 
+ 
+ 
+
+ 
+ Flood Information
+ 
+ 
+
+ 
+ 
+
+ 
+ Dam Information
+ 
+ 
+
+ 
+ 
+
+ 
+ Projects
+ 
+ 
+
+ 
+ 
+
+ 
+ Hydromet Data
+ 
+ 
+
+ 
+ 
+
+ 
+
+ 
+ Tropical Cyclone 
+ 
+ 
+ 
+
+ Tropical Cyclone Advisory
+ 
+ 
+
+ 
+ 
+
+ 
+ Tropical Cyclone Bulletin
+ 
+ 
+
+ 
+ 
+
+ 
+ Severe Wind Impact Based Forecast
+ 
+ 
+
+ 
+ 
+
+ 
+ Tropical Cyclone Warning for Shipping
+ 
+ 
+
+ 
+ 
+
+ 
+ Forecast Storm Surge
+ 
+ 
+
+ 
+ 
+
+ 
+ Tropical Cyclone Warning for Agriculture
+ 
+ 
+
+ 
+ 
+
+ 
+ TC-Threat Potential Forecast
+ 
+ 
+
+ 
+ 
+
+ 
+ Tropical Cyclone Associated Rainfall
+ 
+ 
+
+ 
+ 
+
+ 
+ Tropical Cyclone Publications 
+ 
+ 
+Annual Report on Philippine Tropical Cyclones
+
+ 
+Tropical Cyclone Preliminary Report
+
+ 
+ 
+
+ 
+ 
+
+ 
+ About Tropical Cyclone
+ 
+ 
+
+ 
+ 
+
+ 
+
+ 
+ Climate 
+ 
+ 
+ 
+
+ 
+ Climate Monitoring 
+ 
+ 
+Daily Rainfall and Temperature
+
+ 
+Monthly Monitoring Products
+
+ 
+Southeast Asia Climate Monitoring
+
+ 
+ 
+
+ 
+ 
+
+ 
+ Climate Forum
+ 
+ 
+
+ 
+ 
+
+ 
+ Climate Prediction 
+ 
+ 
+TenDay: Weather Forecast
+
+ 
+Sub Seasonal
+
+ 
+Seasonal Forecast
+
+ 
+Specialized Forecast
+
+ 
+ 
+
+ 
+ 
+
+ 
+ Climate Advisories
+ 
+ 
+
+ 
+ 
+
+ 
+ El Niño / La Niña 
+ 
+ 
+Monitoring
+
+ 
+Advisories
+
+ 
+ 
+
+ 
+ 
+
+ 
+ Climate Projection 
+ 
+ 
+Dynamic Downscaling
+
+ 
+CliMap
+
+ 
+Statistical Downscaling
+
+ 
+ 
+
+ 
+ 
+
+ 
+ Climate Data
+ 
+ 
+
+ 
+ 
+
+ 
+
+ 
+ Agri-Weather 
+ 
+ 
+ 
+
+ 
+ Climate Information for Agriculture 
+ 
+ 
+Farm Weather Forecast
+
+ 
+Weekend/Special Farm Weather Forecast
+
+ 
+Ten-Day Regional Agri-Weather Information
+
+ 
+Monthly Philippine Agro-Climatic Review and Outlook
+
+ 
+ 
+
+ 
+ 
+
+ 
+ Impact Assessment for Agriculture
+ 
+ 
+
+ 
+ 
+
+ 
+
+ 
+ Astronomy 
+ 
+ 
+ 
+
+ 
+ Telescoping and Stargazing
+ 
+ 
+
+ 
+ 
+
+ 
+ Astronomy in the Philippines
+ 
+ 
+
+ 
+ 
+
+ 
+ Planetarium
+ 
+ 
+
+ 
+ 
+
+ 
+ Astronomical Observatory
+ 
+ 
+
+ 
+ 
+
+ 
+ Time Service
+ 
+ 
+
+ 
+ 
+
+ 
+ Philippine Standard Time
+ 
+ 
+
+ 
+ 
+
+ 
+ Astronomical Diary
+ 
+ 
+
+ 
+ 
+
+ 
+
+ 
+ Regional Forecast 
+ 
+ 
+ 
+
+ 
+ Northern Luzon
+ 
+ 
+
+ 
+ 
+
+ 
+ National Capital Region
+ 
+ 
+
+ 
+ 
+
+ 
+ Southern Luzon
+ 
+ 
+
+ 
+ 
+
+ 
+ Visayas
+ 
+ 
+
+ 
+ 
+
+ 
+ Mindanao
+ 
+ 
+
+ 
+ 
+
+ 
+
+ 
+ Products and Services 
+ 
+ 
+ 
+
+ 
+ Engineering Services
+ 
+ 
+
+ 
+ 
+
+ 
+ Calibration Services
+ 
+ 
+
+ 
+ 
+
+ 
+ Numerical Prediction Model
+ 
+ 
+
+ 
+ 
+
+ 
+ Satellites
+ 
+ 
+
+ 
+ 
+
+ 
+ Flood Monitoring for Metro Manila
+ 
+ 
+
+ 
+ 
+
+ 
+ Risk Analysis Map
+ 
+ 
+
+ 
+ 
+
+ 
+ Flood Hazard Map
+ 
+ 
+
+ 
+ 
+
+ 
+ Regional Severe Wind Hazard Maps
+ 
+ 
+
+ 
+ 
+
+ 
+ High Frequency Doppler Radar
+ 
+ 
+
+ 
+ 
+
+ 
+
+ Vacancy 
+ 
+
+ 
+
+ GAD Corner 
+ 
+
+ 
+
+ 
+ Learnings 
+ 
+ 
+ 
+
+ 
+ Publication
+ 
+ 
+
+ 
+ 
+
+ 
+ FAQs and Trivias
+ 
+ 
+
+ 
+ 
+
+ 
+ Learning Tools
+ 
+ 
+
+ 
+ 
+
+ 
+ Research and Development
+ 
+ 
+
+ 
+ 
+
+ 
+ Information 
+ 
+ 
+Rainfall and Thunderstorm Warning System
+
+ 
+Weather Terminologies
+
+ 
+Flood Forecasting and Warning System for River Basins
+
+ 
+Climate of the Philippines
+
+ 
+Climate Change in the Philippines
+
+ 
+Astronomy in the Philippines
+
+ 
+Field Station Categories
+
+ 
+Basic Cloud Seeding Operations
+
+ 
+Storm Surge Information
+
+ 
+ 
+
+ 
+ 
+
+ 
+ Legend
+ 
+ 
+
+ 
+ 
+
+ 
+
+ 
+ About Us 
+ 
+ 
+ 
+
+ 
+ Contact Us
+ 
+ 
+
+ 
+ 
+
+ 
+ National Meteorological and Hydrological Services
+ 
+ 
+
+ 
+ 
+
+ 
+ Related Linkages
+ 
+ 
+
+ 
+ 
+
+ 
+
+ Transparency Seal
+ 
+ 
+About Us
+
+ 
+Mandate and Functions
+
+ 
+PAGASA Key Officials
+
+ 
+Annual Reports
+
+ 
+Accomplishment Reports
+
+ 
+ 
+Annual Procurement Plan
+
+ 
+Approved Budget and Corresponding Targets
+
+ 
+Major Programs and Projects
+
+ 
+Status of Implementations of Program/Projects
+
+ 
+Program/Projects Beneficiaries
+
+ 
+ 
+
+ 
+Products and Services
+
+ 
+ 
+ 
+Privacy Notice
+
+ 
+Accessibility
+
+ 
+Contact Us
+
+ 
+
+ 
+ 
+
+ 
+
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+
+ 
+ Weather 
+ 
+ 
+ 
+
+ 
+ General Weather 
+ 
+ 
+Daily Weather Forecast
+
+ 
+Weather Outlook Selected Philippine Cities
+
+ 
+Asian Cities Weather Forecast
+
+ 
+Weather Outlook Selected Tourist Areas
+
+ 
+Weekly Weather Outlook
+
+ 
+Weather Advisory
+
+ 
+ 
+
+ 
+ 
+
+ 
+ Aviation 
+ 
+ 
+SIGMET
+
+ 
+METAR
+
+ 
+Terminal Aerodome Forecast
+
+ 
+Airways and Terminal Forecast
+
+ 
+ 
+
+ 
+ 
+
+ 
+ Marine 
+ 
+ 
+High Seas and Offshore Waters Forecast
+
+ 
+Gale Warning
+
+ 
+ 
+
+ 
+ 
+
+ 
+ Heat Index
+ 
+ 
+ 
+
+ 
+ 
+
+ 
+ Daily Temperature
+ 
+ 
+ 
+
+ 
+ 
+
+ 
+
+ 
+ Flood 
+ 
+ 
+ 
+
+ 
+ Flood Information
+ 
+ 
+ 
+
+ 
+ 
+
+ 
+ Dam Information
+ 
+ 
+ 
+
+ 
+ 
+
+ 
+ Projects
+ 
+ 
+ 
+
+ 
+ 
+
+ 
+ Hydromet Data
+ 
+ 
+ 
+
+ 
+ 
+
+ 
+
+ 
+ Tropical Cyclone 
+ 
+ 
+ 
+
+ 
+ Tropical Cyclone Advisory
+ 
+ 
+ 
+
+ 
+ 
+
+ 
+ Tropical Cyclone Bulletin
+ 
+ 
+ 
+
+ 
+ 
+
+ 
+ Severe Wind Impact Based Forecast
+ 
+ 
+ 
+
+ 
+ 
+
+ 
+ Tropical Cyclone Warning for Shipping
+ 
+ 
+ 
+
+ 
+ 
+
+ 
+ Forecast Storm Surge
+ 
+ 
+ 
+
+ 
+ 
+
+ 
+ Tropical Cyclone Warning for Agriculture
+ 
+ 
+ 
+
+ 
+ 
+
+ 
+ TC-Threat Potential Forecast
+ 
+ 
+ 
+
+ 
+ 
+
+ 
+ Tropical Cyclone Associated Rainfall
+ 
+ 
+ 
+
+ 
+ 
+
+ 
+ Tropical Cyclone Publications 
+ 
+ 
+Annual Report on Philippine Tropical Cyclones
+
+ 
+Tropical Cyclone Preliminary Report
+
+ 
+ 
+
+ 
+ 
+
+ 
+ About Tropical Cyclone
+ 
+ 
+ 
+
+ 
+ 
+
+ 
+
+ 
+ Climate 
+ 
+ 
+ 
+
+ 
+ Climate Monitoring 
+ 
+ 
+Daily Rainfall and Temperature
+
+ 
+Monthly Monitoring Products
+
+ 
+Southeast Asia Climate Monitoring
+
+ 
+ 
+
+ 
+ 
+
+ 
+ Climate Forum
+ 
+ 
+ 
+
+ 
+ 
+
+ 
+ Climate Prediction 
+ 
+ 
+TenDay: Weather Forecast
+
+ 
+Sub Seasonal
+
+ 
+Seasonal Forecast
+
+ 
+Specialized Forecast
+
+ 
+ 
+
+ 
+ 
+
+ 
+ Climate Advisories
+ 
+ 
+ 
+
+ 
+ 
+
+ 
+ El Niño / La Niña 
+ 
+ 
+Monitoring
+
+ 
+Advisories
+
+ 
+ 
+
+ 
+ 
+
+ 
+ Climate Projection 
+ 
+ 
+Dynamic Downscaling
+
+ 
+CliMap
+
+ 
+CliMap v2.0
+
+ 
+Statistical Downscaling
+
+ 
+ 
+
+ 
+ 
+
+ 
+ Climate Data
+ 
+ 
+ 
+
+ 
+ 
+
+ 
+
+ 
+ Agri-Weather 
+ 
+ 
+ 
+
+ 
+ Climate Information for Agriculture 
+ 
+ 
+Farm Weather Forecast
+
+ 
+Weekend/Special Farm Weather Forecast
+
+ 
+Ten-Day Regional Agri-Weather Information
+
+ 
+Monthly Philippine Agro-Climatic Review and Outlook
+
+ 
+ 
+
+ 
+ 
+
+ 
+ Impact Assessment for Agriculture
+ 
+ 
+ 
+
+ 
+ 
+
+ 
+
+ 
+ Astronomy 
+ 
+ 
+ 
+
+ 
+ Telescoping and Stargazing
+ 
+ 
+ 
+
+ 
+ 
+
+ 
+ Astronomy in the Philippines
+ 
+ 
+ 
+
+ 
+ 
+
+ 
+ Planetarium
+ 
+ 
+ 
+
+ 
+ 
+
+ 
+ Astronomical Observatory
+ 
+ 
+ 
+
+ 
+ 
+
+ 
+ Time Service
+ 
+ 
+ 
+
+ 
+ 
+
+ 
+ Philippine Standard Time
+ 
+ 
+ 
+
+ 
+ 
+
+ 
+ Astronomical Diary
+ 
+ 
+ 
+
+ 
+ 
+
+ 
+
+ 
+ Regional Forecast 
+ 
+ 
+ 
+
+ 
+ Northern Luzon
+ 
+ 
+ 
+
+ 
+ 
+
+ 
+ National Capital Region
+ 
+ 
+ 
+
+ 
+ 
+
+ 
+ Southern Luzon
+ 
+ 
+ 
+
+ 
+ 
+
+ 
+ Visayas
+ 
+ 
+ 
+
+ 
+ 
+
+ 
+ Mindanao
+ 
+ 
+ 
+
+ 
+ 
+
+ 
+
+ 
+ Products and Services 
+ 
+ 
+ 
+
+ 
+ Engineering Services
+ 
+ 
+ 
+
+ 
+ 
+
+ 
+ Calibration Services
+ 
+ 
+ 
+
+ 
+ 
+
+ 
+ Numerical Prediction Model
+ 
+ 
+ 
+
+ 
+ 
+
+ 
+ Satellites
+ 
+ 
+ 
+
+ 
+ 
+
+ 
+ Flood Monitoring for Metro Manila
+ 
+ 
+ 
+
+ 
+ 
+
+ 
+ Risk Analysis Map
+ 
+ 
+ 
+
+ 
+ 
+
+ 
+ Flood Hazard Map
+ 
+ 
+ 
+
+ 
+ 
+
+ 
+ Regional Severe Wind Hazard Maps
+ 
+ 
+ 
+
+ 
+ 
+
+ 
+ High Frequency Doppler Radar
+ 
+ 
+ 
+
+ 
+ 
+
+ 
+
+ Vacancy 
+ 
+
+ 
+
+ GAD Corner 
+ 
+
+ 
+
+ 
+ Learnings 
+ 
+ 
+ 
+
+ 
+ Publication
+ 
+ 
+ 
+
+ 
+ 
+
+ 
+ FAQs and Trivias
+ 
+ 
+ 
+
+ 
+ 
+
+ 
+ Learning Tools
+ 
+ 
+ 
+
+ 
+ 
+
+ 
+ Research and Development
+ 
+ 
+ 
+
+ 
+ 
+
+ 
+ Information 
+ 
+ 
+Rainfall and Thunderstorm Warning System
+
+ 
+Weather Terminologies
+
+ 
+Flood Forecasting and Warning System for River Basins
+
+ 
+Climate of the Philippines
+
+ 
+Climate Change in the Philippines
+
+ 
+Astronomy in the Philippines
+
+ 
+Field Station Categories
+
+ 
+Basic Cloud Seeding Operations
+
+ 
+Storm Surge Information
+
+ 
+ 
+
+ 
+ 
+
+ 
+ Legend
+ 
+ 
+ 
+
+ 
+ 
+
+ 
+
+ 
+ About Us 
+ 
+ 
+ 
+
+ 
+ Contact Us
+ 
+ 
+ 
+
+ 
+ 
+
+ 
+ National Meteorological and Hydrological Services
+ 
+ 
+ 
+
+ 
+ 
+
+ 
+ Related Linkages
+ 
+ 
+ 
+
+ 
+ 
+
+ 
+ 
+
+ 
+
+ 
+ 
+ 
+
+ 
+Department of Science and Technology
+ 
+Philippine Atmospheric, Geophysical and
+Astronomical Services Administration
+ 
+ 
+ 
+
+ 
+Philippine Standard Time
+ 
+01:38:27 AM
+ 
+17 December 2026
+ 
+ 
+ 
+
+ 
+ 
+
+ Weather 
+ 
+
+ 
+ 
+
+ General Weather
+ 
+ 
+
+ Daily Weather Forecast
+ 
+
+ 
+
+ Weather Outlook Selected Philippine Cities
+ 
+
+ 
+
+ Asian Cities Weather Forecast
+ 
+
+ 
+
+ Weather Outlook Selected Tourist Areas
+ 
+
+ 
+
+ Weekly Weather Outlook
+ 
+
+ 
+
+ Weather Advisory
+ 
+
+ 
+ 
+
+ 
+
+ Aviation
+ 
+ 
+
+ SIGMET
+ 
+
+ 
+
+ METAR
+ 
+
+ 
+
+ Terminal Aerodome Forecast
+ 
+
+ 
+
+ Airways and Terminal Forecast
+ 
+
+ 
+ 
+
+ 
+
+ Marine
+ 
+ 
+
+ High Seas and Offshore Waters Forecast
+ 
+
+ 
+
+ Gale Warning
+ 
+
+ 
+ 
+
+ 
+Heat Index 
+
+ 
+Daily Temperature 
+
+ 
+ 
+ 
+
+ 
+
+ Flood 
+ 
+
+ 
+ 
+Flood Information 
+
+ 
+Dam Information 
+
+ 
+Projects 
+
+ 
+Hydromet Data 
+
+ 
+ 
+ 
+
+ 
+
+ Tropical Cyclone 
+ 
+
+ 
+ 
+
+ 
+ Tropical Cyclone Advisory
+ 
+
+ 
+
+ Tropical Cyclone Bulletin
+ 
+ 
+
+ 
+
+ 
+ Severe Wind Impact Based Forecast
+ 
+
+ 
+
+ Tropical Cyclone Warning for Shipping
+ 
+ 
+
+ 
+Forecast Storm Surge 
+
+ 
+
+ Tropical Cyclone Warning for Agriculture
+ 
+ 
+
+ 
+TC-Threat Potential Forecast 
+
+ 
+Tropical Cyclone Associated Rainfall 
+
+ 
+
+ Tropical Cyclone Publications
+ 
+ 
+
+ Annual Report on Philippine Tropical Cyclones
+ 
+
+ 
+
+ Tropical Cyclone Preliminary Report
+ 
+
+ 
+ 
+
+ 
+About Tropical Cyclone 
+
+ 
+ 
+ 
+
+ 
+
+ Climate 
+ 
+
+ 
+ 
+
+ Climate Monitoring
+ 
+ 
+
+ Daily Rainfall and Temperature
+ 
+
+ 
+
+ Monthly Monitoring Products
+ 
+
+ 
+
+ Southeast Asia Climate Monitoring
+ 
+
+ 
+ 
+
+ 
+Climate Forum 
+
+ 
+
+ Climate Prediction
+ 
+ 
+
+ TenDay: Weather Forecast
+ 
+
+ 
+
+ Sub Seasonal
+ 
+
+ 
+
+ Seasonal Forecast
+ 
+
+ 
+
+ Specialized Forecast
+ 
+
+ 
+ 
+
+ 
+Climate Advisories 
+
+ 
+
+ El Niño / La Niña
+ 
+ 
+
+ Monitoring
+ 
+
+ 
+
+ Advisories
+ 
+
+ 
+ 
+
+ 
+
+ Climate Projection
+ 
+ 
+
+ Dynamic Downscaling
+ 
+ 
+
+ CliMap
+ 
+
+ 
+
+ CliMap v2.0
+ 
+
+ 
+ 
+
+ 
+
+ Statistical Downscaling
+ 
+
+ 
+ 
+
+ 
+Climate Data 
+
+ 
+ 
+ 
+
+ 
+
+ Agri-Weather 
+ 
+
+ 
+ 
+
+ Climate Information for Agriculture
+ 
+ 
+
+ Farm Weather Forecast
+ 
+
+ 
+
+ Weekend/Special Farm Weather Forecast
+ 
+
+ 
+
+ Ten-Day Regional Agri-Weather Information
+ 
+
+ 
+
+ Monthly Philippine Agro-Climatic Review and Outlook
+ 
+
+ 
+ 
+
+ 
+Impact Assessment for Agriculture 
+
+ 
+ 
+ 
+
+ 
+
+ Astronomy 
+ 
+
+ 
+ 
+Telescoping and Stargazing 
+
+ 
+Astronomy in the Philippines 
+
+ 
+Planetarium 
+
+ 
+Astronomical Observatory 
+
+ 
+Time Service 
+
+ 
+Philippine Standard Time 
+
+ 
+Astronomical Diary 
+
+ 
+ 
+ 
+
+ 
+
+ Regional Forecast 
+ 
+
+ 
+ 
+Northern Luzon 
+
+ 
+National Capital Region 
+
+ 
+Southern Luzon 
+
+ 
+Visayas 
+
+ 
+Mindanao 
+
+ 
+ 
+ 
+
+ 
+ 
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+ 
+
+ 
+
+ 
+ 
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+ 
+ 
+
+ 
+x
+ 
+2026 Lingkod Bayani National Winner Group Category
+ 
+
+ Congratulations, PAGASA SpillDrift Development Team!
+ See
+ More
+ 
+ 
+ 
+ 
+ 
+
+ 
+
+ 
+ 
+ 
+
+ 
+x
+ 
+PAGASA Advisory
+ 
+
+ PAGASA would like to inform and caution the public of unauthorized individuals posing to be officials of the agency soliciting money for a foundation.
+
+
+A report has been received by PAGASA that an email had been sent to a contractor by someone pretending to be a PAGASA Official seeking to solicit donation to a certain foundation. We do not tolerate and detest that misrepresentation.
+
+
+Please be advised that no individuals or organization are authorized to use the name of PAGASA, its officials and employees for a favor. We request anyone who receive similar mail, email or calls to immediately report the matter to PAGASA Public Information Unit at Telephone No. (02) 8284-0800 local 1100 to 1101 or email us at information@pagasa.dost.gov.ph.See
+ More
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+ 
+
+ 
+
+ 
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+ 
+ Ambulong, Batangas
+ 
+ San Jose, Occidental Mindoro
+ 
+ Dumaguete City, Negros Oriental
+ 
+ Mactan Intl Airport, Cebu
+ 
+ Maasin, Southern Leyte
+ 
+ Surigao, Surigao Del Norte
+ 
+ General Santos, South Cotabato
+ 
+ Itbayat, Batanes
+ 
+ Calayan, Cagayan
+ 
+ Basco Radar, Batanes
+ 
+ Sinait, Ilocos Sur
+ 
+ Laoag City, Ilocos Norte
+ 
+ Aparri, Cagayan
+ 
+ Tuguegarao City, Cagayan
+ 
+ Iba, Zambales
+ 
+ Dagupan City, Pangasinan
+ 
+ Clark Airport, Pampanga
+ 
+ Baguio City, Benguet
+ 
+ Cabanatuan, Nueva Ecija
+ 
+ Baler Radar, Aurora
+ 
+ Casiguran, Aurora
+ 
+ Port Area, Metro Manila
+ 
+ Cubi Pt., Zambales
+ 
+ Tayabas City, Quezon
+ 
+ Sangley Point, Cavite
+ 
+ Naia, Metro Manila
+ 
+ Science Garden, Quezon City
+ 
+ Calapan, Oriental Mindoro
+ 
+ Tanay, Rizal
+ 
+ Infanta, Quezon
+ 
+ Alabat, Quezon
+ 
+ Daet, Camarines Norte
+ 
+ Legazpi City, Albay
+ 
+ Virac, Catanduanes
+ 
+ Coron, Palawan
+ 
+ Romblon, Romblon
+ 
+ Roxas City, Capiz
+ 
+ Masbate, Masbate
+ 
+ Juban, Sorsogon
+ 
+ Catarman, Northern Samar
+ 
+ Catbalogan City, Western Samar
+ 
+ Tacloban City, Leyte
+ 
+ Borongan, Eastern Samar
+ 
+ Guiuan, Eastern Samar
+ 
+ Puerto Princesa City, Palawan
+ 
+ Cuyo, Palawan
+ 
+ Tagbiliran City, Bohol
+ 
+ Cotabato City, Maguindanao
+ 
+ Lumbia Airport, Misamis Oriental
+ 
+ Malaybalay, Bukidnon
+ 
+ Butuan City, Agusan Del Norte
+ 
+ Davao City, Davao Del Sur
+ 
+ Hinatuan, Surigao Del Sur
+ 
+ Zamboanga, Zamboanga Del Sur
+ 
+ Dipolog City, Zamboanga Del Norte
+ 
+ 
+ 
+
+ 
+
+ 
+ 
+
+ 
+
+ 
+ 
+Occasional rains
+
+High 32°C | Low 24°C
+
+ 
+ 
+
+ Temperature
+27°C
+ Rainfall
+- mm
+ Wind
+3.6 km/hr ESE
+ 
+ 
+ 
+ 
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+ 
+Nearby Weather Station : Science Garden, Quezon City  As of 1:12 am
+
+ 
+ 
+
+ 
+ 
+23 °C
+
+ 
+ 
+
+ 
+ 
+0 mm/hr
+
+ 
+ 
+
+ 
+ 
+-- -- km/hr
+
+ 
+ 
+
+ 
+ 
+89 %
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+
+ 
+ 
+
+ 
+
+ 
+
+ 5 Day Weather Outlook
+ 
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+Dec 17
+ 
+Today
+ 
+
+ 
+ 
+ 
+
+ 
+H 32°C
+ 
+L 24°C
+ 
+ 
+ 
+
+ 
+Dec 18
+ 
+Friday
+ 
+
+ 
+ 
+ 
+
+ 
+H 32°C
+ 
+L 23°C
+ 
+ 
+ 
+
+ 
+Dec 19
+ 
+Saturday
+ 
+
+ 
+ 
+ 
+
+ 
+H 32°C
+ 
+L 24°C
+ 
+ 
+ 
+
+ 
+Dec 20
+ 
+Sunday
+ 
+
+ 
+ 
+ 
+
+ 
+H 33°C
+ 
+L 24°C
+ 
+ 
+ 
+
+ 
+Dec 21
+ 
+Monday
+ 
+
+ 
+ 
+ 
+
+ 
+H 32°C
+ 
+L 24°C
+ 
+ 
+ 
+ 
+ 
+ 
+
+ Hourly Forecast
+ 
+ 
+
+ 
+
+ 
+
+ 
+
+ Loading data from external source
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+
+ 
+
+ 
+
+ Weather Map
+ 
+ 
+
+ 
+
+ 
+
+ 
+ 
+
+ 
+
+ 
+ 
+ 
+
+ 
+
+ 
+Radar Layers
+ 
+
+ Radar Mosaic
+ 
+ 
+Satellite Layers
+ 
+
+ HIMAWARI IR1
+
+ 
+ 
+
+ 
+Latest Weather
+ 
+
+ Temperature (°C)
+ 
+ 
+
+ Heat Index (°C)
+ 
+ 
+
+ Precipitation (mm/hr)
+ 
+ 
+
+ Winds
+ 
+
+ 
+ 
+ 
+Contours
+ 
+
+ Temperature
+ 
+
+ 
+
+ Rain Fall (1hr Cumulative Data)
+ 
+ 
+Alerts
+ 
+
+ Active Warnings
+ 
+ 
+
+ Lightning
+ 
+
+ 
+Domain
+ 
+
+ Tropical Cyclone Advisory
+ 
+ 
+
+ Tropical Cyclone Information
+ 
+ 
+ 
+
+ 
+
+ 
+ 
+ PANaHON 
+ 
+ Hazard Map
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+ Satellite  
+ 
+ 
+Himawari IR1
+
+ 
+GK2A
+
+ 
+SatREx
+
+ 
+ 
+ 
+ 
+ Radar
+ 
+
+ 
+
+ Surface Map Analysis
+ Numerical Weather Prediction
+ 
+
+ 
+
+ Active Warnings
+ 
+ 
+
+ 
+
+ 
+
+ Show Legend
+ 
+ 
+ 
+
+ 
+
+ No Active Warnings
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+
+ 
+
+ 
+
+ News and Media
+ 
+ 
+
+ 
+
+ 
+ 
+ 
+
+ 
+
+ 
+
+Articles
+
+ 
+ 
+ 
+
+ 
+
+ 
+ 
+ 
+
+ 
+
+ A National Win!
+ #SolutionsAndOpportunitiesForAll #OneDOST4U 
+ 
+ 
+
+ 16 December, 2026 
+ 
+ 
+
+ 
+ A NATIONAL WIN!
+...
+
+ 
+
+ 
+ 
+ 
+
+ 
+Read more
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+
+ 
+ 
+ 
+
+ 
+
+ SPECIAL WEATHER OUTLOOK FOR UNDAS 2026
+ SPECIAL WEATHER OUTLOOK FOR UNDAS 2026 (30 October - 02 November 2026) 
+ 
+ 
+
+ 28 October, 2026 
+ 
+ 
+
+ 
+SPECIAL WEATHER OUTLOOK FOR UNDAS 2026
+(30 October - 02 November 2026)
+
+The Northeast Monsoon, Shear line, and Intertropic...
+
+ 
+
+ 
+ 
+ 
+
+ 
+Read more
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+
+ 
+ 
+ 
+
+ 
+
+ LPA-ENHANCED HABAGAT BROUGHT PERSISTENT HEAVY RAINS OVER LUZON
+ LPA-ENHANCED HABAGAT BROUGHT PERSISTENT HEAVY RAINS OVER LUZON 
+ 
+ 
+
+ 08 September, 2026 
+ 
+ 
+
+ 
+On August 28, 2026, parts of Luzon were affected by persistent heavy rains caused by the southwest monsoon (habagat), which was further enhanced by a low-pressu...
+
+ 
+
+ 
+ 
+ 
+
+ 
+Read more
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+
+ 
+ 
+ 
+
+ 
+
+ STRONG HABAGAT BROUGHT HEAVY RAINS, TRIGGERED FLOODING IN LUZON
+ HABAGAT, HEAVY RAIN, FLOOD 
+ 
+ 
+
+ 19 August, 2026 
+ 
+ 
+
+ 
+On August 17, 2026, Metro Manila and nearby provinces were drenched by intense rains brought by strong habagat, causing widespread flooding and maj...
+
+ 
+
+ 
+ 
+ 
+
+ 
+Read more
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+
+ 
+ 
+ 
+
+ 
+
+ TROPICAL STORM MAYMAY, ENHANCED HABAGAT BROUGHT HEAVY RAINS
+ TROPICAL STORM MAYMAY, ENHANCED HABAGAT BROUGHT HEAVY RAINS, TRIGGERED FLOODING AND LANDSLIDES IN LUZON 
+ 
+ 
+
+ 17 August, 2026 
+ 
+ 
+
+ 
+TROPICAL STORM MAYMAY (International Name Kujira), ENHANCED HABAGAT BROUGHT HEAVY RAINS, TRIGGERED FLOODING AND LANDSLIDES IN LUZON.
+
+On August 4,...
+
+ 
+
+ 
+ 
+ 
+
+ 
+Read more
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+
+ 
+
+Press Release
+
+ 
+ 
+
+ 
+
+ 
+
+ 
+ 
+ 
+
+ 
+
+ DOST-PAGASA OPERATIONALIZES APAYAO-ABULUG RIVER BASIN FLOOD FORECASTIN
+ Inauguration, Apayao-Abulug, River Basin 
+ 
+ 
+
+ 04 November, 2026 
+ 
+ 
+
+ 
+PRESS RELEASE
+...
+
+ 
+
+ 
+ 
+ 
+
+ 
+Read more
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+
+ 
+ 
+ 
+
+ 
+
+ VERY STRONG EL NIÑO IS PRESENT IN THE TROPICAL PACIFIC
+ El Niño, ENSO Advisory 
+ 
+ 
+
+ 04 November, 2026 
+ 
+ 
+
+ 
+...
+
+ 
+
+ 
+ 
+ 
+
+ 
+Read more
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+
+ 
+ 
+ 
+
+ 
+
+ DOST-PAGASA, South Korea’s DI Lab Inc., and Skymap Global Philippines
+ Memorandum of Agreement Signing of DOST-PAGASA, South Korea’s DI Lab Inc., and Skymap Global Philippines for AI Project CLAIRE 
+ 
+ 
+
+ 28 October, 2026 
+ 
+ 
+
+ 
+DOST-PAGASA S&T Media Service
+...
+
+ 
+
+ 
+ 
+ 
+
+ 
+Read more
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+
+ 
+ 
+ 
+
+ 
+
+ ONSET OF THE NORTHEAST MONSOON
+ ONSET OF THE NORTHEAST MONSOON 
+ 
+ 
+
+ 27 October, 2026 
+ 
+ 
+
+ 
+
+...
+
+ 
+
+ 
+ 
+ 
+
+ 
+Read more
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+
+ 
+ 
+ 
+
+ 
+
+ DOST-PAGASA, BPSU Break Ground on Bataan Abucay Doppler Weather Radar
+ Inauguration and Groundbreaking of DOST-PAGASA Doppler Weather Radar Station in Abucay, Bataan 
+ 
+ 
+
+ 27 October, 2026 
+ 
+ 
+
+ 
+PRESS RELEASE
+DOST-PAGASA S&T Media Service
+...
+
+ 
+
+ 
+ 
+ 
+
+ 
+Read more
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+
+ Contact Us
+ 
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+ 
+ 
+
+ 
+ 
+ 
+
+ 
+ 
+
+ 
+
+ 
+ 
+ 
+
+ 
+ 
+ 
+
+ 
+ 
+
+ 
+
+ 
+ 
+ 
+
+ 
+ 
+ 
+
+ 
+ 
+
+ 
+
+ 
+ 
+ 
+ 
+
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+
+ 
+ 
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+[TABLE]
+
+ 
+ 
+ 
+ | Email address:
+
+ 
+ 
+ 
+
+ | Address: Science Garden Compound, Senator Miriam P. Defensor-Santiago Avenue, Barangay Central, Quezon City, Metro Manila, Philippines 1100
+
+ 
+ 
+ 
+
+ | New PAGASA Trunk Line Number: (02)8284-0800
+
+ [/TABLE]
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+
+ 
+
+ 
+ 
+ 
+ 
+ 
+
+ 
+
+ PAGASA CITIZEN CHARTER
+ 
+ 
+ 
+ 
+
+ 
+
+ 
+
+ 
+ 
+ 
+ 
+ 
+
+ 
+
+ FREEDOM OF INFORMATION
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+ 
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+ 
+
+ 
+
+ 
+
+ 
+ 
+ 
+ 
+
+ 
+
+ 
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+ 
+ 
+
+ 
+x
+ 
+2026 Lingkod Bayani National Winner Group Category
+ 
+
+ Congratulations, PAGASA SpillDrift Development Team!
+ See
+ More
+ 
+ 
+ 
+ 
+ 
+
+ 
+
+ 
+ 
+ 
+
+ 
+x
+ 
+PAGASA Advisory
+ 
+
+ PAGASA would like to inform and caution the public of unauthorized individuals posing to be officials of the agency soliciting money for a foundation.
+
+
+A report has been received by PAGASA that an email had been sent to a contractor by someone pretending to be a PAGASA Official seeking to solicit donation to a certain foundation. We do not tolerate and detest that misrepresentation.
+
+
+Please be advised that no individuals or organization are authorized to use the name of PAGASA, its officials and employees for a favor. We request anyone who receive similar mail, email or calls to immediately report the matter to PAGASA Public Information Unit at Telephone No. (02) 8284-0800 local 1100 to 1101 or email us at information@pagasa.dost.gov.ph.See
+ More
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+ 
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+ 
+ 
+ Ambulong, Batangas
+ 
+ 
+ San Jose, Occidental Mindoro
+ 
+ 
+ Dumaguete City, Negros Oriental
+ 
+ 
+ Mactan Intl Airport, Cebu
+ 
+ 
+ Maasin, Southern Leyte
+ 
+ 
+ Surigao, Surigao Del Norte
+ 
+ 
+ General Santos, South Cotabato
+ 
+ 
+ Itbayat, Batanes
+ 
+ 
+ Calayan, Cagayan
+ 
+ 
+ Basco Radar, Batanes
+ 
+ 
+ Sinait, Ilocos Sur
+ 
+ 
+ Laoag City, Ilocos Norte
+ 
+ 
+ Aparri, Cagayan
+ 
+ 
+ Tuguegarao City, Cagayan
+ 
+ 
+ Iba, Zambales
+ 
+ 
+ Dagupan City, Pangasinan
+ 
+ 
+ Clark Airport, Pampanga
+ 
+ 
+ Baguio City, Benguet
+ 
+ 
+ Cabanatuan, Nueva Ecija
+ 
+ 
+ Baler Radar, Aurora
+ 
+ 
+ Casiguran, Aurora
+ 
+ 
+ Port Area, Metro Manila
+ 
+ 
+ Cubi Pt., Zambales
+ 
+ 
+ Tayabas City, Quezon
+ 
+ 
+ Sangley Point, Cavite
+ 
+ 
+ Naia, Metro Manila
+ 
+ 
+ Science Garden, Quezon City
+ 
+ 
+ Calapan, Oriental Mindoro
+ 
+ 
+ Tanay, Rizal
+ 
+ 
+ Infanta, Quezon
+ 
+ 
+ Alabat, Quezon
+ 
+ 
+ Daet, Camarines Norte
+ 
+ 
+ Legazpi City, Albay
+ 
+ 
+ Virac, Catanduanes
+ 
+ 
+ Coron, Palawan
+ 
+ 
+ Romblon, Romblon
+ 
+ 
+ Roxas City, Capiz
+ 
+ 
+ Masbate, Masbate
+ 
+ 
+ Juban, Sorsogon
+ 
+ 
+ Catarman, Northern Samar
+ 
+ 
+ Catbalogan City, Western Samar
+ 
+ 
+ Tacloban City, Leyte
+ 
+ 
+ Borongan, Eastern Samar
+ 
+ 
+ Guiuan, Eastern Samar
+ 
+ 
+ Puerto Princesa City, Palawan
+ 
+ 
+ Cuyo, Palawan
+ 
+ 
+ Tagbiliran City, Bohol
+ 
+ 
+ Cotabato City, Maguindanao
+ 
+ 
+ Lumbia Airport, Misamis Oriental
+ 
+ 
+ Malaybalay, Bukidnon
+ 
+ 
+ Butuan City, Agusan Del Norte
+ 
+ 
+ Davao City, Davao Del Sur
+ 
+ 
+ Hinatuan, Surigao Del Sur
+ 
+ 
+ Zamboanga, Zamboanga Del Sur
+ 
+ 
+ Dipolog City, Zamboanga Del Norte
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+ 
+ 
+
+ 
+Occasional rains
+ 
+High 32°C | Low 24°C
+ 
+ 
+ 
+ 
+
+ 
+
+ 
+Temperature
+
+ 
+27°C
+ 
+ 
+
+ 
+Rainfall
+
+ 
+- mm
+ 
+ 
+
+ 
+Winds
+
+ 
+3.6 km/hr
+ ESE
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+
+ 
+ 
+ 
+
+ 
+
+ 
+
+ 
+ Weather Station: Science Garden, Quezon City 
+ As of 1:12 am
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+
+ Temperature: 23 °C
+ 
+ 
+
+ Precipitation: 0 mm/hr
+ 
+ 
+
+ Humidity: 89 %
+ 
+ 
+
+ Winds: -- -- km/hr
+ 
+ 
+ 
+ 
+
+ 
+
+ 
+
+ 
+
+ Loading data from PAGASA WRF
+ 
+ 
+ 
+
+ 
+
+ 
+5-Day Weather Outlook for Port Area, Metro Manila
+
+ 
+
+ 
+
+ 
+
+ 
+ 
+
+ 
+
+ 
+Dec 17
+
+ Today
+ 
+ 
+
+ 
+
+ 
+ 
+ 
+ 
+
+ 
+
+ 
+H 32°C
+ 
+L 24°C
+ 
+ 
+ 
+
+ 
+
+ 
+
+ 
+ 
+
+ 
+
+ 
+Dec 18
+
+ Friday
+ 
+ 
+
+ 
+
+ 
+ 
+ 
+ 
+
+ 
+
+ 
+H 32°C
+ 
+L 23°C
+ 
+ 
+ 
+
+ 
+
+ 
+
+ 
+ 
+
+ 
+
+ 
+Dec 19
+
+ Saturday
+ 
+ 
+
+ 
+
+ 
+ 
+ 
+ 
+
+ 
+
+ 
+H 32°C
+ 
+L 24°C
+ 
+ 
+ 
+
+ 
+
+ 
+
+ 
+ 
+
+ 
+
+ 
+Dec 20
+
+ Sunday
+ 
+ 
+
+ 
+
+ 
+ 
+ 
+ 
+
+ 
+
+ 
+H 33°C
+ 
+L 24°C
+ 
+ 
+ 
+
+ 
+
+ 
+
+ 
+ 
+
+ 
+
+ 
+Dec 21
+
+ Monday
+ 
+ 
+
+ 
+
+ 
+ 
+ 
+ 
+
+ 
+
+ 
+H 32°C
+ 
+L 24°C
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+
+ 
+
+ 
+
+ 
+ 
+
+ 
+
+ 
+ 
+ 
+
+ 
+
+ 
+Radar Layers
+ 
+
+ Radar Mosaic
+ 
+ 
+Satellite Layers
+ 
+
+ HIMAWARI IR1
+
+ 
+ 
+
+ 
+Latest Weather
+ 
+
+ Temperature (°C)
+ 
+ 
+
+ Heat Index (°C)
+ 
+ 
+
+ Precipitation (mm/hr)
+ 
+ 
+
+ Winds
+ 
+
+ 
+ 
+ 
+Contours
+ 
+
+ Temperature
+ 
+
+ 
+
+ Rain Fall (1hr Cumulative Data)
+ 
+ 
+Alerts
+ 
+
+ Active Warnings
+ 
+ 
+
+ Lightning
+ 
+
+ 
+Domain
+ 
+
+ Tropical Cyclone Advisory
+ 
+ 
+
+ Tropical Cyclone Information
+ 
+ 
+ 
+
+ 
+
+ 
+ 
+ PANaHON 
+ 
+ Hazard Map
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+ Satellite  
+ 
+ 
+Himawari IR1
+
+ 
+GK2A
+
+ 
+SatREx
+
+ 
+ 
+ 
+ 
+ Radar
+ 
+
+ 
+
+ Surface Map Analysis
+ Numerical Weather Prediction
+ 
+
+ 
+
+ Active Warnings
+ 
+ 
+
+ 
+
+ 
+
+ Show Legend
+ 
+ 
+ 
+
+ 
+
+ No Active Warnings
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+
+ 
+
+ News and Media
+ 
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+Videos
+ 
+ 
+
+ 
+
+ 
+Photo Gallery
+ 
+ 
+
+ 
+ 
+
+ 
+
+ 
+ 
+
+ 
+ IN PHOTOS: Empowering Young Minds for a Resilient Future: 2026 NSTW Mindanao Leg
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+
+ 
+ 
+
+ 
+ Advancing S&T Awareness in Cordillera Administrative Region: DOST-PAGASA Joins 2026 RSTW-CAR
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+
+ 
+ 
+
+Articles
+
+ 
+ 
+ 
+
+ 
+
+ 
+ 
+ 
+
+ 
+
+ A National Win!
+ #SolutionsAndOpportunitiesForAll #OneDOST4U 
+ 
+ 
+
+ 16 December, 2026 
+ 
+ 
+
+ 
+ 
+ 
+
+ 
+Read more
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+
+ 
+ 
+ 
+
+ 
+
+ SPECIAL WEATHER OUTLOOK FOR UNDAS 2026
+ SPECIAL WEATHER OUTLOOK FOR UNDAS 2026 (30 October - 02 November 2026) 
+ 
+ 
+
+ 28 October, 2026 
+ 
+ 
+
+ 
+ 
+ 
+
+ 
+Read more
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+
+ 
+ 
+ 
+
+ 
+
+ LPA-ENHANCED HABAGAT BROUGHT PERSISTENT HEAVY RAINS OVER LUZON
+ LPA-ENHANCED HABAGAT BROUGHT PERSISTENT HEAVY RAINS OVER LUZON 
+ 
+ 
+
+ 08 September, 2026 
+ 
+ 
+
+ 
+ 
+ 
+
+ 
+Read more
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+
+ 
+ 
+ 
+
+ 
+
+ STRONG HABAGAT BROUGHT HEAVY RAINS, TRIGGERED FLOODING IN LUZON
+ HABAGAT, HEAVY RAIN, FLOOD 
+ 
+ 
+
+ 19 August, 2026 
+ 
+ 
+
+ 
+ 
+ 
+
+ 
+Read more
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+
+ 
+ 
+ 
+
+ 
+
+ TROPICAL STORM MAYMAY, ENHANCED HABAGAT BROUGHT HEAVY RAINS
+ TROPICAL STORM MAYMAY, ENHANCED HABAGAT BROUGHT HEAVY RAINS, TRIGGERED FLOODING AND LANDSLIDES IN LUZON 
+ 
+ 
+
+ 17 August, 2026 
+ 
+ 
+
+ 
+ 
+ 
+
+ 
+Read more
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+
+Press Release
+
+ 
+ 
+
+ 
+
+ 
+
+ 
+ 
+ 
+
+ 
+
+ DOST-PAGASA OPERATIONALIZES APAYAO-ABULUG RIVER BASIN FLOOD FORECASTIN
+ Inauguration, Apayao-Abulug, River Basin 
+ 
+ 
+
+ 04 November, 2026 
+ 
+ 
+
+ 
+ 
+ 
+
+ 
+Read more
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+
+ 
+ 
+ 
+
+ 
+
+ VERY STRONG EL NIÑO IS PRESENT IN THE TROPICAL PACIFIC
+ El Niño, ENSO Advisory 
+ 
+ 
+
+ 04 November, 2026 
+ 
+ 
+
+ 
+ 
+ 
+
+ 
+Read more
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+
+ 
+ 
+ 
+
+ 
+
+ DOST-PAGASA, South Korea’s DI Lab Inc., and Skymap Global Philippines
+ Memorandum of Agreement Signing of DOST-PAGASA, South Korea’s DI Lab Inc., and Skymap Global Philippines for AI Project CLAIRE 
+ 
+ 
+
+ 28 October, 2026 
+ 
+ 
+
+ 
+ 
+ 
+
+ 
+Read more
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+
+ 
+ 
+ 
+
+ 
+
+ ONSET OF THE NORTHEAST MONSOON
+ ONSET OF THE NORTHEAST MONSOON 
+ 
+ 
+
+ 27 October, 2026 
+ 
+ 
+
+ 
+ 
+ 
+
+ 
+Read more
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+
+ 
+ 
+ 
+
+ 
+
+ DOST-PAGASA, BPSU Break Ground on Bataan Abucay Doppler Weather Radar
+ Inauguration and Groundbreaking of DOST-PAGASA Doppler Weather Radar Station in Abucay, Bataan 
+ 
+ 
+
+ 27 October, 2026 
+ 
+ 
+
+ 
+ 
+ 
+
+ 
+Read more
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+ 
+ 
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ Previous
+ 
+ 
+ 
+ Next
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+
+ Contact Us
+ 
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+ 
+ 
+
+ 
+ 
+ 
+
+ 
+ 
+
+ 
+
+ 
+ 
+ 
+
+ 
+ 
+ 
+
+ 
+ 
+
+ 
+
+ 
+ 
+ 
+
+ 
+ 
+ 
+
+ 
+ 
+
+ 
+
+ 
+ 
+ 
+ 
+
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+[TABLE]
+
+ 
+ 
+ 
+ | Email address:
+
+ 
+ 
+ 
+
+ | Address: Science Garden Compound, Senator Miriam P. Defensor-Santiago Avenue, Barangay Central, Quezon City, Metro Manila, Philippines 1100
+
+ 
+ 
+ 
+
+ | New PAGASA Trunk Line Number: (02)8284-0800
+
+ [/TABLE]
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+
+ 
+
+ 
+ 
+ 
+ 
+ 
+
+ 
+
+ PAGASA CITIZEN CHARTER
+ 
+ 
+ 
+ 
+
+ 
+
+ 
+
+ 
+ 
+ 
+ 
+ 
+
+ 
+
+ FREEDOM OF INFORMATION
+ 
+ 
+ 
+ 
+
+ 
+
+ 
+
+ 
+ 
+ 
+ 
+ 
+
+ 
+
+ PRIVACY NOTICE
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+Disclaimer: This website is best viewed using Google Chrome.
