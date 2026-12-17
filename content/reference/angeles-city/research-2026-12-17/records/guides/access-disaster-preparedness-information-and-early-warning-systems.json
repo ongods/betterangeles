@@ -1,0 +1,67 @@
+{
+  "slug": "access-disaster-preparedness-information-and-early-warning-systems",
+  "office": {
+    "value": "Angeles City Disaster Risk Reduction and Management Office (ACDRRMO), alongside DOST-PAGASA, DOST-PHIVOLCS (HazardHunterPH), and UP Project NOAH",
+    "claim_ids": [
+      "w5-0011",
+      "w5-0013",
+      "w5-0019",
+      "w5-0020"
+    ]
+  },
+  "eligibility": [
+    {
+      "value": "Open to the general public and local emergency organizations.",
+      "claim_ids": [
+        "w5-0011",
+        "w5-0019",
+        "w5-0020"
+      ]
+    }
+  ],
+  "requirements": [],
+  "steps": [
+    {
+      "value": "Monitor DOST-PAGASA Tropical Cyclone Wind Signals (Signals 1–5), Rainfall Warnings (Advisory/Alert/Emergency), Thunderstorm Advisories, Clark Airport (RPLC) METAR, and Pampanga River Basin flood bulletins.",
+      "claim_ids": [
+        "w5-0013",
+        "w5-0014",
+        "w5-0015",
+        "w5-0016",
+        "w5-0017",
+        "w5-0018"
+      ]
+    },
+    {
+      "value": "Check site-specific seismic, volcanic, and flood hazards using HazardHunterPH (DOST-PHIVOLCS/GeoRiskPH) and UP Project NOAH.",
+      "claim_ids": [
+        "w5-0019",
+        "w5-0020"
+      ]
+    }
+  ],
+  "fees": [],
+  "processing_time": null,
+  "schedule": null,
+  "location": {
+    "value": "Online national portals (PAGASA, HazardHunterPH, Project NOAH) and ACDRRMO (2nd Floor, PNP Building, City Hall Compound, 2014 portal).",
+    "claim_ids": [
+      "w5-0006",
+      "w5-0011",
+      "w5-0019",
+      "w5-0020"
+    ]
+  },
+  "contacts": [
+    {
+      "value": "ACDRRMO: (045) 322-7796, acdrrmo@gmail.com (2014 portal); Emergency: 911",
+      "claim_ids": [
+        "w5-0006",
+        "w5-0007"
+      ]
+    }
+  ],
+  "caveats": [
+    "ACDRRMO's WordPress hazard maps page dates from April 2014; MHEWS-SOP was discussed at the October 15, 2026 ACDRRMC meeting but is not yet published online."
+  ]
+}

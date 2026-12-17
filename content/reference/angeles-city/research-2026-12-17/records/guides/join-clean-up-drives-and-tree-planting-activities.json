@@ -1,0 +1,27 @@
+{
+  "slug": "join-clean-up-drives-and-tree-planting-activities",
+  "office": {
+    "value": "Angeles City Government / CENRO",
+    "claim_ids": [
+      "w4-0001"
+    ]
+  },
+  "eligibility": [],
+  "requirements": [],
+  "steps": [
+    {
+      "value": "Participate in city-led Abacan River clean-up drives and barangay environmental programs.",
+      "claim_ids": [
+        "w4-0001"
+      ]
+    }
+  ],
+  "fees": [],
+  "processing_time": null,
+  "schedule": null,
+  "location": null,
+  "contacts": [],
+  "caveats": [
+    "No T1 volunteer sign-up form, CENRO direct contact, or tree-planting calendar was captured in sources/."
+  ]
+}

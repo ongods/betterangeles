@@ -1,0 +1,52 @@
+{
+  "slug": "join-disaster-drills-and-evacuation-planning",
+  "office": {
+    "value": "Angeles City Disaster Risk Reduction and Management Office (ACDRRMO)",
+    "claim_ids": [
+      "w5-0001",
+      "w5-0003",
+      "w5-0005"
+    ]
+  },
+  "eligibility": [
+    {
+      "value": "Community sectors (including PDAO/PWDs, Youth, Indigenous Peoples, Women/GAD, Senior Citizens), barangays, and local stakeholders participating in ACDRRMO courses and drills.",
+      "claim_ids": [
+        "w5-0002"
+      ]
+    }
+  ],
+  "requirements": [],
+  "steps": [
+    {
+      "value": "Coordinate with ACDRRMO or your Barangay DRRM Committee (BDRRMC) to join scheduled community DRRM courses, sector trainings, or disaster drills.",
+      "claim_ids": [
+        "w5-0001",
+        "w5-0002",
+        "w5-0005"
+      ]
+    }
+  ],
+  "fees": [],
+  "processing_time": null,
+  "schedule": null,
+  "location": {
+    "value": "2nd Floor, PNP Building, City Hall Compound, Angeles City (legacy 2014 portal; confirm current office room and Angeles City Emergency Disaster Command Center location).",
+    "claim_ids": [
+      "w5-0003",
+      "w5-0006"
+    ]
+  },
+  "contacts": [
+    {
+      "value": "Tel. (045) 322-7796; Email: acdrrmo@gmail.com (legacy 2014 portal); Emergency Response: 911",
+      "claim_ids": [
+        "w5-0006",
+        "w5-0007"
+      ]
+    }
+  ],
+  "caveats": [
+    "ACDRRMO's WordPress portal contact/address entries date from 2014; confirm current schedules and drill sign-up procedures directly with ACDRRMO."
+  ]
+}

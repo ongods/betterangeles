@@ -1,0 +1,54 @@
+{
+  "prepared_on": "2026-12-17",
+  "workstream": "W5",
+  "early_warning_portals": [
+    {
+      "name": "DOST-PAGASA TCWS",
+      "url": "https://www.pagasa.dost.gov.ph/learning-tools/tropical-cyclone-wind-signal",
+      "claim_ids": [
+        "w5-0013",
+        "w5-0014"
+      ]
+    },
+    {
+      "name": "DOST-PAGASA Rainfall & Flood Legend",
+      "url": "https://www.pagasa.dost.gov.ph/learnings/legend",
+      "claim_ids": [
+        "w5-0015",
+        "w5-0016"
+      ]
+    },
+    {
+      "name": "DOST-PAGASA Clark (RPLC) METAR",
+      "url": "https://www.pagasa.dost.gov.ph/aviation/metar",
+      "claim_ids": [
+        "w5-0018"
+      ]
+    },
+    {
+      "name": "DOST-PAGASA Pampanga River Basin FFWS",
+      "url": "https://www.pagasa.dost.gov.ph/information/flood-forecasting-and-warning-system-river-basins",
+      "claim_ids": [
+        "w5-0017"
+      ]
+    },
+    {
+      "name": "HazardHunterPH (DOST-PHIVOLCS/GeoRiskPH)",
+      "url": "https://hazardhunter.georisk.gov.ph/",
+      "claim_ids": [
+        "w5-0019"
+      ]
+    },
+    {
+      "name": "UP Project NOAH",
+      "url": "https://noah.up.edu.ph/",
+      "claim_ids": [
+        "w5-0020"
+      ]
+    }
+  ],
+  "evacuation_centres_and_coordinates_status": {
+    "verified_coordinates_count": 0,
+    "note": "ACDRRMO's 2014 evacuation inventory embeds a map without machine-readable coordinates in HTML; Overpass API was disallowed by robots.txt; Brgy. Mining & 5 covered courts appeared in T4 news summaries only without captured primary coordinates."
+  }
+}

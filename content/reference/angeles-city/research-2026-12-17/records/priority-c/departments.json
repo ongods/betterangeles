@@ -1,0 +1,30 @@
+{
+  "category": "departments",
+  "count": 3,
+  "items": [
+    {
+      "subcategory": "department-of-education",
+      "title": "DepEd SDO Angeles City Citizen's Charter",
+      "issuing_office": "DepEd SDO Angeles City",
+      "date": "undated",
+      "url": "https://depedangelescity.com/citizens-charter/",
+      "sha256": "dbbcfef7c0ca7dbbc5b0e86f6c23bc7604351d5246eaefdb1b88effc123aac82"
+    },
+    {
+      "subcategory": "department-of-health",
+      "title": "Angeles City Healthcard Portal",
+      "issuing_office": "CHO / EHS",
+      "date": "2026-12-16",
+      "url": "https://cityofangeles.ph/healthcard/",
+      "sha256": "740e94e27815f416ca2a1fd6c9200542f70b1f58656a540eda1531de56343712"
+    },
+    {
+      "subcategory": "department-of-transportation",
+      "title": "LTFRB / LTO Region III Portals (leads)",
+      "issuing_office": "LTFRB / LTO",
+      "date": "undated",
+      "url": "https://ltfrb.gov.ph",
+      "sha256": null
+    }
+  ]
+}

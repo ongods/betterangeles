@@ -1,0 +1,27 @@
+{
+  "slug": "apply-for-socialized-housing-or-relocation-projects",
+  "office": {
+    "value": "ACHSUD/LUPAHMO, DHSUD Region III, NHA Region III, Pag-IBIG Fund",
+    "claim_ids": [
+      "w6-0001"
+    ]
+  },
+  "eligibility": [],
+  "requirements": [],
+  "steps": [],
+  "fees": [],
+  "processing_time": null,
+  "schedule": null,
+  "location": null,
+  "contacts": [
+    {
+      "value": "Pag-IBIG 4PH hotline: 8-724-4244 (8-Pag-IBIG), contactus@pagibigfund.gov.ph",
+      "claim_ids": [
+        "w6-0001"
+      ]
+    }
+  ],
+  "caveats": [
+    "DHSUD and NHA portals returned HTTP 403 during capture; no T1 LGU housing office charter is published."
+  ]
+}

@@ -1,0 +1,227 @@
+{
+  "prepared_on": "2026-12-17",
+  "baseline_commit": "9c4c46f",
+  "branch": "research/gap-fill-12-17",
+  "evidence_dir": "content/reference/angeles-city/research-2026-12-17",
+  "source_id_convention": "research20261217:S01",
+  "confirmed_priority_a_gaps": [
+    {
+      "category": "social-welfare",
+      "slug": "receive-relief-goods-or-cash-aid-during-disasters",
+      "name": "Receive relief goods or cash aid during disasters",
+      "description": "How to access relief goods and cash assistance during natural disasters and emergencies."
+    },
+    {
+      "category": "social-welfare",
+      "slug": "join-livelihood-or-skills-training-programs",
+      "name": "Join livelihood or skills training programs",
+      "description": "Participate in livelihood and skills training programs offered by your local government."
+    },
+    {
+      "category": "agriculture-fisheries",
+      "slug": "ask-for-free-seeds-seedlings-fertilizers-or-fingerlings",
+      "name": "Ask for free seeds, seedlings, fertilizers, or fingerlings",
+      "description": "How to request free agricultural inputs like seeds, seedlings, fertilizers, and fingerlings from your local government."
+    },
+    {
+      "category": "agriculture-fisheries",
+      "slug": "get-veterinary-services-for-livestock",
+      "name": "Get veterinary services for livestock",
+      "description": "Access veterinary services for your livestock and farm animals from local government veterinarians."
+    },
+    {
+      "category": "agriculture-fisheries",
+      "slug": "attend-farming-or-fishing-training",
+      "name": "Attend farming or fishing training",
+      "description": "Join training programs for farming and fishing techniques offered by your local government."
+    },
+    {
+      "category": "agriculture-fisheries",
+      "slug": "borrow-farm-tools-or-equipment-from-the-lgu",
+      "name": "Borrow farm tools or equipment from the LGU",
+      "description": "How to borrow farm tools and equipment from your local government unit."
+    },
+    {
+      "category": "infrastructure-public-works",
+      "slug": "report-damaged-roads-bridges-or-drainage",
+      "name": "Report damaged roads, bridges, or drainage",
+      "description": "How to report damaged infrastructure like roads, bridges, and drainage systems to your local government."
+    },
+    {
+      "category": "infrastructure-public-works",
+      "slug": "request-access-to-barangay-water-supply-systems",
+      "name": "Request access to barangay water supply systems",
+      "description": "Information about requesting access to barangay water supply systems and water connections."
+    },
+    {
+      "category": "infrastructure-public-works",
+      "slug": "use-public-facilities-like-gyms-barangay-halls-or-multipurpose-centers",
+      "name": "Use public facilities like gyms, barangay halls, or multipurpose centers",
+      "description": "How to access and use public facilities like gyms, barangay halls, and multipurpose centers."
+    },
+    {
+      "category": "infrastructure-public-works",
+      "slug": "rent-stalls-in-public-markets-or-use-lgu-managed-cemeteries",
+      "name": "Rent stalls in public markets or use LGU-managed cemeteries",
+      "description": "Information about renting stalls in public markets and using LGU-managed cemetery services."
+    },
+    {
+      "category": "environment",
+      "slug": "join-clean-up-drives-and-tree-planting-activities",
+      "name": "Join clean-up drives and tree planting activities",
+      "description": "Information about participating in community clean-up drives and tree planting activities."
+    },
+    {
+      "category": "environment",
+      "slug": "report-illegal-logging-quarrying-or-fishing",
+      "name": "Report illegal logging, quarrying, or fishing",
+      "description": "How to report illegal environmental activities like logging, quarrying, or illegal fishing."
+    },
+    {
+      "category": "disaster-preparedness",
+      "slug": "join-disaster-drills-and-evacuation-planning",
+      "name": "Join disaster drills and evacuation planning",
+      "description": "Information about participating in disaster drills and evacuation planning activities."
+    },
+    {
+      "category": "disaster-preparedness",
+      "slug": "learn-about-emergency-response-procedures-and-evacuation-routes",
+      "name": "Learn about emergency response procedures and evacuation routes",
+      "description": "Details about emergency response procedures and evacuation routes in your area."
+    },
+    {
+      "category": "disaster-preparedness",
+      "slug": "access-disaster-preparedness-information-and-early-warning-systems",
+      "name": "Access disaster preparedness information and early warning systems",
+      "description": "How to access disaster preparedness information and early warning systems."
+    },
+    {
+      "category": "housing-land-use",
+      "slug": "apply-for-socialized-housing-or-relocation-projects",
+      "name": "Apply for socialized housing or relocation projects",
+      "description": "Information about applying for socialized housing and relocation projects from your local government."
+    },
+    {
+      "category": "housing-land-use",
+      "slug": "ask-about-available-relocation-sites-in-case-of-demolition",
+      "name": "Ask about available relocation sites in case of demolition",
+      "description": "Information about available relocation sites in case of demolition or displacement."
+    }
+  ],
+  "confirmed_priority_b_baseline": {
+    "barangays": {
+      "count": 33,
+      "psgc_range": ["0330100001", "0330100035"],
+      "population": 483452,
+      "populationYear": 2024
+    },
+    "barangay_officials": {
+      "count": 33,
+      "file": "content/site/barangay-officials.json",
+      "term_label": "2023–2026 (source label)",
+      "evidence": "provisional"
+    },
+    "public_schools": {
+      "count": 53,
+      "null_address_count": 35,
+      "conflict_pair": ["502867", "107028"]
+    },
+    "private_schools": {
+      "count": 8,
+      "schoolYear": "2025–2026"
+    },
+    "health_units": {
+      "count": 6,
+      "scope": "TB-program health unit"
+    },
+    "offices": {
+      "count": 5
+    },
+    "heritage": {
+      "count": 6
+    },
+    "map_layers": [
+      "boundaries",
+      "offices",
+      "halls",
+      "health",
+      "emergency",
+      "schools",
+      "tourism",
+      "heritage",
+      "jeepney",
+      "terminals",
+      "parking",
+      "evacuation",
+      "markets",
+      "closures",
+      "flood",
+      "projects"
+    ]
+  },
+  "confirmed_priority_c_categories": [
+    "news",
+    "guides-and-regulations",
+    "reports-and-statistics",
+    "public-consultations",
+    "transparency-documents",
+    "departments/department-of-education",
+    "departments/department-of-health",
+    "departments/department-of-transportation"
+  ],
+  "confirmed_priority_d_baseline": {
+    "published_service_guides": 43,
+    "baseline_charter_dates": ["2026-08", "2026-10", "2026-12-16"]
+  },
+  "record_schemas": {
+    "city_source": ["title", "url"],
+    "city_office": ["id", "name", "details", "evidence", "sourceIds"],
+    "city_public_school": ["id", "name", "rawName", "address", "notes", "sourceIds"],
+    "barangay_official": [
+      "barangayId",
+      "name",
+      "role",
+      "term",
+      "rawContact",
+      "sourceRow",
+      "evidence",
+      "referenceDate",
+      "sourceId"
+    ],
+    "coordinates": ["latitude", "longitude", "sourceUrl", "checkedOn", "state"],
+    "guide_record": [
+      "office",
+      "eligibility",
+      "requirements",
+      "steps",
+      "fees",
+      "processing_time",
+      "schedule",
+      "location",
+      "contacts",
+      "caveats"
+    ]
+  },
+  "qa_assertions": {
+    "qa_content": [
+      "First line '# <Name> — Angeles City' matches index.yaml name",
+      "First paragraph matches index.yaml description character-for-character",
+      "No lapu-lapu, cebu, or {PLACEHOLDER} tokens",
+      "All internal /services/* and /documents/* links resolve",
+      "content/reference/ dataset SHA-256 and counts unchanged",
+      "publication-inventory-2026-11-07.json file !== null matches fs.existsSync (regenerated via angeles-publication-inventory.mjs per user A1 decision)"
+    ],
+    "qa_angeles_planning": [
+      "city.json profile.populationYear === 2024",
+      "city.json barangays.length === 33 and sum(population) === profile.population",
+      "Every barangays/publicSchools/privateSchools/healthUnits/offices/heritage record has non-empty sourceIds resolving in city.json sources",
+      "No duplicate IDs within each array"
+    ],
+    "vitest": [
+      "serviceCatalog.test.ts: available/unavailable counts (43/17 at baseline; updated per A1 when guides are added)",
+      "serviceCatalog.test.ts: privateSchools details include 2025–2026",
+      "map.test.ts: 16 layers, validatedCoordinates checks",
+      "contacts.test.ts: 33 unique barangayIds in barangay-officials.json matching city.json"
+    ]
+  }
+}

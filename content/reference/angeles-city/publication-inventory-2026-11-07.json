@@ -203,6 +203,8 @@
       "basis": "Existing archived evidence and source QA; current office confirmation not performed.",
       "sourceUrls": [
         "https://cityofangeles.ph/healthcard/",
+        "https://www.cityofangeles.ph/healthcard/documents/advisory-no-002-series-of-2026-chest-xray-requirements-for-pregnant-employees-securing-health-ids",
+        "https://angelescity.gov.ph/",
         "https://www.cityofangeles.ph/healthcard/documents/health-id-application-form",
         "https://www.angelescity.gov.ph/assets/pdf/citizen_charter/issuance_permit_certificate/issuance-of-white-green-health-card.pdf",
         "https://www.angelescity.gov.ph/citizen_charter",
@@ -210,7 +212,29 @@
       ],
       "documentSourceIds": [
         "doc20261028:S13",
-        "doc20261028:S14"
+        "doc20261028:S14",
+        "doc20261028:S51"
+      ]
+    },
+    {
+      "category": "health-services",
+      "slug": "follow-food-safety-and-health-certificate-rules-for-establishments",
+      "name": "Follow food-safety and health certificate rules for establishments",
+      "file": "content/services/health-services/follow-food-safety-and-health-certificate-rules-for-establishments.md",
+      "disposition": "publish_with_dated_source_limits",
+      "basis": "Existing archived evidence and source QA; current office confirmation not performed.",
+      "sourceUrls": [
+        "https://cityofangeles.ph/healthcard/",
+        "https://www.cityofangeles.ph/healthcard/documents/advisory-no-003-series-of-2026-guidelines-on-the-mandatory-requirement-of-health-certificates-or-health-id-for-all-employees",
+        "https://www.cityofangeles.ph/healthcard/documents/advisory-005-proper-ppe-for-food-handlers",
+        "https://www.cityofangeles.ph/healthcard/documents/advisory-no-004-series-of-2026-continuation-of-mandatory-drug-testing-to-all-employees-of-bars-and-entertainment-establishments-within-angeles-city",
+        "https://www.cityofangeles.ph/healthcard/documents/implementing-rules-and-regulations-city-ordinance-326-series-of-2012",
+        "https://angelescity.gov.ph/"
+      ],
+      "documentSourceIds": [
+        "doc20261028:S13",
+        "doc20261028:S15",
+        "doc20261028:S51"
       ]
     },
     {
@@ -284,6 +308,7 @@
       "sourceUrls": [
         "https://cityofangeles.ph/bpls/",
         "https://angelescity.gov.ph/",
+        "https://cityofangeles.ph/bpls/#services",
         "https://angelescity.gov.ph/news/",
         "https://angelescity.gov.ph/wp-content/uploads/2026/10/eBPLS-Citizen-Charter.pdf",
         "https://angelescity.gov.ph/citizens-charter/",
@@ -310,6 +335,7 @@
       "sourceUrls": [
         "https://cityofangeles.ph/bpls/",
         "https://angelescity.gov.ph/",
+        "https://cityofangeles.ph/bpls/#services",
         "https://angelescity.gov.ph/news/",
         "https://angelescity.gov.ph/wp-content/uploads/2026/10/eBPLS-Citizen-Charter.pdf",
         "https://angelescity.gov.ph/citizens-charter/",
@@ -345,8 +371,7 @@
       "basis": "Existing archived evidence and source QA; current office confirmation not performed.",
       "sourceUrls": [
         "https://tourism.angelescity.gov.ph/",
-        "https://angelescity.gov.ph/events/",
-        "https://angelescity.gov.ph/news/",
+        "https://angelescity.gov.ph/",
         "https://angelescity.gov.ph/event/tigtigan-terakan-keng-dalan-festival-ttkd-2026/",
         "https://angelescity.gov.ph/event/apung-mamacalulu/",
         "https://tourism.angelescity.gov.ph/hrpc-3/",
@@ -354,11 +379,14 @@
         "https://tourism.angelescity.gov.ph/apu-shrine-2/",
         "https://tourism.angelescity.gov.ph/mansion-de-don-florentino-pamintuan/",
         "https://angelescity.gov.ph/%f0%9d%90%86%f0%9d%90%9a%f0%9d%90%a5%f0%9d%90%a2%f0%9d%90%a7%f0%9d%90%a0-%f0%9d%90%9a%f0%9d%90%ad-%f0%9d%90%8b%f0%9d%90%a2%f0%9d%90%a4%f0%9d%90%a1%f0%9d%90%9a-%f0%9d%90%a7%f0%9d%90%a0-%f0%9d%90%80/",
-        "https://tourism.angelescity.gov.ph/tourist-spot/"
+        "https://tourism.angelescity.gov.ph/tourist-spot/",
+        "https://angelescity.gov.ph/news/",
+        "https://angelescity.gov.ph/events/"
       ],
       "documentSourceIds": [
         "doc20261028:S40",
-        "doc20261028:S41"
+        "doc20261028:S41",
+        "doc20261028:S51"
       ]
     },
     {
@@ -500,21 +528,30 @@
       "category": "social-welfare",
       "slug": "receive-relief-goods-or-cash-aid-during-disasters",
       "name": "Receive relief goods or cash aid during disasters",
-      "file": null,
-      "disposition": "awaiting_source",
-      "basis": "Indexed draft without a supported Markdown guide.",
-      "sourceUrls": [],
+      "file": "content/services/social-welfare/receive-relief-goods-or-cash-aid-during-disasters.md",
+      "disposition": "publish_with_dated_source_limits",
+      "basis": "Existing archived evidence and source QA; current office confirmation not performed.",
+      "sourceUrls": [
+        "https://angelescity.gov.ph/%f0%9d%90%80%f0%9d%90%a7%f0%9d%90%a0%f0%9d%90%9e%f0%9d%90%a5%f0%9d%90%9e%f0%9d%90%ac-%f0%9d%90%8b%f0%9d%90%86%f0%9d%90%94-%f0%9d%90%82%f0%9d%90%a8%f0%9d%90%a7%f0%9d%90%ad%f0%9d%90%a2%f0%9d%90%a7/",
+        "https://fo3.dswd.gov.ph/"
+      ],
       "documentSourceIds": []
     },
     {
       "category": "social-welfare",
       "slug": "join-livelihood-or-skills-training-programs",
       "name": "Join livelihood or skills training programs",
-      "file": null,
-      "disposition": "awaiting_source",
-      "basis": "Indexed draft without a supported Markdown guide.",
-      "sourceUrls": [],
-      "documentSourceIds": []
+      "file": "content/services/social-welfare/join-livelihood-or-skills-training-programs.md",
+      "disposition": "publish_with_dated_source_limits",
+      "basis": "Existing archived evidence and source QA; current office confirmation not performed.",
+      "sourceUrls": [
+        "https://angelescity.gov.ph/angeles-city-mayor/",
+        "https://angelescity.gov.ph/%f0%9d%90%84%f0%9d%90%a5%f0%9d%90%9d%f0%9d%90%9e%f0%9d%90%ab%f0%9d%90%a5%f0%9d%90%b2-%f0%9d%90%96%f0%9d%90%9e%f0%9d%90%9e%f0%9d%90%a4-%f0%9d%9f%90%f0%9d%9f%8e%f0%9d%9f%90%f0%9d%9f%94-%f0%9d%90%92/",
+        "https://www.tesda3.com.ph/"
+      ],
+      "documentSourceIds": [
+        "doc20261028:S05"
+      ]
     },
     {
       "category": "social-welfare",
@@ -560,31 +597,45 @@
       "category": "agriculture-fisheries",
       "slug": "ask-for-free-seeds-seedlings-fertilizers-or-fingerlings",
       "name": "Ask for free seeds, seedlings, fertilizers, or fingerlings",
-      "file": null,
-      "disposition": "awaiting_source",
-      "basis": "Indexed draft without a supported Markdown guide.",
-      "sourceUrls": [],
-      "documentSourceIds": []
+      "file": "content/services/agriculture-fisheries/ask-for-free-seeds-seedlings-fertilizers-or-fingerlings.md",
+      "disposition": "publish_with_dated_source_limits",
+      "basis": "Existing archived evidence and source QA; current office confirmation not performed.",
+      "sourceUrls": [
+        "https://angelescity.gov.ph/%f0%9d%90%80%f0%9d%90%a7%f0%9d%90%a0%f0%9d%90%9e%f0%9d%90%a5%f0%9d%90%9e%f0%9d%90%ac-%f0%9d%90%82%f0%9d%90%a2%f0%9d%90%ad%f0%9d%90%b2-%f0%9d%90%80%f0%9d%90%a0%f0%9d%90%ab%f0%9d%90%a2%f0%9d%90%9c/",
+        "https://angelescity.gov.ph/angeles-city-mayor/"
+      ],
+      "documentSourceIds": [
+        "doc20261028:S05"
+      ]
     },
     {
       "category": "agriculture-fisheries",
       "slug": "get-veterinary-services-for-livestock",
       "name": "Get veterinary services for livestock",
-      "file": null,
-      "disposition": "awaiting_source",
-      "basis": "Indexed draft without a supported Markdown guide.",
-      "sourceUrls": [],
+      "file": "content/services/agriculture-fisheries/get-veterinary-services-for-livestock.md",
+      "disposition": "publish_with_dated_source_limits",
+      "basis": "Existing archived evidence and source QA; current office confirmation not performed.",
+      "sourceUrls": [
+        "https://angelescity.gov.ph/%f0%9d%90%82%f0%9d%90%a2%f0%9d%90%ad%f0%9d%90%b2-%f0%9d%90%95%f0%9d%90%9e%f0%9d%90%ad%f0%9d%90%9e%f0%9d%90%ab%f0%9d%90%a2%f0%9d%90%a7%f0%9d%90%9a%f0%9d%90%ab%f0%9d%90%b2-%f0%9d%90%8e%f0%9d%90%9f/",
+        "https://angelescity.gov.ph/%f0%9d%97%9d%f0%9d%97%a2%f0%9d%97%9c%f0%9d%97%a1-%f0%9d%98%81%f0%9d%97%ae%f0%9d%97%bb%f0%9d%97%ae-%f0%9d%97%94%f0%9d%97%a1%f0%9d%97%9a%f0%9d%97%98%f0%9d%97%9f%f0%9d%97%98n%f0%9d%97%a2%f0%9d%97%a6-2/"
+      ],
       "documentSourceIds": []
     },
     {
       "category": "agriculture-fisheries",
       "slug": "attend-farming-or-fishing-training",
       "name": "Attend farming or fishing training",
-      "file": null,
-      "disposition": "awaiting_source",
-      "basis": "Indexed draft without a supported Markdown guide.",
-      "sourceUrls": [],
-      "documentSourceIds": []
+      "file": "content/services/agriculture-fisheries/attend-farming-or-fishing-training.md",
+      "disposition": "publish_with_dated_source_limits",
+      "basis": "Existing archived evidence and source QA; current office confirmation not performed.",
+      "sourceUrls": [
+        "https://angelescity.gov.ph/%f0%9d%90%81%f0%9d%90%9e%f0%9d%90%9e%f0%9d%90%a4%f0%9d%90%9e%f0%9d%90%9e%f0%9d%90%a9%f0%9d%90%a2%f0%9d%90%a7%f0%9d%90%a0-%f0%9d%90%8b%f0%9d%90%a2%f0%9d%90%af%f0%9d%90%9e%f0%9d%90%a5%f0%9d%90%a2/",
+        "https://angelescity.gov.ph/%f0%9d%90%80%f0%9d%90%a7%f0%9d%90%a0%f0%9d%90%9e%f0%9d%90%a5%f0%9d%90%9e%f0%9d%90%ac-%f0%9d%90%82%f0%9d%90%a2%f0%9d%90%ad%f0%9d%90%b2-%f0%9d%90%80%f0%9d%90%a0%f0%9d%90%ab%f0%9d%90%a2%f0%9d%90%9c/",
+        "https://angelescity.gov.ph/angeles-city-mayor/"
+      ],
+      "documentSourceIds": [
+        "doc20261028:S05"
+      ]
     },
     {
       "category": "agriculture-fisheries",
@@ -610,10 +661,14 @@
       "category": "infrastructure-public-works",
       "slug": "request-access-to-barangay-water-supply-systems",
       "name": "Request access to barangay water supply systems",
-      "file": null,
-      "disposition": "awaiting_source",
-      "basis": "Indexed draft without a supported Markdown guide.",
-      "sourceUrls": [],
+      "file": "content/services/infrastructure-public-works/request-access-to-barangay-water-supply-systems.md",
+      "disposition": "publish_with_dated_source_limits",
+      "basis": "Existing archived evidence and source QA; current office confirmation not performed.",
+      "sourceUrls": [
+        "https://www.angelescitywd.gov.ph/pdf/ACWD%20CC-HANDBOOK%20FOR%20WEBSITE.pdf",
+        "https://www.angelescitywd.gov.ph/contactus.php",
+        "https://www.angelescitywd.gov.ph/customerservices.php"
+      ],
       "documentSourceIds": []
     },
     {
@@ -700,31 +755,59 @@
       "category": "disaster-preparedness",
       "slug": "join-disaster-drills-and-evacuation-planning",
       "name": "Join disaster drills and evacuation planning",
-      "file": null,
-      "disposition": "awaiting_source",
-      "basis": "Indexed draft without a supported Markdown guide.",
-      "sourceUrls": [],
-      "documentSourceIds": []
+      "file": "content/services/disaster-preparedness/join-disaster-drills-and-evacuation-planning.md",
+      "disposition": "publish_with_dated_source_limits",
+      "basis": "Existing archived evidence and source QA; current office confirmation not performed.",
+      "sourceUrls": [
+        "https://angelescity.gov.ph/%f0%9d%90%80%f0%9d%90%a7%f0%9d%90%a0%f0%9d%90%9e%f0%9d%90%a5%f0%9d%90%9e%f0%9d%90%ac-%f0%9d%90%82%f0%9d%90%a2%f0%9d%90%ad%f0%9d%90%b2-%f0%9d%90%92%f0%9d%90%ad%f0%9d%90%ab%f0%9d%90%9e%f0%9d%90%a7-3/",
+        "https://angelescity.gov.ph/%f0%9d%90%80%f0%9d%90%82%f0%9d%90%83%f0%9d%90%91%f0%9d%90%91%f0%9d%90%8c%f0%9d%90%82-%f0%9d%90%87%f0%9d%90%a8%f0%9d%90%a5%f0%9d%90%9d%f0%9d%90%ac-%f0%9d%9f%92%f0%9d%90%ad%f0%9d%90%a1-%f0%9d%90%90/",
+        "https://cityofangeles.ph/healthcard/",
+        "https://acdrrmo.wordpress.com/hazard-maps-of-angeles-city/"
+      ],
+      "documentSourceIds": [
+        "doc20261028:S13"
+      ]
     },
     {
       "category": "disaster-preparedness",
       "slug": "learn-about-emergency-response-procedures-and-evacuation-routes",
       "name": "Learn about emergency response procedures and evacuation routes",
-      "file": null,
-      "disposition": "awaiting_source",
-      "basis": "Indexed draft without a supported Markdown guide.",
-      "sourceUrls": [],
-      "documentSourceIds": []
+      "file": "content/services/disaster-preparedness/learn-about-emergency-response-procedures-and-evacuation-routes.md",
+      "disposition": "publish_with_dated_source_limits",
+      "basis": "Existing archived evidence and source QA; current office confirmation not performed.",
+      "sourceUrls": [
+        "https://cityofangeles.ph/healthcard/",
+        "https://angelescity.gov.ph/%f0%9d%90%80%f0%9d%90%82%f0%9d%90%83%f0%9d%90%91%f0%9d%90%91%f0%9d%90%8c%f0%9d%90%82-%f0%9d%90%87%f0%9d%90%a8%f0%9d%90%a5%f0%9d%90%9d%f0%9d%90%ac-%f0%9d%9f%92%f0%9d%90%ad%f0%9d%90%a1-%f0%9d%90%90/",
+        "https://angelescity.gov.ph/%f0%9d%90%80%f0%9d%90%a7%f0%9d%90%a0%f0%9d%90%9e%f0%9d%90%a5%f0%9d%90%9e%f0%9d%90%ac-%f0%9d%90%82%f0%9d%90%a2%f0%9d%90%ad%f0%9d%90%b2-%f0%9d%90%92%f0%9d%90%ad%f0%9d%90%ab%f0%9d%90%9e%f0%9d%90%a7-3/",
+        "https://acdrrmo.wordpress.com/inventory-of-emergency-evacuation-centers-temporary-shelters-in-angeles-city/",
+        "https://acdrrmo.wordpress.com/about/",
+        "https://acdrrmo.wordpress.com/hazard-maps-of-angeles-city/"
+      ],
+      "documentSourceIds": [
+        "doc20261028:S13"
+      ]
     },
     {
       "category": "disaster-preparedness",
       "slug": "access-disaster-preparedness-information-and-early-warning-systems",
       "name": "Access disaster preparedness information and early warning systems",
-      "file": null,
-      "disposition": "awaiting_source",
-      "basis": "Indexed draft without a supported Markdown guide.",
-      "sourceUrls": [],
-      "documentSourceIds": []
+      "file": "content/services/disaster-preparedness/access-disaster-preparedness-information-and-early-warning-systems.md",
+      "disposition": "publish_with_dated_source_limits",
+      "basis": "Existing archived evidence and source QA; current office confirmation not performed.",
+      "sourceUrls": [
+        "https://www.pagasa.dost.gov.ph/learning-tools/tropical-cyclone-wind-signal",
+        "https://www.pagasa.dost.gov.ph/learnings/legend",
+        "https://www.pagasa.dost.gov.ph/information/flood-forecasting-and-warning-system-river-basins",
+        "https://hazardhunter.georisk.gov.ph/",
+        "https://noah.up.edu.ph/",
+        "https://angelescity.gov.ph/%f0%9d%90%80%f0%9d%90%82%f0%9d%90%83%f0%9d%90%91%f0%9d%90%91%f0%9d%90%8c%f0%9d%90%82-%f0%9d%90%87%f0%9d%90%a8%f0%9d%90%a5%f0%9d%90%9d%f0%9d%90%ac-%f0%9d%9f%92%f0%9d%90%ad%f0%9d%90%a1-%f0%9d%90%90/",
+        "https://cityofangeles.ph/healthcard/",
+        "https://acdrrmo.wordpress.com/hazard-maps-of-angeles-city/",
+        "https://acdrrmo.wordpress.com/about/"
+      ],
+      "documentSourceIds": [
+        "doc20261028:S13"
+      ]
     },
     {
       "category": "housing-land-use",

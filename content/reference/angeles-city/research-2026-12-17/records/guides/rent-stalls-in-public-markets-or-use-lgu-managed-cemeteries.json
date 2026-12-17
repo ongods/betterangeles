@@ -1,0 +1,18 @@
+{
+  "slug": "rent-stalls-in-public-markets-or-use-lgu-managed-cemeteries",
+  "office": {
+    "value": "Market Administration / City Public Cemetery and Crematorium",
+    "claim_ids": []
+  },
+  "eligibility": [],
+  "requirements": [],
+  "steps": [],
+  "fees": [],
+  "processing_time": null,
+  "schedule": null,
+  "location": null,
+  "contacts": [],
+  "caveats": [
+    "No T1 stall-rental or cemetery fee/application charter was captured in sources/; see existing business/rent-stalls-in-public-markets.md."
+  ]
+}

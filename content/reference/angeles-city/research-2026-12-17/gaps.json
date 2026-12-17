@@ -1,0 +1,69 @@
+{
+  "prepared_on": "2026-12-17",
+  "open_gaps": [
+    {
+      "workstream": "W1",
+      "topic": "CSWDO disaster relief goods / cash aid Citizen's Charter & PESO livelihood enrollment procedures",
+      "status": "partial",
+      "office_to_ask": "City Social Welfare and Development Office (CSWDO) & Public Employment Service Office (PESO)",
+      "foi_request_details": "Official Citizen's Charter procedures, eligibility, documentary requirements, and direct office contacts/hours for disaster relief goods, calamity financial assistance, and PESO livelihood/skills training enrollment.",
+      "searches_run": 25
+    },
+    {
+      "workstream": "W2",
+      "topic": "borrow-farm-tools-or-equipment-from-the-lgu & CAO/CVO direct Citizen's Charters",
+      "status": "not-found",
+      "office_to_ask": "Angeles City Agriculture Office (CAO) & City Veterinary Office (CVO)",
+      "foi_request_details": "Official Citizen's Charter procedures, fees, eligibility, and direct office contacts for seed/fertilizer requests, livestock veterinary services, farming training schedules, and whether an LGU farm-tool borrowing program exists.",
+      "searches_run": 25
+    },
+    {
+      "workstream": "W3",
+      "topic": "Roads/drainage reporting, public facilities reservation, and public market stalls / Sapalibutad cemetery procedures",
+      "status": "not-found",
+      "office_to_ask": "City Engineering Office (CEO), General Services Office (GSO), Market Administration, and City Public Cemetery",
+      "foi_request_details": "Official Citizen's Charter procedures, fee ordinances, reservation/application forms, and direct hotlines/emails for road/drainage defect reporting, gym/hall use, market stall rentals, and Sapalibutad public cemetery/crematorium services.",
+      "searches_run": 25
+    },
+    {
+      "workstream": "W4",
+      "topic": "Clean-up/tree-planting volunteer sign-up & illegal logging/quarrying/fishing reporting",
+      "status": "not-found",
+      "office_to_ask": "Angeles City CENRO, DENR Region III, MGB Region III, and BFAR Region III",
+      "foi_request_details": "Official Angeles City CENRO contact details, volunteer schedules for Abacan River clean-ups and Sapangbato watershed tree planting, and verified reporting hotlines/procedures for environmental violations.",
+      "searches_run": 20
+    },
+    {
+      "workstream": "W5",
+      "topic": "Current ACDRRMO evacuation center masterlist, capacities, route maps, and 2026 direct hotlines",
+      "status": "partial",
+      "office_to_ask": "Angeles City Disaster Risk Reduction and Management Office (ACDRRMO)",
+      "foi_request_details": "Official 2025-2026 list of designated evacuation centers, capacities, evacuation route maps, and approved MHEWS-SOP / Contingency Plans referenced in the Oct 15, 2026 ACDRRMC meeting.",
+      "searches_run": 75
+    },
+    {
+      "workstream": "W6",
+      "topic": "Socialized housing (ACHSUD/LUPAHMO) & Local Housing Board demolition/relocation procedures",
+      "status": "not-found",
+      "office_to_ask": "Angeles City Human Settlements and Urban Development Office (ACHSUD/LUPAHMO) & Local Housing Board",
+      "foi_request_details": "Creating ordinance for the Local Housing Board, current ACHSUD/LUPAHMO Citizen's Charter, beneficiary intake status for Barangay Mining 4PH, and official relocation site inventory.",
+      "searches_run": 25
+    },
+    {
+      "workstream": "W7",
+      "topic": "Complete department heads roster, direct office contacts, and post-March 2026 SK Federation President status",
+      "status": "partial",
+      "office_to_ask": "Human Resource Management Office (HRMO) & Sangguniang Panlungsod Secretariat",
+      "foi_request_details": "Current 2026 directory of Angeles City department heads, official office phone numbers/emails, Mon-Thu transaction hours, and current Sangguniang Panlungsod ex-officio SK Federation President status.",
+      "searches_run": 25
+    },
+    {
+      "workstream": "W8",
+      "topic": "Remaining 5 public school addresses, 33 barangay hall addresses/contacts, Puso Centers, ACPO/BFP stations, and licensed coordinates",
+      "status": "partial",
+      "office_to_ask": "DepEd SDO Angeles City, Liga ng mga Barangay, CHO, ACPO, BFP Angeles, and CPDO",
+      "foi_request_details": "Official addresses for DepEd School IDs 345279, 500766, 501022, 502468, 502867 (and resolution of 107028/502867), all 33 barangay halls, Puso Centers, police/fire stations, and open-licensed GIS layers.",
+      "searches_run": 25
+    }
+  ]
+}

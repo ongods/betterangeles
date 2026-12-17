@@ -1,0 +1,44 @@
+{
+  "slug": "attend-farming-or-fishing-training",
+  "office": {
+    "value": "Angeles City Agriculture Office (with BAI for beekeeping)",
+    "claim_ids": [
+      "w2-0001",
+      "w2-0005",
+      "w2-0006"
+    ]
+  },
+  "eligibility": [
+    {
+      "value": "Angeles City residents and barangay participants",
+      "claim_ids": [
+        "w2-0001",
+        "w2-0005"
+      ]
+    }
+  ],
+  "requirements": [],
+  "steps": [
+    {
+      "value": "Participate in barangay visits and orientations led by the City Agriculture Office (urban gardening, hydroponics, organic fertilizer, beekeeping with BAI).",
+      "claim_ids": [
+        "w2-0001",
+        "w2-0005"
+      ]
+    }
+  ],
+  "fees": [],
+  "processing_time": null,
+  "schedule": null,
+  "location": {
+    "value": "Barangay venues and City Hall Compound, Brgy. Pulung Maragul",
+    "claim_ids": [
+      "w2-0001",
+      "w2-0005"
+    ]
+  },
+  "contacts": [],
+  "caveats": [
+    "No standalone fishing training calendar is published for landlocked Angeles City."
+  ]
+}

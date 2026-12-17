@@ -1,0 +1,54 @@
+{
+  "slug": "get-veterinary-services-for-livestock",
+  "office": {
+    "value": "Angeles City Veterinary Office (City Vet), headed by Dr. Mario Samson Jr.",
+    "claim_ids": [
+      "w2-0003",
+      "w2-0004"
+    ]
+  },
+  "eligibility": [
+    {
+      "value": "Livestock raisers, farmers, and pet owners in Angeles City",
+      "claim_ids": [
+        "w2-0003",
+        "w2-0004"
+      ]
+    }
+  ],
+  "requirements": [],
+  "steps": [
+    {
+      "value": "Coordinate with the City Veterinary Office for livestock artificial insemination (AI) and free pet anti-rabies vaccination (human post-exposure vaccination via Animal Bite Treatment Center Mon/Thu at City Hall).",
+      "claim_ids": [
+        "w2-0003",
+        "w2-0004"
+      ]
+    }
+  ],
+  "fees": [
+    {
+      "value": "Free anti-rabies vaccination for pets and humans (ABTC)",
+      "claim_ids": [
+        "w2-0004"
+      ]
+    }
+  ],
+  "processing_time": null,
+  "schedule": {
+    "value": "Animal Bite Treatment Center: Mondays and Thursdays at City Hall; confirm livestock AI schedules with City Vet.",
+    "claim_ids": [
+      "w2-0004"
+    ]
+  },
+  "location": {
+    "value": "Angeles City Hall Compound, Brgy. Pulung Maragul",
+    "claim_ids": [
+      "w2-0004"
+    ]
+  },
+  "contacts": [],
+  "caveats": [
+    "No published Citizen's Charter fee/eligibility table for other livestock clinical services."
+  ]
+}

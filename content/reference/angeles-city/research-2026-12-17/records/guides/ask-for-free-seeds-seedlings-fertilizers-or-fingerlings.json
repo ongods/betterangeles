@@ -1,0 +1,41 @@
+{
+  "slug": "ask-for-free-seeds-seedlings-fertilizers-or-fingerlings",
+  "office": {
+    "value": "Angeles City Agriculture Office",
+    "claim_ids": [
+      "w2-0001",
+      "w2-0002"
+    ]
+  },
+  "eligibility": [
+    {
+      "value": "Angeles City residents and local farmers (Gulayan sa Barangay, urban gardening, crops)",
+      "claim_ids": [
+        "w2-0001",
+        "w2-0002"
+      ]
+    }
+  ],
+  "requirements": [],
+  "steps": [
+    {
+      "value": "Coordinate with your barangay or the City Agriculture Office for Gulayan sa Barangay seedlings, organic fertilizer, and hydroponics initiatives.",
+      "claim_ids": [
+        "w2-0001"
+      ]
+    }
+  ],
+  "fees": [],
+  "processing_time": null,
+  "schedule": null,
+  "location": {
+    "value": "Angeles City Hall Compound, Brgy. Pulung Maragul (confirm room with City Hall)",
+    "claim_ids": [
+      "w2-0001"
+    ]
+  },
+  "contacts": [],
+  "caveats": [
+    "Angeles City is landlocked; no standalone LGU fingerling dispersal charter is published (fisheries/aquaculture support is included in general mayor's platform)."
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "slug": "join-livelihood-or-skills-training-programs",
+  "office": {
+    "value": "PESO Angeles City, CSWDO, City College of Angeles (CCA), and TESDA Region III",
+    "claim_ids": [
+      "w1-0003",
+      "w1-0004",
+      "w1-0006",
+      "w1-0007"
+    ]
+  },
+  "eligibility": [],
+  "requirements": [],
+  "steps": [
+    {
+      "value": "Inquire with PESO Angeles, City Hall, CCA, or TESDA Region III (DMGC, Maimpis, San Fernando) for open training batches.",
+      "claim_ids": [
+        "w1-0004",
+        "w1-0006",
+        "w1-0007"
+      ]
+    }
+  ],
+  "fees": [],
+  "processing_time": null,
+  "schedule": null,
+  "location": {
+    "value": "Angeles City Hall / CCA; TESDA Region III, DMGC, Maimpis, City of San Fernando, Pampanga",
+    "claim_ids": [
+      "w1-0004",
+      "w1-0007"
+    ]
+  },
+  "contacts": [],
+  "caveats": [
+    "No standalone City Livelihood Office Citizen's Charter is published on angelescity.gov.ph."
+  ]
+}

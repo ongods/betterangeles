@@ -1,0 +1,56 @@
+{
+  "slug": "learn-about-emergency-response-procedures-and-evacuation-routes",
+  "office": {
+    "value": "Angeles City Disaster Risk Reduction and Management Office (ACDRRMO) and Angeles City DRRM Council (ACDRRMC)",
+    "claim_ids": [
+      "w5-0003",
+      "w5-0008",
+      "w5-0010"
+    ]
+  },
+  "eligibility": [
+    {
+      "value": "Residents and visitors in Angeles City during impending threats, hazards, or declared disasters.",
+      "claim_ids": [
+        "w5-0008"
+      ]
+    }
+  ],
+  "requirements": [],
+  "steps": [
+    {
+      "value": "In life-threatening emergencies, call 911.",
+      "claim_ids": [
+        "w5-0007"
+      ]
+    },
+    {
+      "value": "Wait for activation orders from proper city/barangay authorities before proceeding to designated evacuation centers.",
+      "claim_ids": [
+        "w5-0008"
+      ]
+    }
+  ],
+  "fees": [],
+  "processing_time": null,
+  "schedule": null,
+  "location": {
+    "value": "Angeles City Emergency Disaster Command Center (ACEDCC) / ACDRRMO, 2nd Floor, PNP Building, City Hall Compound, Angeles City (2014 portal).",
+    "claim_ids": [
+      "w5-0003",
+      "w5-0006"
+    ]
+  },
+  "contacts": [
+    {
+      "value": "911 (Emergency Response); (045) 322-7796 and acdrrmo@gmail.com (2014 ACDRRMO portal).",
+      "claim_ids": [
+        "w5-0006",
+        "w5-0007"
+      ]
+    }
+  ],
+  "caveats": [
+    "The city's October 15, 2026 ACDRRMC meeting referenced an Evacuation Management Plan and hazard contingency plans, but the full current evacuation center masterlist and route maps are not published as downloadable files on angelescity.gov.ph."
+  ]
+}

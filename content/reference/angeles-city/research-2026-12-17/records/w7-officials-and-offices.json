@@ -1,0 +1,30 @@
+{
+  "prepared_on": "2026-12-17",
+  "bske_2026_status": {
+    "election_held_nov_2026": false,
+    "note": "COMELEC Minute Resolution No. 26-0842 (2026-09-25) / RA 12326 (2026-09-24) reset the Nov 2, 2026 BSKE to Nov 13, 2028; existing 33 barangay-officials.json records retained without overwrite. Note: officialgazette.gov.ph returned 403 and comelec.gov.ph homepage did not expose RA 12326 text directly during capture."
+  },
+  "city_council_oct_2026": {
+    "claim_ids": [
+      "w7-0001",
+      "w7-0002"
+    ],
+    "abc_president_confirmed_2026_10_14": "Hon. Danilo M. Nacu (Liga ng mga Barangay President)",
+    "sk_federation_president": "Richard Dela Cruz-Gaza Jr. (post-March 2026 status unconfirmed)"
+  },
+  "offices_captured": [
+    {
+      "name": "Tourism (ACTO)",
+      "claim_ids": [
+        "w7-0003"
+      ]
+    },
+    {
+      "name": "City Veterinary Office",
+      "claim_ids": [
+        "w2-0003",
+        "w2-0004"
+      ]
+    }
+  ]
+}

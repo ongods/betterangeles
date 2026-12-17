@@ -1,0 +1,229 @@
+{
+  "prepared_on": "2026-12-17",
+  "public_schools_matched_by_id": [
+    {
+      "id": "107052",
+      "name": "Apung Guidang Nepomuceno Elementary School",
+      "sdo_name": "Apung Guidang Nepo ES",
+      "address": "Dawes Street, Barangay Cutcut, Angeles City",
+      "claim_id": "w8-0001"
+    },
+    {
+      "id": "107024",
+      "name": "Belen Homesite ES",
+      "sdo_name": "Belen Homesite ES",
+      "address": "Caballero St. Dona Belen, Sto. Cristo, Angeles City",
+      "claim_id": "w8-0002"
+    },
+    {
+      "id": "107055",
+      "name": "Don Pepe Henson Memorial School",
+      "sdo_name": "Don Pepe Henson Memorial School",
+      "address": "Ricarte St., Sta. Trinidad, Angeles City",
+      "claim_id": "w8-0003"
+    },
+    {
+      "id": "107027",
+      "name": "Dr. Clemente N. Dayrit Sr. Elem. School",
+      "sdo_name": "Dr. Clemente N. Dayrit Sr. Elem. School",
+      "address": "Ml. Quezon St, Lourdes Sur East, Angeles City",
+      "claim_id": "w8-0004"
+    },
+    {
+      "id": "107041",
+      "name": "Gueco Balibago ES",
+      "sdo_name": "Gueco Balibago ES",
+      "address": "Gueco Cor., Rina St., Balibago, Angeles City",
+      "claim_id": "w8-0005"
+    },
+    {
+      "id": "107057",
+      "name": "Lourdes Northwest ES",
+      "sdo_name": "Lourdes Northwest ES",
+      "address": "Kalayaan St., Lourdes Northwest, Angeles City",
+      "claim_id": "w8-0006"
+    },
+    {
+      "id": "107058",
+      "name": "M.Nepomuceno ES",
+      "sdo_name": "M.Nepomuceno ES",
+      "address": "Gail St. Nepo Subd., Cutcut, Angeles City",
+      "claim_id": "w8-0007"
+    },
+    {
+      "id": "107043",
+      "name": "Marisol Bliss ES",
+      "sdo_name": "Marisol Bliss ES",
+      "address": "Mayflower, Ninoy Aquino, Angeles CIty",
+      "claim_id": "w8-0008"
+    },
+    {
+      "id": "107030",
+      "name": "Mining Elementary School",
+      "sdo_name": "Mining ES",
+      "address": "Purok 5, Barangay Mining, Angeles City",
+      "claim_id": "w8-0009"
+    },
+    {
+      "id": "107032",
+      "name": "Pineda-Gutierrez ES",
+      "sdo_name": "Pineda-Gutierrez ES",
+      "address": "San Vicente, Tabun, Angeles City",
+      "claim_id": "w8-0010"
+    },
+    {
+      "id": "107033",
+      "name": "Pulung Cacutud ES",
+      "sdo_name": "Pulung Cacutud ES",
+      "address": "Magalang Road, Pulung Cacutud, Angeles City",
+      "claim_id": "w8-0011"
+    },
+    {
+      "id": "107034",
+      "name": "Pulungbulo ES",
+      "sdo_name": "Pulungbulo ES",
+      "address": "Manga, Pulungbulu, Angeles City",
+      "claim_id": "w8-0012"
+    },
+    {
+      "id": "107035",
+      "name": "Salapungan ES",
+      "sdo_name": "Salapungan ES",
+      "address": "Dona Agripina, Salaoungan, Angeles City",
+      "claim_id": "w8-0013"
+    },
+    {
+      "id": "107036",
+      "name": "San Ignacio ES",
+      "sdo_name": "San Ignacio ES",
+      "address": "San Jose Street, Panda, Angeles City",
+      "claim_id": "w8-0014"
+    },
+    {
+      "id": "107037",
+      "name": "Sapalibutad ES",
+      "sdo_name": "Sapalibutad ES",
+      "address": "Cubul, Sapalibutad, Angeles City",
+      "claim_id": "w8-0015"
+    },
+    {
+      "id": "107044",
+      "name": "Sapang Bato ES",
+      "sdo_name": "Sapang Bato ES",
+      "address": "Sitio Target, Sapang Bato, Angeles City",
+      "claim_id": "w8-0016"
+    },
+    {
+      "id": "107046",
+      "name": "Sitio Pader ES",
+      "sdo_name": "Sitio Pader ES",
+      "address": "Purok 6, Pulung Maragul, Angeles City",
+      "claim_id": "w8-0017"
+    },
+    {
+      "id": "107048",
+      "name": "Sta. Teresita Elementary School",
+      "sdo_name": "Sta. Teresita Elementary School",
+      "address": "Carlota De Leon, Sta. Teresita, Angeles City",
+      "claim_id": "w8-0018"
+    },
+    {
+      "id": "107061",
+      "name": "Sto. Rosario ES",
+      "sdo_name": "Sto. Rosario ES",
+      "address": "Miranda St, Sto. Rosario, Angeles City",
+      "claim_id": "w8-0019"
+    },
+    {
+      "id": "107049",
+      "name": "Tacondo ES",
+      "sdo_name": "Tacondo ES",
+      "address": "Sampaguita, Margot, Angeles City",
+      "claim_id": "w8-0020"
+    },
+    {
+      "id": "107050",
+      "name": "Teodoro P. Tinio ES",
+      "sdo_name": "Teodoro P. Tinio ES",
+      "address": "Abacan Road, Balibago, Angeles City",
+      "claim_id": "w8-0021"
+    },
+    {
+      "id": "107051",
+      "name": "Virgen Delos Remedios Elementary School",
+      "sdo_name": "Virgen Delos Remedios Elementary School",
+      "address": "Sandico St., Virgen Delos Remedios, Angeles City",
+      "claim_id": "w8-0022"
+    },
+    {
+      "id": "307203",
+      "name": "Claro M. Recto ICT High School",
+      "sdo_name": "Claro M. Recto ICT HS",
+      "address": "Dona Aurora Avenue, Claro M. Recto, Angeles City",
+      "claim_id": "w8-0023"
+    },
+    {
+      "id": "305554",
+      "name": "DR. CLEMENTE N. DAYRIT SR. MEMORIAL HIGH SCHOOL",
+      "sdo_name": "Dr. Clemente N. Dayrit MHS",
+      "address": "Manuel A. Roxas St., Lourdes Sur East, Angeles City",
+      "claim_id": "w8-0024"
+    },
+    {
+      "id": "301042",
+      "name": "Bonifacio V. Romero HS",
+      "sdo_name": "Bonifacio V. Romero HS",
+      "address": "Epza, Pulung Cacutud, Angeles City",
+      "claim_id": "w8-0025"
+    },
+    {
+      "id": "301040",
+      "name": "Francisco G. Nepomuceno Mem. HS",
+      "sdo_name": "Francisco G. Nepomuceno MHS",
+      "address": "Citicenter, Pandan, Angeles City",
+      "claim_id": "w8-0026"
+    },
+    {
+      "id": "307201",
+      "name": "Rafael L. Lazatin Mem. HS",
+      "sdo_name": "Rafael L. Lazatin MHS",
+      "address": "Quezon New Valley, Mt VIew, Balibago, Angeles",
+      "claim_id": "w8-0027"
+    },
+    {
+      "id": "301043",
+      "name": "Sapang Bato National High School",
+      "sdo_name": "Sapangbato HS",
+      "address": "Dona Camilla St., Sapang Bato, Angeles City",
+      "claim_id": "w8-0028"
+    },
+    {
+      "id": "500129",
+      "name": "Gov. Rafael L. Lazatin IS",
+      "sdo_name": "Gov. Rafael L. Lazatin IS",
+      "address": "Sameera, Sapalibutad, Angeles City",
+      "claim_id": "w8-0029"
+    },
+    {
+      "id": "500133",
+      "name": "Sto. Domingo Integrated School",
+      "sdo_name": "Sto. Domingo IS",
+      "address": "San Pedro, Sto. Domingo, Angeles City",
+      "claim_id": "w8-0030"
+    }
+  ],
+  "public_schools_still_null": [
+    "345279",
+    "500766",
+    "501022",
+    "502468",
+    "502867"
+  ],
+  "enrica_sandico_conflict": "Preserved 502867 and 107028 conflict notes in city.json without merging.",
+  "other_layers_status": {
+    "barangay_halls": "0/33 T1 addresses or hall numbers verified online",
+    "health_facilities": "6 TB-program RHUs in city.json; CHO/EHS at 3F City Hall; Ospital ning Angeles (T1 PhilHealth/LGU lead) not added to TB-scoped healthUnits",
+    "police_fire": "ACPO OIC PCOL Robert C. Domingo and BFP City Fire Marshal FSUPT Sheila Marie C. Carlos verified (Oct 15, 2026); station coordinates/directories not captured",
+    "boundaries_and_coordinates": "HDX COD-AB returned HTTP 202 (async/deferred) and Overpass API was disallowed by robots.txt"
+  }
+}
