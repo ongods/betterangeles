@@ -1,5 +1,6 @@
 import { ArrowRight } from 'lucide-react';
 import { Link, useSearchParams } from 'react-router-dom';
+import { useUrlQueryParam } from '../hooks/useUrlQueryParam';
 import Section from '../components/ui/Section';
 import { Heading } from '../components/ui/Heading';
 import { Text } from '../components/ui/Text';
@@ -21,14 +22,9 @@ export default function Directory({
   barangaysOnly?: boolean;
 }) {
   const [params, setParams] = useSearchParams();
-  const query = params.get('q') ?? '';
+  const urlQuery = params.get('q') ?? '';
   const type = barangaysOnly ? 'Barangay' : (params.get('type') ?? '');
   const sort = params.get('sort') ?? 'name';
-  const entries = searchDirectory(query, type);
-  entries.sort((a, b) =>
-    sort === 'code' ? a.id.localeCompare(b.id) : a.name.localeCompare(b.name)
-  );
-  const types = [...new Set(directoryEntries.map(item => item.type))];
 
   const update = (key: string, value: string) => {
     const next = new URLSearchParams(params);
@@ -36,6 +32,15 @@ export default function Directory({
     else next.delete(key);
     setParams(next, { replace: true });
   };
+
+  const [query, setQuery] = useUrlQueryParam(urlQuery, value =>
+    update('q', value)
+  );
+  const entries = searchDirectory(query, type);
+  entries.sort((a, b) =>
+    sort === 'code' ? a.id.localeCompare(b.id) : a.name.localeCompare(b.name)
+  );
+  const types = [...new Set(directoryEntries.map(item => item.type))];
 
   return (
     <>
@@ -75,7 +80,7 @@ export default function Directory({
                 id="directory-query"
                 type="search"
                 value={query}
-                onChange={event => update('q', event.target.value)}
+                onChange={event => setQuery(event.target.value)}
                 placeholder="Balibago, school name, or PSGC…"
               />
             </div>
@@ -142,6 +147,12 @@ export default function Directory({
             </div>
           ) : barangaysOnly ? (
             <>
+              <div className="border border-b-0 border-rule bg-paper-subtle px-4 py-3 font-mono text-xs font-medium uppercase tracking-[0.08em] text-ink-muted">
+                <p>2024 POPCEN counts · PSA barangay list dated 31 July 2025</p>
+                <p className="mt-1 text-ink sm:hidden">
+                  Swipe table sideways to view all columns →
+                </p>
+              </div>
               <div
                 className="table-scroll"
                 role="region"
@@ -149,7 +160,7 @@ export default function Directory({
                 tabIndex={0}
               >
                 <table className="records-table">
-                  <caption>
+                  <caption className="sr-only">
                     2024 POPCEN counts · PSA barangay list dated 31 July 2025
                   </caption>
                   <thead>

@@ -68,9 +68,58 @@ export default function ServiceSearchForm({
               setQuery(event.target.value);
               setDismissed(false);
             }}
-            placeholder="Business permit, health ID, cedula…"
+            placeholder="Permit, health ID, cedula…"
             className="h-12 w-full rounded-[2px] border border-control-border bg-paper pl-11 pr-4 text-base text-ink placeholder:text-ink-muted"
           />
+          {term && !dismissed && (
+            <div className="absolute inset-x-0 top-full z-30 mt-1.5 rounded-[2px] border border-ink bg-paper text-ink shadow-overlay">
+              {matches.slice(0, 4).map(entry => (
+                <Link
+                  key={entry.href}
+                  to={entry.href}
+                  onClick={() => setDismissed(true)}
+                  className="flex items-center justify-between gap-3 border-b border-rule px-4 py-3 text-ink no-underline transition-colors duration-150 hover:bg-brand-50/40"
+                >
+                  <span>
+                    <span className="block font-display font-semibold text-ink">
+                      {entry.name}
+                    </span>
+                    <span className="mt-0.5 block font-mono text-xs font-medium uppercase tracking-[0.08em] text-ink-muted">
+                      {entry.categoryName}
+                    </span>
+                  </span>
+                  <ArrowRight
+                    className="size-4 shrink-0 text-brand-600"
+                    aria-hidden="true"
+                  />
+                </Link>
+              ))}
+              {matches.length ? (
+                <Link
+                  className="inline-flex min-h-11 items-center gap-1.5 px-4 py-2 text-sm font-semibold text-brand-600 underline decoration-brand-600/50 underline-offset-[0.2em] hover:text-brand-700 hover:decoration-brand-700"
+                  to={href}
+                  onClick={() => setDismissed(true)}
+                >
+                  See all results ({matches.length})
+                </Link>
+              ) : (
+                <p className="px-4 py-3 text-sm text-ink-body">
+                  {error
+                    ? 'Suggestions could not be loaded.'
+                    : entries
+                      ? 'No matching guides.'
+                      : 'Searching guides…'}{' '}
+                  <Link
+                    to="/services"
+                    className="text-link"
+                    onClick={() => setDismissed(true)}
+                  >
+                    Browse services
+                  </Link>
+                </p>
+              )}
+            </div>
+          )}
         </div>
         <button type="submit" className={submitClass}>
           Search guides
@@ -79,55 +128,6 @@ export default function ServiceSearchForm({
       <span className="sr-only" role="status" aria-live="polite">
         {term && entries ? `${matches.length} matching guides` : ''}
       </span>
-      {term && !dismissed && (
-        <div className="mt-2 rounded-[2px] border border-ink bg-paper text-ink shadow-overlay">
-          {matches.slice(0, 4).map(entry => (
-            <Link
-              key={entry.href}
-              to={entry.href}
-              onClick={() => setDismissed(true)}
-              className="flex items-center justify-between gap-3 border-b border-rule px-4 py-3 text-ink no-underline transition-colors duration-150 hover:bg-brand-50/40"
-            >
-              <span>
-                <span className="block font-display font-semibold text-ink">
-                  {entry.name}
-                </span>
-                <span className="mt-0.5 block font-mono text-xs font-medium uppercase tracking-[0.08em] text-ink-muted">
-                  {entry.categoryName}
-                </span>
-              </span>
-              <ArrowRight
-                className="size-4 shrink-0 text-brand-600"
-                aria-hidden="true"
-              />
-            </Link>
-          ))}
-          {matches.length ? (
-            <Link
-              className="inline-flex min-h-11 items-center gap-1.5 px-4 py-2 text-sm font-semibold text-brand-600 underline decoration-brand-600/50 underline-offset-[0.2em] hover:text-brand-700 hover:decoration-brand-700"
-              to={href}
-              onClick={() => setDismissed(true)}
-            >
-              See all results ({matches.length})
-            </Link>
-          ) : (
-            <p className="px-4 py-3 text-sm text-ink-body">
-              {error
-                ? 'Suggestions could not be loaded.'
-                : entries
-                  ? 'No matching guides.'
-                  : 'Searching guides…'}{' '}
-              <Link
-                to="/services"
-                className="text-link"
-                onClick={() => setDismissed(true)}
-              >
-                Browse services
-              </Link>
-            </p>
-          )}
-        </div>
-      )}
     </form>
   );
 }

@@ -60,7 +60,7 @@ export const TableWithToggle = ({
           type="button"
           aria-pressed={viewMode === 'table'}
           onClick={() => setViewMode('table')}
-          className={`inline-flex h-9 items-center gap-2 rounded-[2px] border px-3 text-sm font-medium transition-colors duration-150 ${
+          className={`inline-flex min-h-11 items-center gap-2 rounded-[2px] border px-3 text-sm font-medium transition-colors duration-150 ${
             viewMode === 'table'
               ? 'border-brand-500 bg-brand-500 text-paper'
               : 'border-control-border bg-paper text-ink hover:border-ink hover:bg-paper-subtle'
@@ -73,7 +73,7 @@ export const TableWithToggle = ({
           type="button"
           aria-pressed={viewMode === 'list'}
           onClick={() => setViewMode('list')}
-          className={`inline-flex h-9 items-center gap-2 rounded-[2px] border px-3 text-sm font-medium transition-colors duration-150 ${
+          className={`inline-flex min-h-11 items-center gap-2 rounded-[2px] border px-3 text-sm font-medium transition-colors duration-150 ${
             viewMode === 'list'
               ? 'border-brand-500 bg-brand-500 text-paper'
               : 'border-control-border bg-paper text-ink hover:border-ink hover:bg-paper-subtle'

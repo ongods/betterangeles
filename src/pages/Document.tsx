@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react';
-import { ArrowLeft } from 'lucide-react';
+import { ArrowDown, ArrowLeft } from 'lucide-react';
 import ReactMarkdown from 'react-markdown';
 import remarkGfm from 'remark-gfm';
 import { Link, useLocation, useParams } from 'react-router-dom';
@@ -300,6 +300,17 @@ export default function Document({
               <ArrowLeft className="size-4 shrink-0" aria-hidden="true" />
               <span>Back to service results</span>
             </Link>
+          )}
+          {categoryType === 'service' && (
+            <div className="mb-5 lg:hidden">
+              <a
+                href="#service-facts"
+                className="flex min-h-11 items-center justify-between gap-3 border border-rule bg-paper-subtle px-4 py-2.5 text-sm font-semibold text-brand-600 no-underline transition-colors duration-150 hover:border-ink hover:text-brand-700"
+              >
+                <span>Jump to application summary &amp; official portal</span>
+                <ArrowDown className="size-4 shrink-0" aria-hidden="true" />
+              </a>
+            </div>
           )}
           <div className="document-layout">
             <article className="markdown-content min-w-0">

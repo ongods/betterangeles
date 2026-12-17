@@ -1,7 +1,8 @@
 import { useState } from 'react';
-import { ArrowRight, SlidersHorizontal, X } from 'lucide-react';
+import { ArrowRight, ChevronDown, SlidersHorizontal, X } from 'lucide-react';
 import { Link, useParams, useSearchParams } from 'react-router-dom';
 import { useServiceCatalog } from '../hooks/useServiceCatalog';
+import { useUrlQueryParam } from '../hooks/useUrlQueryParam';
 import Section from '../components/ui/Section';
 import { Heading } from '../components/ui/Heading';
 import { Text } from '../components/ui/Text';
@@ -12,6 +13,12 @@ import { serviceCategories } from '../data/yamlLoader';
 import { searchServices } from '../data/serviceCatalog';
 import { serviceTopics } from '../data/serviceMetadata';
 import NotFound from './NotFound';
+
+const accessLabels: Record<string, string> = {
+  online: 'Access: Online',
+  'walk-in': 'Access: Walk-in',
+  unknown: 'Access: Not confirmed',
+};
 
 const serviceSubNavItems = [
   { label: 'All services', href: '/services' },
@@ -28,12 +35,23 @@ export default function Services() {
   const [filtersOpen, setFiltersOpen] = useState(false);
 
   const selectedCategory = category ?? params.get('category') ?? '';
-  const query = params.get('q') ?? '';
+  const urlQuery = params.get('q') ?? '';
   const onlineOnly = params.get('online') === '1';
   const access = params.get('access') ?? '';
   const office = params.get('office') ?? '';
   const audience = params.get('audience') ?? '';
   const topic = params.get('topic') ?? '';
+
+  const update = (key: string, value: string) => {
+    const next = new URLSearchParams(params);
+    if (value) next.set(key, value);
+    else next.delete(key);
+    setParams(next, { replace: true });
+  };
+
+  const [query, setQuery] = useUrlQueryParam(urlQuery, value =>
+    update('q', value)
+  );
 
   const categoryData = serviceCategories.categories.find(
     item => item.slug === selectedCategory
@@ -46,7 +64,7 @@ export default function Services() {
       categoryData?.category ?? selectedCategory,
     ],
     ['topic', topic, topic],
-    ['access', access, access],
+    ['access', access, accessLabels[access] ?? access],
     ['office', office, office],
     ['audience', audience, audience],
     ['online', onlineOnly ? '1' : '', 'Online application link'],
@@ -67,13 +85,6 @@ export default function Services() {
       !item.available &&
       (!selectedCategory || item.categorySlug === selectedCategory)
   );
-
-  const update = (key: string, value: string) => {
-    const next = new URLSearchParams(params);
-    if (value) next.set(key, value);
-    else next.delete(key);
-    setParams(next, { replace: true });
-  };
 
   return (
     <>
@@ -117,15 +128,19 @@ export default function Services() {
             onSubmit={event => event.preventDefault()}
             className="search-panel"
           >
-            <div className="grid gap-4 md:grid-cols-[2fr_1fr]">
+            <div
+              className={
+                category ? 'grid gap-4' : 'grid gap-4 md:grid-cols-[2fr_1fr]'
+              }
+            >
               <div>
                 <label htmlFor="service-query">Search services</label>
                 <input
                   id="service-query"
                   type="search"
                   value={query}
-                  onChange={event => update('q', event.target.value)}
-                  placeholder="Business permit, cedula, health ID…"
+                  onChange={event => setQuery(event.target.value)}
+                  placeholder="Permit, cedula, health ID…"
                 />
               </div>
               {!category && (
@@ -149,13 +164,27 @@ export default function Services() {
 
             <button
               type="button"
-              className="mt-4 inline-flex min-h-11 items-center gap-2 rounded-[2px] border border-control-border bg-paper px-3.5 text-sm font-semibold text-ink transition-colors duration-150 hover:border-ink hover:bg-paper-subtle md:hidden"
+              className={`mt-4 inline-flex min-h-11 items-center gap-2 rounded-[2px] border px-3.5 text-sm font-semibold text-ink transition-colors duration-150 md:hidden ${
+                filtersOpen
+                  ? 'border-ink bg-paper-tint'
+                  : 'border-control-border bg-paper hover:border-ink hover:bg-paper-subtle'
+              }`}
               aria-expanded={filtersOpen}
               aria-controls="service-filters"
               onClick={() => setFiltersOpen(!filtersOpen)}
             >
               <SlidersHorizontal className="size-4" aria-hidden="true" />
-              More filters{filters.length ? ` (${filters.length})` : ''}
+              <span>
+                {filtersOpen
+                  ? 'Hide filters'
+                  : `More filters${filters.length ? ` (${filters.length})` : ''}`}
+              </span>
+              <ChevronDown
+                className={`size-4 transition-transform duration-150 ${
+                  filtersOpen ? 'rotate-180' : ''
+                }`}
+                aria-hidden="true"
+              />
             </button>
 
             <div
@@ -255,7 +284,7 @@ export default function Services() {
                   </button>
                 ))}
                 <button
-                  className="text-link inline-flex h-9 items-center rounded-[2px] px-2.5 text-sm font-semibold"
+                  className="text-link inline-flex min-h-11 items-center rounded-[2px] px-2.5 text-sm font-semibold"
                   type="button"
                   onClick={() => setParams({}, { replace: true })}
                 >
@@ -358,9 +387,15 @@ export default function Services() {
               )}
 
               {gaps.length > 0 && (
-                <details className="mt-10 border border-rule bg-paper p-5 sm:p-6">
-                  <summary className="cursor-pointer font-display text-base font-semibold text-ink">
-                    {gaps.length} topics awaiting source information
+                <details className="group mt-10 border border-rule bg-paper p-5 sm:p-6">
+                  <summary className="flex min-h-11 cursor-pointer list-none items-center justify-between gap-3 font-display text-base font-semibold text-ink [&::-webkit-details-marker]:hidden">
+                    <span>
+                      {gaps.length} topics awaiting source information
+                    </span>
+                    <ChevronDown
+                      className="size-4 shrink-0 text-ink-muted transition-transform duration-150 group-open:rotate-180"
+                      aria-hidden="true"
+                    />
                   </summary>
                   <p className="mt-3 max-w-[65ch] text-sm leading-relaxed text-ink-body">
                     These topics are not included in search results because a
