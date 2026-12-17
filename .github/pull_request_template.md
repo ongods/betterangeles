@@ -1,9 +1,12 @@
 ## Change
 
-Describe the problem and the resulting behavior. Link the issue if there is one.
+Describe the problem and what the change does about it. Link the issue if
+there is one. For a bug fix, write `Fixes #<issue number>` and say briefly what
+caused the bug.
 
 ## Type
 
+- [ ] Bug fix
 - [ ] Content
 - [ ] Code
 - [ ] UI
@@ -25,7 +28,8 @@ Describe the problem and the resulting behavior. Link the issue if there is one.
 
 ### Code or UI (if applicable)
 
-- [ ] Behavior changes have a focused regression test.
+- [ ] Behavior changes have a focused regression test. A bug fix has a test
+      that fails without the fix.
 - [ ] Uses existing loaders, UI primitives, and design tokens; no raw hex colors.
 - [ ] Keyboard, focus, contrast, and 375px mobile layout checked for UI changes.
 

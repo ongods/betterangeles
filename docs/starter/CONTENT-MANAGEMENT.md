@@ -205,3 +205,7 @@ Other problems:
 
 Still stuck? Open an issue describing what you tried, or ask in your pull
 request.
+
+Found something wrong but do not want to edit it yourself? Open an issue and
+choose **Bug report**. The steps are in
+[STANDARDS.md](STANDARDS.md#bugs).

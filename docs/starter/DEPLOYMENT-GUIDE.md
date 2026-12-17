@@ -336,6 +336,10 @@ terraform destroy
 
 ## Environment-specific configuration
 
+Vite reads `.env.local` and `.env.production` automatically. It reads
+`.env.staging` only when you build in staging mode:
+`npm run build -- --mode staging`.
+
 ### Development Environment
 
 ```env
@@ -510,4 +514,5 @@ jobs:
 
 ---
 
-**Remember**: Always test your deployment in a staging environment before going live with production data.
+**Remember**: Test each deployment on a staging or preview site before you
+publish it to the live site.

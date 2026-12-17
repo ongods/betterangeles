@@ -1,23 +1,23 @@
-# 🏛️ Local Government Website Starter Kit
+# Local Government Website Starter Kit
 
 A modern, multilingual, and accessible website template designed specifically for local government units (LGUs) in the Philippines. Built with React, TypeScript, and Tailwind CSS.
 
-## ✨ Features
+## Features
 
-- **🌐 Multilingual Support**: English, Filipino, Cebuano, and other Philippine languages
+- **🌐 Translation-ready**: English today; Filipino, Cebuano, and other languages can be added as translation files
 - **📱 Responsive Design**: Mobile-first approach with modern UI/UX
-- **♿ Accessibility**: WCAG 2.1 compliant design
+- **♿ Accessibility**: Designed to meet WCAG 2.2 AA
 - **📝 Content Management**: YAML-based content system for easy updates
 - **🎨 Customizable**: Easy theming and branding customization
 - **⚡ Fast Performance**: Built with Vite for optimal loading speeds
 - **🔍 SEO Optimized**: Built-in SEO with react-helmet, meta tags, and Open Graph support
 
-## 🚀 Quick Start
+## Quick Start
 
 ### Prerequisites
 
 - Node.js 22.14+ (the development version is pinned in `.nvmrc`)
-- npm or yarn
+- npm (comes with Node.js)
 - Git
 
 ### Installation
@@ -46,8 +46,6 @@ A modern, multilingual, and accessible website template designed specifically fo
 
    ```bash
    npm ci
-   # or
-   yarn install
    ```
 
 5. **Run the setup script**
@@ -62,8 +60,6 @@ A modern, multilingual, and accessible website template designed specifically fo
 
    ```bash
    npm run dev
-   # or
-   yarn dev
    ```
 
 7. **Open your browser**
@@ -77,9 +73,9 @@ content. See [the development guide](docs/system/DEVELOPMENT.md) for test conven
 architecture boundaries, hooks, and the existing tools considered for this
 harness.
 
-## 📚 Documentation
+## Documentation
 
-- **[STANDARDS.md](docs/starter/STANDARDS.md)** - Contribution standards for content, code, UI, and docs (start here)
+- **[STANDARDS.md](docs/starter/STANDARDS.md)** - Contribution standards for content, code, UI, docs, and bug reports (start here)
 - **[CONTENT-GUIDE.md](docs/starter/CONTENT-GUIDE.md)** - Content standard: page anatomy, writing style, formatting, and sourcing
 - **[CONTENT-MANAGEMENT.md](docs/starter/CONTENT-MANAGEMENT.md)** - Editing content through the GitHub website, for non-technical contributors
 - **[STARTER-KIT-README.md](docs/starter/STARTER-KIT-README.md)** - Setting up and adapting the kit for your LGU
@@ -87,7 +83,7 @@ harness.
 - **[STARTER-KIT-SUMMARY.md](docs/starter/STARTER-KIT-SUMMARY.md)** - Document map and what each adopter must replace
 - **[CHANGELOG.md](CHANGELOG.md)** - Version history and release notes
 
-## 🎯 Perfect For
+## Who It Is For
 
 - **Local Government Units** (Cities, Municipalities, Provinces)
 - **Government IT Departments** looking for modern web solutions
@@ -95,46 +91,31 @@ harness.
 - **Civic Technology Organizations** building government tools
 - **Government Officials** wanting professional online presence
 
-## ⚡ Quick Setup (3-5 hours to live website)
+## From Fork to Live Website
 
-1. **Fork & Clone** (5 minutes)
-   - Fork the repository on GitHub (click "Fork" at https://github.com/iyanski/betterlocalgov)
-   - Clone your fork:
+1. **Install** (about 20 minutes): follow the [Quick Start](#quick-start)
+   above, including `npm run setup`.
 
-   ```bash
-   git clone https://github.com/YOUR-USERNAME/betterlocalgov.git
-   cd betterlocalgov
-   git remote add upstream https://github.com/iyanski/betterlocalgov.git
-   npm install
-   ```
-
-   Replace `YOUR-USERNAME` with your GitHub username.
-
-2. **Configure Your Government** (15 minutes)
-
-   ```bash
-   npm run setup
-   # Interactive setup guides you through configuration
-   ```
-
-3. **Customize Content** (2-4 hours)
+2. **Customize Content** (several hours to days, depending on how many pages
+   you can source)
    - Edit service information in `content/services/`
    - Add government department info in `content/government/`
    - Update contact information and branding
+   - Follow [STARTER-KIT-README.md](docs/starter/STARTER-KIT-README.md) step by step
 
-4. **Deploy to Production** (15 minutes)
+3. **Deploy to Production** (about 15 minutes)
    - Connect to Vercel for free hosting
    - Set up custom domain (optional)
    - Your website is live!
 
-## 🌟 What Makes This Different
+## What Makes This Different
 
 ### **Built for Philippine LGUs**
 
-- **Multilingual**: English, Filipino, Cebuano, and other local languages
+- **Translation-ready**: Built to add Filipino, Cebuano, and other local languages
 - **Local Context**: Designed for Philippine government structure
 - **Cultural Sensitivity**: Respects local customs and practices
-- **Accessibility**: WCAG 2.1 compliant for all citizens
+- **Accessibility**: Designed to meet WCAG 2.2 AA for all residents
 
 ### **Non-Technical Friendly**
 
@@ -150,11 +131,14 @@ harness.
 - **SEO Ready**: Built-in search engine optimization
 - **Secure**: Modern security best practices
 
-## 🛠️ Development
+## Development
 
 ### Available Scripts
 
 - `npm run dev` - Start development server
+- `npm run check` - Run formatting, lint, type, test, and content checks
+- `npm run check:ci` - Run every check plus the production build (run before review)
+- `npm test` - Run the tests once
 - `npm run build` - Build for production
 - `npm run preview` - Preview production build
 - `npm run lint` - Run ESLint
@@ -166,32 +150,38 @@ harness.
 
 ```
 content/
-├── government/         # Government section markdown & YAML
-│   └── departments/    # Department pages (executive, legislative, etc.)
-└── services/           # Services section markdown & YAML
+├── site/               # Category lists (services.yaml, government.yaml) and city data
+├── government/         # Government pages: one folder per category
+├── services/           # Service guides: one folder per category
+└── reference/          # Saved source evidence (never edit)
 
 src/
-├── components/         # Reusable UI components
-│   ├── home/           # Home page components
-│   ├── layout/         # Layout components (Navbar, Footer)
-│   └── ui/             # Basic UI components
-├── data/               # YAML configuration (services.yaml, government.yaml)
+├── components/         # UI components
+│   ├── home/           # Home page sections
+│   ├── layout/         # Navbar and footer
+│   ├── sections/       # Other page sections
+│   └── ui/             # Reusable building blocks (Section, Heading, Text, ...)
+├── data/               # Content loading (yamlLoader), navigation, curated data
+├── hooks/              # Shared React hooks
 ├── i18n.ts             # i18next setup (translations: public/locales)
-├── lib/                # Utility functions (markdownLoader, yamlLoader)
+├── lib/                # Shared utilities (markdownLoader, feeds, tables)
 ├── pages/              # Page components (Home, Services, Government, Document)
 └── types/              # TypeScript type definitions
 ```
 
-## 👥 Contributors
+The full structure is in
+[STARTER-KIT-README.md](docs/starter/STARTER-KIT-README.md#project-structure).
+
+## Contributors
 
 - **[iyanski](https://github.com/iyanski)** — Project creator and maintainer
 - **[Nicu Listana](https://github.com/niculistana)** — Contributor
 
-## 🤝 Contributing
+## Contributing
 
 We welcome contributions from everyone! Whether you're a developer, government official, or community member, there are many ways to help improve this project.
 
-### 🌟 For Non-Technical Contributors
+### For Non-Technical Contributors
 
 **No coding experience required!** You can contribute valuable content and improvements using GitHub's web interface.
 
@@ -207,6 +197,7 @@ We welcome contributions from everyone! Whether you're a developer, government o
 - **🌐 Translations**: Help translate content to Filipino, Cebuano, or other local languages
 - **📋 Service Information**: Add details about government services, requirements, and processes
 - **🔍 Content Review**: Check for accuracy, clarity, and completeness
+- **🐛 Bug Reports**: Tell us about wrong information or anything that does not work ([how to report a bug](docs/starter/STANDARDS.md#bugs))
 - **💡 Suggestions**: Propose new features or improvements
 
 #### How to Contribute (No Git Required)
@@ -222,9 +213,11 @@ We welcome contributions from everyone! Whether you're a developer, government o
    - Add new information, fix errors, or improve clarity
 
 3. **Save your changes**:
-   - Write a brief description of what you changed
-   - Click "Commit changes"
-   - Your changes will be reviewed and merged
+   - Click "Commit changes..." and write a brief description of what you changed
+   - Choose "Create a new branch for this commit and start a pull request"
+   - A reviewer checks your change before it goes live
+
+   [CONTENT-MANAGEMENT.md](docs/starter/CONTENT-MANAGEMENT.md) explains each step in detail.
 
 #### Content Types You Can Edit
 
@@ -234,7 +227,7 @@ We welcome contributions from everyone! Whether you're a developer, government o
 - **Process Steps**: Step-by-step instructions for government services
 - **Translations**: Help make content available in local languages
 
-### 👨‍💻 For Technical Contributors
+### For Technical Contributors
 
 #### Content Contributors (Basic Technical)
 
@@ -243,7 +236,7 @@ We welcome contributions from everyone! Whether you're a developer, government o
 3. **Add upstream remote**: `git remote add upstream https://github.com/iyanski/betterlocalgov.git`
 4. **Create a content branch**: `git checkout -b content/update-health-services`
 5. **Edit content files** in `content/`
-6. **Test your changes**: `npm run dev`
+6. **Test your changes**: preview with `npm run dev`, then run `npm run check`
 7. **Submit a pull request** to the original repository
 
 #### Developers
@@ -251,9 +244,9 @@ We welcome contributions from everyone! Whether you're a developer, government o
 1. **Fork the repository** on GitHub (click "Fork" at https://github.com/iyanski/betterlocalgov)
 2. **Clone your fork**: `git clone https://github.com/YOUR-USERNAME/betterlocalgov.git`
 3. **Add upstream remote**: `git remote add upstream https://github.com/iyanski/betterlocalgov.git`
-4. **Create a feature branch**: `git checkout -b feature/new-component`
+4. **Create a branch**: `git checkout -b feat/new-component` (use `fix/...` for a bug fix)
 5. **Make your changes**
-6. **Run tests**: `npm run lint && npm run build`
+6. **Run all checks**: `npm run check:ci`
 7. **Submit a pull request** to the original repository
 
 #### Keeping Your Fork Updated
@@ -276,7 +269,7 @@ git push origin main
 
 **Best Practice**: Always sync your fork before creating a new branch for contributions.
 
-### 📋 Contribution Guidelines
+### Contribution Guidelines
 
 #### Content Guidelines
 
@@ -288,13 +281,13 @@ git push origin main
 
 #### Technical Guidelines
 
-- Follow existing code style and patterns
-- Test your changes thoroughly
+- Follow [STANDARDS.md](docs/starter/STANDARDS.md) and existing code patterns
+- Add a test for every behavior change, and run `npm run check:ci`
 - Update documentation when needed
 - Ensure mobile responsiveness
 - Maintain accessibility standards
 
-### 🎯 Priority Areas for Contribution
+### Priority Areas for Contribution
 
 1. **Content Accuracy**: Update outdated information, fix errors
 2. **Localization**: Translate content to Filipino, Cebuano, and other Philippine languages
@@ -302,18 +295,19 @@ git push origin main
 4. **User Experience**: Improve clarity and ease of use
 5. **Accessibility**: Ensure content is accessible to all citizens
 
-### 🆘 Need Help?
+### Need Help?
 
 - **For Contribution Rules**: Read [STANDARDS.md](docs/starter/STANDARDS.md)
 - **For Content Questions**: Check [CONTENT-MANAGEMENT.md](docs/starter/CONTENT-MANAGEMENT.md)
-- **For Technical Issues**: Open an issue on GitHub
+- **Found a Bug?**: Open an issue and choose "Bug report" ([steps](docs/starter/STANDARDS.md#bugs))
+- **For Technical Questions**: Open an issue on GitHub
 - **For General Questions**: Contact the project maintainers
 
-### 🏆 Recognition
+### Recognition
 
 All contributors are recognized in our project documentation. Your contributions help make government services more accessible to all citizens!
 
-## 📄 License
+## License
 
 This project is licensed under the Creative Commons Zero (CC0) License - see the [LICENSE](LICENSE) file for details.
 
@@ -324,7 +318,7 @@ This project is licensed under the Creative Commons Zero (CC0) License - see the
 - **Maximum Reusability**: Anyone can use, modify, and distribute freely
 - **No Attribution Required**: Though attribution is appreciated
 
-## 🙏 Acknowledgments
+## Acknowledgments
 
 - Built with [React](https://reactjs.org/)
 - Styled with [Tailwind CSS v4](https://tailwindcss.com/)

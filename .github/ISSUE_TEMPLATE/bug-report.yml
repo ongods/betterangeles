@@ -1,0 +1,81 @@
+name: Bug report
+description: Report wrong information, a broken page, a display or accessibility problem, or a failing check.
+title: '[Bug]: '
+labels: ['bug']
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for reporting a problem. The full bug workflow is in
+        `docs/starter/STANDARDS.md` under "Bugs".
+
+        **Do not use this form for security problems or leaked personal
+        data.** Contact a maintainer privately instead.
+
+        Search the open issues first. If the bug is already reported, add a
+        comment there instead.
+  - type: input
+    id: summary
+    attributes:
+      label: Summary
+      description: One sentence. What is wrong, and where?
+      placeholder: The marriage license page lists the wrong fee.
+    validations:
+      required: true
+  - type: dropdown
+    id: type
+    attributes:
+      label: Type of bug
+      options:
+        - Wrong information (fee, requirement, office, schedule, or contact)
+        - Broken page, link, or download
+        - Display or accessibility problem
+        - Developer problem (check, test, build, or script)
+    validations:
+      required: true
+  - type: input
+    id: location
+    attributes:
+      label: Where it happens
+      description: The page address (URL) or the file path.
+      placeholder: /services/civil-documents/apply-for-marriage-license
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Numbered steps someone else can follow to see the bug.
+      placeholder: |
+        1. Open the page above on a phone.
+        2. Scroll to "Fees".
+        3. Compare the fee with the official Citizen's Charter.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected
+      description: What should have happened, or what the official source says.
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: What happened
+      description: What happened instead. Copy any error message as text.
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: Device and browser
+      description: Not needed for wrong information.
+      placeholder: Android phone, Chrome
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence (optional)
+      description: >-
+        A screenshot, or for wrong information a link to the official source.
+        Remove personal information such as phone or ID numbers first.

@@ -11,9 +11,15 @@ follow it. Where a rule is checked automatically, the check is named.
   [content/README.md](../../content/README.md).
 - **Code, UI, and pull request rules:** see [STANDARDS.md](STANDARDS.md).
 
-The words **must**, **must not**, and **should** are used as in RFC 2119: _must_
-rules block a merge; _should_ rules need a reason in the pull request when
-broken.
+**Must** and **must not** are requirements: a page that breaks one is not
+merged. **Should** is the expected practice: if you break a _should_ rule,
+explain why in the pull request.
+
+**Content QA** is the automatic check that runs on every pull request (and
+locally with `npm run qa:content`). Rules it checks are marked below.
+
+Found a mistake on a published page but do not want to fix it yourself?
+[Report it as a bug](STANDARDS.md#bugs).
 
 ## 1. Principles
 
@@ -28,8 +34,8 @@ broken.
    plainly (see [Section 6](#6-stating-gaps)).
 4. **Resident first.** Write for a resident with no government background, on a
    phone, in a hurry. Lead with what to do and where to go.
-5. **Dated provenance.** Every page says when its sources were published or
-   retrieved, and lists them.
+5. **Show sources and dates.** Every page lists its sources and says when
+   they were published or retrieved.
 
 ## 2. Files and naming
 
@@ -108,10 +114,14 @@ Every service guide and government office page has this shape, in this order:
    those the evidence supports. Do not keep an empty heading.
 5. **Sources (must).** `## Sources` is the last section of the page.
 
-Content QA checks this structure on every service guide: exactly one `#`
-title, no skipped heading levels, no formatting, links, or emoji in headings,
-no `---` rules, and the provenance rules above (a dated source note followed
-by `## Sources` last, or the referral pattern below).
+Content QA checks this structure on every service guide:
+
+- exactly one `#` title;
+- no skipped heading levels;
+- no formatting, links, or emoji in headings;
+- no `---` rules;
+- a dated source note, with `## Sources` as the last section (or the referral
+  pattern below).
 
 ### Standard section headings
 
