@@ -8,17 +8,19 @@
 - **Civic portal layout & task architecture:** [BetterSolano.org](https://bettersolano.org/) + BetterAngeles Planning Document (`layout` tab, Nov 7 snapshot)
 - **Color identity:** Official Angeles City Government portal ([angelescity.gov.ph](https://angelescity.gov.ph/))
 
+**How to use this document:** read Section 1 for the ideas behind the design. Before you build or restyle anything, find its rules here: colors (Section 2), corners and shadows (Section 3), text (Section 4), spacing (Section 5), components (Section 6), and the accessibility checks every page must pass (Section 7). The exact values in the tables are what the code uses; copy them, do not approximate them. If something you need is missing, add it to this document in the same change.
+
 ---
 
 ## 1. Design Philosophy & Guiding Principles
 
-BetterAngeles is a **civic utility**, not a consumer marketing site. Citizens arrive with a concrete task—renewing a business permit, verifying civil registry requirements, finding an office, or checking public records—often on mobile devices and variable connections.
+BetterAngeles is a **public service tool**, not a marketing site. People come to do one thing, such as renew a business permit, check what a civil registry request needs, find an office, or look up a public record. Many use a phone on a slow connection.
 
-1. **Broadsheet & Official Form Rigidity:** Structure comes from crisp `1px` hairline rules, flat color bands, typographic hierarchy, and predictable spatial rhythm—never soft drop shadows, decorative gradients, or pill-heavy SaaS styling.
-2. **Task-First Information Architecture:** Organize around what residents and businesses need to do (_Apply, Verify, Locate, Check_) before internal bureaucracy. Front-load answers, requirements, and official portal destinations.
-3. **Color Restraint & Authority:** Most of every page is stark Paper White (`#FFFFFF`) and high-contrast Slate/Obsidian Ink (`#1E293B` / `#111111`). Angeles Crimson (`#D20404` / `#B40404`) is reserved for institutional identity, primary actions, active navigation states, and links.
-4. **Honest Data & Explicit Provenance:** Never fabricate live weather, active emergency alerts, verified coordinates, or budgets. Every statistic, live feed, and public record carries its source, date, or explicit unavailable state.
-5. **Accessible & Fast by Default:** WCAG 2.2 Level AA is the baseline floor for every component and page—covering contrast, keyboard operability, touch-target sizing, and reduced-motion support.
+1. **Look like a newspaper or an official form:** Build structure from thin `1px` lines, flat blocks of color, clear heading sizes, and even spacing. Do not use soft shadows, gradients, or rounded "pill" shapes.
+2. **Start with the task:** Organize pages around what residents and businesses need to do (_Apply, Verify, Locate, Check_), not around how the government is organized. Put answers, requirements, and links to official portals first.
+3. **Use color sparingly:** Most of every page is white (`#FFFFFF`) with dark text (`#1E293B` / `#111111`). Angeles Crimson (`#D20404` / `#B40404`) is only for the site's identity, the main action, the current menu item, and links.
+4. **Be honest about data:** Never make up live weather, emergency alerts, map locations, or budgets. Every number, live feed, and public record shows its source and date, or says plainly that it is not available.
+5. **Accessible and fast by default:** Every component and page meets WCAG 2.2 Level AA (the international accessibility standard): enough contrast, full keyboard use, large enough touch targets, and less motion for people who ask for it.
 
 ---
 
@@ -71,7 +73,7 @@ Shared `.notice` classes: `.notice` (default neutral info), `.notice-info`, `.no
 
 ## 3. Shape, Rigidness & Elevation
 
-This system uses a strict **two-tier geometric contract**: architectural sharpness for layout structure, paired with subtle micro-rounding exclusively on interactive controls and transient overlays.
+There are two kinds of corners. Layout pieces (sections, cards, panels, tables) have **square corners**. Things you can click or type in, and pop-ups that appear over the page, have **slightly rounded `2px` corners**. The table below lists each case.
 
 | Surface Class                                                                                                                | Border Radius               | Border Rule                                                                        | Shadow                                                                     |
 | :--------------------------------------------------------------------------------------------------------------------------- | :-------------------------- | :--------------------------------------------------------------------------------- | :------------------------------------------------------------------------- |
@@ -86,13 +88,13 @@ This system uses a strict **two-tier geometric contract**: architectural sharpne
 - No `rounded-lg`, `rounded-xl`, `rounded-2xl`, or `rounded-full` pills on cards, panels, buttons, inputs, or filter tags.
 - No drop shadows on static cards or hero panels.
 - No background gradients on headers, heroes, buttons, or cards.
-- No decorative hover lifts (`-translate-y-1`) or bounce animations. Hover communicates via crisp border darkening, hairline crimson top/left accent, or clean surface tint shift (`transition-colors duration-150`).
+- No hover effects that lift an element (`-translate-y-1`), and no bounce animations. To show hover, darken the border, add a thin crimson line on the top or left, or tint the background (`transition-colors duration-150`).
 
 ---
 
 ## 4. Typography System
 
-Three typefaces with non-overlapping roles, loaded with `display=swap` and clean system fallbacks so low-bandwidth devices remain readable immediately.
+The site uses three typefaces, each with its own job. They load with `display=swap` and fall back to system fonts, so text is readable right away on slow connections.
 
 ### 4.1 Font Stacks
 
@@ -216,7 +218,7 @@ Three typefaces with non-overlapping roles, loaded with `display=swap` and clean
 
 ### 6.6 Honest System States
 
-Loading (`<Suspense>` fallback, feed/catalog loading), empty search results, feed/network errors, and dated or unverified data states use the same rigid broadsheet `.notice` and bordered panel components as populated states—never unstyled plain `<p>` dumps.
+Every page must look finished in all of its states, not only when data is present. Show loading (`<Suspense>` fallback, feed or catalog loading), no search results, feed or network errors, and old or unconfirmed data with the same `.notice` and bordered panel components used elsewhere. Never show a plain, unstyled `<p>` message.
 
 ---
 

@@ -10,6 +10,7 @@ replace, and which document to read for each task. For step-by-step setup, see
 | ---------------------------------------------- | ------------------------------------------- |
 | [STARTER-KIT-README.md](STARTER-KIT-README.md) | Set up and adapt the kit for your LGU       |
 | [STANDARDS.md](STANDARDS.md)                   | Make any change: content, code, UI, or docs |
+| [STANDARDS.md](STANDARDS.md#bugs)              | Report or fix a bug                         |
 | [CONTENT-GUIDE.md](CONTENT-GUIDE.md)           | Write or review a page                      |
 | [CONTENT-MANAGEMENT.md](CONTENT-MANAGEMENT.md) | Edit content through the GitHub website     |
 | [DEPLOYMENT-GUIDE.md](DEPLOYMENT-GUIDE.md)     | Publish the site                            |

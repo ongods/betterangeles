@@ -1,71 +1,32 @@
-# Typography System
+# src/lib
 
-This directory contains the configurable typography system for markdown content rendering.
+This folder holds shared helpers: loading and displaying Markdown pages,
+reading the live city feeds, and small utilities. Pages and components use
+them; they must not import pages or composed site sections.
 
-## Features
+## Files
 
-- **Configurable Themes**: Create custom typography themes with specific styling for each markdown element
-- **Theme Switching**: Live theme switching with a dropdown selector
-- **Tailwind Integration**: All themes use Tailwind CSS classes for consistent styling
-- **Type Safety**: Full TypeScript support with proper type definitions
+| File                     | What it does                                                                             |
+| ------------------------ | ---------------------------------------------------------------------------------------- |
+| `markdownLoader.ts`      | Loads a page's Markdown and optional companion JSON, and fills in `{PLACEHOLDER}` values |
+| `markdownComponents.tsx` | Maps each Markdown element (heading, list, table, link) to a styled React element        |
+| `typographyThemes.ts`    | The design-system classes used for each Markdown element                                 |
+| `TableWithToggle.tsx`    | Shows Markdown tables with a Table / List switch for small screens                       |
+| `tableData.ts`           | Reads rows and columns from a Markdown table                                             |
+| `cityFeed.ts`            | Loads events and news from the official city website                                     |
+| `contacts.ts`            | Formats contact text and builds phone links                                              |
+| `serviceResultsUrl.ts`   | Rebuilds the service search address when going back to results                           |
+| `utils.ts`               | Small shared helpers (`cn` for class names, date formatting, text shortening)            |
 
-## Usage
+Each `*.test.ts` or `*.test.tsx` file tests the module with the same name.
 
-### Basic Usage
+## Markdown styling
 
-```tsx
-import Document from './pages/Document';
+There is one typography theme, `default`, in `typographyThemes.ts`. Its
+classes follow the type scale and color tokens in
+[DESIGN-SYSTEM.md](../../docs/system/DESIGN-SYSTEM.md). To change how
+Markdown looks, edit that theme; do not add raw colors or a second theme
+without updating the design system first.
 
-// Use default theme
-<Document />
-
-// Use specific theme
-<Document theme="government" />
-```
-
-### Available Themes
-
-1. **Default**: Clean, modern styling with good readability
-2. **Government**: Formal, structured styling suitable for official documents
-3. **Minimal**: Clean, minimal styling with light typography
-
-### Creating Custom Themes
-
-```typescript
-import { TypographyTheme } from './typographyThemes';
-
-const customTheme: TypographyTheme = {
-  name: 'custom',
-  components: {
-    h1: 'text-4xl font-bold text-blue-900 mb-6',
-    h2: 'text-3xl font-semibold text-blue-800 mb-4',
-    p: 'text-gray-700 mb-4 leading-relaxed',
-    // ... other components
-  },
-};
-```
-
-### Theme Configuration
-
-Each theme can customize the following elements:
-
-- **Headings**: h1, h2, h3, h4, h5, h6
-- **Text**: p, strong, em
-- **Lists**: ul, ol, li
-- **Code**: code, pre
-- **Links**: a
-- **Quotes**: blockquote
-- **Tables**: table, thead, tbody, tr, th, td
-- **Other**: hr
-
-### Adding New Themes
-
-1. Create your theme configuration in `typographyThemes.ts`
-2. Add it to the `typographyThemes` object
-3. The theme will automatically appear in the theme selector
-
-## Components
-
-- `typographyThemes.ts`: Theme definitions and utilities
-- `markdownComponents.tsx`: ReactMarkdown component mapping
-- `markdownLoader.ts`: Markdown content loading utilities
+See [DEVELOPMENT.md](../../docs/system/DEVELOPMENT.md) for architecture and
+testing rules.

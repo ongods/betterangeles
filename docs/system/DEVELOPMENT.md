@@ -1,5 +1,10 @@
 # Development and quality harness
 
+This guide is for developers. It explains how to check your work, how the code
+is organized, and how to write tests. The **quality harness** is the set of
+automatic checks (formatting, lint, types, tests, and content QA) that every
+change must pass.
+
 Use Node.js 22.14.0 from `.nvmrc`, then run `npm ci`. In Windows PowerShell,
 use `npm.cmd` if the execution policy blocks `npm.ps1`.
 
@@ -9,7 +14,8 @@ use `npm.cmd` if the execution policy blocks `npm.ps1`.
    Agent procedures (workflow, review, refactoring, testing, security, and
    ADRs) live in `.agents/skills/`.
 2. Follow the existing module and content conventions. Keep changes focused.
-3. Add a regression test when application behavior changes.
+3. Add a regression test when application behavior changes. When fixing a
+   bug, follow the [bug workflow](../starter/STANDARDS.md#bugs).
 4. Run `npm run check` while working and `npm run check:ci` before review.
 
 | Command                             | What it checks                                                                                                      |
@@ -24,19 +30,25 @@ use `npm.cmd` if the execution policy blocks `npm.ps1`.
 | `npm run format`                    | Apply the repository's Prettier style                                                                               |
 | `npm run qa:content`                | Curated content, links, reference integrity, and downloads                                                          |
 
-Checks stop on the first failure. Fix that failure and rerun the command.
-`check:ci` rebuilds before checking `dist`; do not validate stale build output.
-The harness does not need credentials, a running dev server, or network access
-after dependencies are installed. CI uses a clean environment without `.env.local`.
+Checks stop at the first failure. Fix that failure and run the command again.
 
-Pre-commit runs ESLint and Prettier on staged code and formats staged YAML,
-Markdown, JSON, CSS, and HTML. Pre-push runs the local checks. GitHub Actions
-runs the full `check:ci` command on Linux and Windows for pushes and pull requests.
-Running `npm ci` installs the hooks through the existing Husky prepare script.
+- `check:ci` rebuilds the site before it checks `dist`, so it never checks an
+  old build.
+- After `npm ci`, the checks need no passwords, no running dev server, and no
+  network access.
+- CI runs in a clean environment without `.env.local`.
+
+Git hooks run some checks for you. `npm ci` installs them (through Husky).
+
+- **Before each commit:** ESLint and Prettier run on the files you staged.
+- **Before each push:** `npm run check` runs.
+- **On GitHub:** `npm run check:ci` runs on Linux and Windows for every push
+  and pull request.
 
 ## Architecture and readability
 
-Application flow is `pages/composed components -> shared modules -> content`.
+Code depends in one direction: pages and composed components use shared
+modules, and shared modules read content.
 
 - `src/pages`: route behavior, state, and page composition.
 - `src/components/layout`, `home`, and `sections`: composed site sections.
@@ -48,72 +60,94 @@ Application flow is `pages/composed components -> shared modules -> content`.
 - `content/services` and `content/government`: publishable Markdown and indexes.
 - `content/reference`: retained evidence and source review snapshots.
 
-ESLint prevents shared modules and UI primitives from importing pages or
-composed sections. It also prevents application imports from `content/reference`.
-Use the existing loader interfaces instead of adding another content-loading
-path. Keep branching readable through early returns and small named functions;
-ESLint limits nested control flow to four levels.
+ESLint enforces these rules:
 
-Type-aware rules catch floating promises and awaiting non-promises. Await a
-promise or attach an error handler. `void` is appropriate only when the callee
-already handles rejection. Prefer explicit types at module boundaries and avoid
-casts that hide uncertain external data.
+- Shared modules and UI primitives must not import pages or composed sections.
+- Application code must not import `content/reference`.
+- Code may nest at most four levels deep. Use early returns and small named
+  functions to keep it readable.
+- Every promise is awaited or has an error handler. Use `void` only when the
+  called function already handles its own errors.
+
+Use the existing loaders instead of adding another way to load content. Give
+exported functions explicit types, and do not use type casts to hide
+uncertain data from outside the app.
 
 ## Testing changes
 
-Place focused `*.test.ts` or `*.test.tsx` files beside the behavior being tested
+Put a focused `*.test.ts` or `*.test.tsx` file beside the code it tests
 (`*.test.mjs` for modules under `scripts/`).
-Import test APIs from `vitest`; globals are intentionally disabled. The test
-configuration shares the application Vite configuration so raw Markdown, YAML,
-JSON, and dynamic content imports are exercised through the same transforms.
-The default environment is Node, so these tests do not claim browser or
-accessibility coverage.
 
-Existing tests cover metadata with LF/CRLF line endings, optional JSON,
-JSON/environment interpolation precedence, missing documents, service index
-registration, government loading, unknown categories, and cache reuse. The
-existing content QA command checks real pages, page structure and dated
-provenance (`scripts/qa-page-structure.mjs`), local links, reference hashes,
-directory entries, and PDFs. Its `--build` mode also checks emitted page chunks,
-download bytes, and excluded reference datasets.
+- Import `describe`, `it`, and `expect` from `vitest`; they are not global.
+- Tests use the same Vite setup as the app, so Markdown, YAML, and JSON files
+  load in tests exactly as they do on the site.
+- Tests run in Node, not in a browser. They do not prove that a page works in
+  a browser or is accessible; check those by hand.
 
-Prefer assertions on returned content and behavior over implementation details
-or large snapshots. Add a failure case when fixing error handling. Keep test
-fixtures independent of current officials' names and network responses. Restore
-mocks and environment changes; Vitest does this automatically after each test.
-Focused tests (`it.only` / `describe.only`) fail in CI.
+The existing loader tests cover: Windows and Linux line endings in page
+metadata, optional companion JSON, which placeholder value wins (JSON or
+environment variable), missing documents, service index registration,
+government loading, unknown categories, and cache reuse.
 
-Government categories without registered indexes and incomplete source drafts
-already exist. The harness preserves the documented source gaps rather than
-inventing content. When adding a category, create its folder with an `index.yaml`
-(discovered automatically) and update the top-level YAML in `content/site`. A source-gap entry requires actual
-source review; do not add one merely to silence a failure.
+Content QA (`npm run qa:content`) checks the real pages: page structure and
+dated sources (`scripts/qa-page-structure.mjs`), local links, saved-evidence
+hashes, directory entries, and PDFs. With `--build` it also checks the built
+site: page files, download files, and that reference data was left out.
+
+When you write a test:
+
+- Test what the code returns or does, not how it does it. Avoid large
+  snapshots.
+- When you fix a bug, first write a test that fails because of the bug.
+- When you fix error handling, add a test for the failure case.
+- Do not depend on current officials' names or on network responses.
+- Vitest restores mocks and environment changes after each test.
+- `it.only` and `describe.only` fail in CI.
+
+Some government categories have no `index.yaml` yet, and some pages are
+unfinished drafts. These are recorded source gaps; do not invent content to
+fill them. To add a category, create its folder with an `index.yaml` (the
+loader finds it automatically) and add it to the category YAML in
+`content/site`. Only add a source-gap record after a real source review, never
+just to make a check pass.
 
 ## Formatting and saved evidence
 
-Prettier follows `.prettierrc` and `.editorconfig`. `.gitattributes` keeps text
-line endings consistent across Windows and Linux; binary downloads remain binary.
-`content/reference` is excluded from formatting and linting because saved source
-evidence, review snapshots, and their recorded hashes must retain their bytes.
-Published content and application code remain checked.
+Prettier follows `.prettierrc` and `.editorconfig`. `.gitattributes` keeps
+line endings the same on Windows and Linux and leaves binary files untouched.
 
-The November planning import adds a separate immutable Google Doc snapshot and
-publication inventory under `content/reference/angeles-city`. The offline
-`scripts/import-angeles-planning.mjs` produces curated records in
-`content/site/city.json`; it does not make reference evidence a runtime dependency.
-`scripts/qa-angeles-planning.mjs` is included in content QA and checks source
-identifiers, canonical barangay rows, snapshot integrity, inventory consistency,
-and planning-evidence exclusion from the build.
+`content/reference` is not formatted or linted. It holds saved source evidence
+whose recorded hashes must match byte for byte, so even a whitespace change
+would break it. All published content and application code are still checked.
 
-Culture and events loads the official city's public Events Calendar and
-WordPress news APIs directly in the browser. Requests omit credentials, bypass
-the browser cache, and time out after 15 seconds. The page refreshes on visit,
-every five minutes while visible, when it regains focus, and on manual refresh.
-An unavailable feed does not hide the other feed; an earlier successful response
-is labeled with its last successful update if refresh fails. There is no static
-event fallback. The city currently allows cross-origin reads; an upstream policy
-change will show the error state and official-site link. Tests mock the feeds, so
-the quality harness remains independent of network availability.
+### Planning data
+
+The November 2026 planning import saved a Google Doc snapshot and a
+publication inventory in `content/reference/angeles-city`. These files never
+change.
+
+- `scripts/import-angeles-planning.mjs` runs offline and writes the curated
+  records to `content/site/city.json`. The app reads `city.json`, never the
+  reference files.
+- `scripts/qa-angeles-planning.mjs` runs as part of content QA. It checks
+  source IDs, barangay rows, the snapshot and inventory, and that the planning
+  evidence is left out of the build.
+
+### Live city feeds
+
+The Culture and events page loads events and news straight from the official
+city website, in the visitor's browser.
+
+- Requests send no cookies, skip the browser cache, and give up after 15
+  seconds.
+- The page refreshes when opened, every five minutes while visible, when the
+  tab regains focus, and when the visitor presses refresh.
+- If one feed fails, the other still shows. If a refresh fails, the last good
+  result stays, labeled with when it was last updated.
+- There is no saved copy of events to fall back on. If the city website stops
+  allowing these requests, the page shows its error state and a link to the
+  official site.
+- Tests use fake feed responses, so the checks never need the network.
 
 ## Existing tools considered
 
