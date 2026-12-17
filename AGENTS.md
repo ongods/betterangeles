@@ -152,25 +152,24 @@ The app uses `VITE_GOVERNMENT_NAME` (referenced in `Services.tsx`) for branding.
 
 [docs/system/DESIGN-SYSTEM.md](docs/system/DESIGN-SYSTEM.md) is the authority
 for all UI work: color tokens, shape and elevation, typography, layout and
-spacing, component specifications, accessibility (WCAG 2.2 AA), and the
-per-page quality gate. Read it before creating or restyling any component or
+spacing, component specifications, and accessibility and performance
+standards (WCAG 2.2 AA). Read it before creating or restyling any component or
 page, and follow it instead of ad-hoc styling.
 
 - Reusable primitives live in `src/components/ui/`: `Section`, `Heading`,
   `Text`, `Breadcrumbs`, `ScrollToTop`, `SourceLinks`, `ServiceSearchForm`,
   and `CityMap`. Kapwa components (for example
   `@bettergov/kapwa/card`) supply cards. Use these instead of raw HTML elements.
-- Use semantic tokens from Section 3; no raw hex colors or legacy Tailwind blue,
+- Use semantic tokens from Section 2; no raw hex colors or legacy Tailwind blue,
   `rounded-xl`, or pill classes in components. The design system is a baseline
   specification: `src/index.css` `@theme` still defines the legacy blue
   `primary` scale, so define the specified tokens there as part of the change
   that first needs them rather than adding new raw values.
-- A new or restyled component must follow its specification in Section 7 of the
-  design system; a redesigned page must pass the quality gate in Section 10.
+- A new or restyled component must follow its specification in Section 6 of the
+  design system; a redesigned page must meet the accessibility and
+  performance standards in Section 7.
 - When a component or token is missing from the design system, extend the
   design system document in the same change rather than styling locally.
-- Run multi-phase or multi-agent UI refactors by
-  [docs/system/FRONTEND-REFACTOR-ORCHESTRATION.md](docs/system/FRONTEND-REFACTOR-ORCHESTRATION.md).
 
 ### Code Style
 
