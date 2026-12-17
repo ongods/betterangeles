@@ -121,6 +121,12 @@ When adding a new government category, you must:
 - Create `content/government/{slug}/index.yaml`
 - Nothing else: `yamlLoader.ts` discovers `index.yaml` files by glob
 
+Every page must follow the content standard in
+[docs/starter/CONTENT-GUIDE.md](docs/starter/CONTENT-GUIDE.md); site-specific
+rules are in [content/README.md](content/README.md). Contribution rules for
+content, code, UI, and docs are summarized in
+[docs/starter/STANDARDS.md](docs/starter/STANDARDS.md).
+
 Markdown files are loaded dynamically via `import()` in `src/lib/markdownLoader.ts`. The title is extracted from the first `# Heading` and the description from the first paragraph.
 
 #### Companion JSON files

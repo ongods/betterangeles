@@ -1,444 +1,332 @@
-# 📝 Content Writing Guide for Local Government Websites
+# Content standard
 
-This guide helps content contributors create clear, helpful, and accessible content for local government websites.
+This is the authoritative standard for resident-facing content: service guides,
+government office pages, and their index entries. Every new or edited page must
+follow it. Where a rule is checked automatically, the check is named.
 
-## 🎯 Content Principles
+- **Who it is for:** anyone writing or reviewing content, including
+  non-technical contributors and coding agents.
+- **How to edit files:** see [CONTENT-MANAGEMENT.md](CONTENT-MANAGEMENT.md).
+- **Where the files live in this site:** see
+  [content/README.md](../../content/README.md).
+- **Code, UI, and pull request rules:** see [STANDARDS.md](STANDARDS.md).
 
-### 1. **Citizen-First Approach**
+The words **must**, **must not**, and **should** are used as in RFC 2119: _must_
+rules block a merge; _should_ rules need a reason in the pull request when
+broken.
 
-- Write for your constituents, not for government officials
-- Use simple, clear language
-- Focus on what citizens need to know and do
-- Include practical, actionable information
+## 1. Principles
 
-### 2. **Accessibility & Inclusion**
+1. **Accuracy over coverage.** Residents act on this information: they travel to
+   offices, pay fees, and miss work. A missing fact stated honestly is better
+   than a plausible fact that is wrong.
+2. **Never invent or infer.** Every name, fee, requirement, schedule, address,
+   phone number, and step must come from a source you can cite. Do not fill
+   gaps from general knowledge, another LGU's procedure, or "typical"
+   national requirements.
+3. **Say what is missing.** When the source does not publish a fact, write that
+   plainly (see [Section 6](#6-stating-gaps)).
+4. **Resident first.** Write for a resident with no government background, on a
+   phone, in a hurry. Lead with what to do and where to go.
+5. **Dated provenance.** Every page says when its sources were published or
+   retrieved, and lists them.
 
-- Use plain language (avoid jargon and acronyms)
-- Write in the language your constituents speak
-- Include multiple ways to access information
-- Consider different literacy levels
+## 2. Files and naming
 
-### 3. **Accuracy & Timeliness**
+| Item              | Rule                                                                                       |
+| ----------------- | ------------------------------------------------------------------------------------------ |
+| Category folder   | `content/services/<category-slug>/` or `content/government/<category-slug>/`               |
+| Page file         | `<page-slug>.md` in its category folder                                                    |
+| Companion data    | Optional `<page-slug>.json` with the same slug (see [Section 9](#9-placeholders))          |
+| Slugs             | Lowercase ASCII, words joined by single hyphens, no dates or LGU names unless essential    |
+| Service slugs     | Match the page name: `apply-for-a-marriage-license`, not `marriage.md` or `form-12`        |
+| Category registry | Every category is listed in `content/site/services.yaml` or `content/site/government.yaml` |
+| Page registry     | Every page is listed in its category's `index.yaml`                                        |
 
-- Verify all information before publishing
-- Include dates and update schedules
-- Provide current contact information
-- Update content regularly
+Slugs are public URLs. Do not rename a published slug without keeping the old
+URL working; treat a rename as a breaking change and say so in the pull request.
 
-## 📋 Content Structure
+### Category entry (`content/site/*.yaml`)
 
-### Department/Office Page Template
+```yaml
+categories:
+  - category: 'Health Services' # Display name, title case
+    slug: 'health-services' # Must equal the folder name
+    description: 'Health-center consultations, immunization, and health cards in <LGU name>.'
+    icon: 'Heart' # A valid Lucide React icon name
+```
+
+### Page entry (`index.yaml`)
+
+```yaml
+pages:
+  - name: 'Apply for a marriage license'
+    slug: 'apply-for-a-marriage-license'
+    description: 'Prepare the documents and seminar requirements listed by the <LGU name> Local Civil Registry.'
+```
+
+- Quote every string with single quotes.
+- `name` must equal the page title without the LGU suffix (checked by content
+  QA).
+- `description` must equal the page's first paragraph character for character
+  (checked by content QA). Keep it to one sentence of about 80–160 characters.
+
+## 3. Page anatomy
+
+Every service guide and government office page has this shape, in this order:
 
 ```markdown
-# [Department/Office Name] — [Angeles City]
+# <Name> — <LGU name>
 
-Brief description of the department, its mandate, and who it serves.
+<One-sentence description, identical to index.yaml.>
 
----
+> Based on <office or publisher> documents retrieved on <Month D, YYYY>.
+> Confirm current arrangements with the office before visiting.
 
-## About the Office
+## Where to go
 
-| Information  | Details             |
-| ------------ | ------------------- |
-| **Head**     | [Name and Position] |
-| **Location** | [Office/Building]   |
-| **Phone**    | [Phone Number]      |
-| **Email**    | [Email Address]     |
-| **Hours**    | [Operating Hours]   |
+## Eligibility and requirements
 
----
+## Steps
 
-## Mandate and Functions
+## Fees
 
-Brief statement of the legal mandate and primary functions.
+## Processing time
 
-- [Core function 1]
-- [Core function 2]
-- [Core function 3]
-
----
-
-## Key Programs and Services
-
-### [Program or Service Name]
-
-Short description of the program and who benefits from it.
-
-### [Program or Service Name]
-
-Short description of the program and who benefits from it.
-
----
-
-## Contact Information
-
-- **Address**: [Full Address with Landmarks]
-- **Phone**: [Phone Number]
-- **Email**: [Email Address]
-- **Facebook**: [Facebook Page - if available]
+## Sources
 ```
 
-### Service Page Template
+1. **Title (must).** The first line is `# <Name> — <LGU name>`, using an em dash
+   (`—`) with a space on each side. It is the only `#` heading on the page.
+2. **Description (must).** A blank line, then one sentence that matches
+   `index.yaml`. The loader uses it as the page and search description. Do not
+   start it with `>` or formatting.
+3. **Source note (must).** A blockquote giving the source and its full date
+   (`Month D, YYYY`). Add further dated blockquotes for later notices that change what the page says,
+   for example `> **Schedule update (October 15, 2026):** ...`.
+4. **Body sections.** Use the standard headings below, in this order, and only
+   those the evidence supports. Do not keep an empty heading.
+5. **Sources (must).** `## Sources` is the last section of the page.
+
+Content QA checks this structure on every service guide: exactly one `#`
+title, no skipped heading levels, no formatting, links, or emoji in headings,
+no `---` rules, and the provenance rules above (a dated source note followed
+by `## Sources` last, or the referral pattern below).
+
+### Standard section headings
+
+| Heading                           | Contains                                                  |
+| --------------------------------- | --------------------------------------------------------- |
+| `## Where to go`                  | Office name, building and floor, days and hours, contacts |
+| `## Eligibility and requirements` | Who qualifies; documents to bring, as a list              |
+| `## Steps`                        | Numbered steps, one action each                           |
+| `## Fees`                         | Each published amount and what it covers                  |
+| `## Processing time`              | Published times, with the conditions the source states    |
+| `## Sources`                      | Every source cited on the page                            |
+
+When one page covers several procedures (for example on-time and delayed
+registration), give each procedure its own `##` section between
+`## Where to go` and `## Sources`, named after the procedure, and keep the
+requirements, fee, and time inside it.
+
+### Referral and directory pages
+
+Some pages point residents to an office or a list rather than describing one
+procedure. They may omit the source note and instead end with a dated source
+section:
 
 ```markdown
-# [Service Name] — [Angeles City]
+## Where to start
 
-Brief, clear description of what this service is and who it's for.
-
----
-
-## What You Need to Know
-
-| Information         | Details                |
-| ------------------- | ---------------------- |
-| **Where**           | [Office/Location Name] |
-| **When**            | [Schedule/Hours]       |
-| **Requirements**    | [What to bring]        |
-| **Cost**            | [Fees - if any]        |
-| **Processing Time** | [How long it takes]    |
-
----
-
-## How to Apply
-
-### Step 1: [Action]
-
-- [Specific instruction]
-- [What to bring/prepare]
-
-### Step 2: [Action]
-
-- [Specific instruction]
-- [Where to go/contact]
-
-### Step 3: [Action]
-
-- [Specific instruction]
-- [What happens next]
-
----
-
-## Requirements
-
-### Documents Needed
-
-- [ ] [Document 1] - [Where to get it]
-- [ ] [Document 2] - [Where to get it]
-- [ ] [Document 3] - [Where to get it]
-
-### Eligibility
-
-- [Who can apply]
-- [Age requirements]
-- [Residency requirements]
-- [Other qualifications]
-
----
-
-## Contact Information
-
-- **Office**: [Office Name]
-- **Address**: [Full Address with Landmarks]
-- **Phone**: [Phone Number]
-- **Email**: [Email Address]
-- **Hours**: [Operating Hours]
-- **Facebook**: [Facebook Page - if available]
-
----
-
-## Frequently Asked Questions
-
-**Q: [Common Question]**
-A: [Clear, helpful answer]
-
-**Q: [Common Question]**
-A: [Clear, helpful answer]
-
----
-
-## Related Services
-
-- [Link to related service 1]
-- [Link to related service 2]
-- [Link to related service 3]
+## Source scope
 ```
 
-## ✍️ Writing Guidelines
-
-### Language and Tone
-
-**✅ DO:**
-
-- Use active voice: "You can apply online" not "Applications can be submitted online"
-- Write in second person: "You need to bring..." not "Applicants need to bring..."
-- Use simple words: "help" not "assistance"
-- Be specific: "Bring 2 valid IDs" not "Bring identification"
-
-**❌ DON'T:**
-
-- Use government jargon: "LGU" instead of "local government"
-- Use acronyms without explanation
-- Write in third person
-- Use passive voice unnecessarily
-
-### Formatting Best Practices
-
-#### Tables
-
-Use tables for structured information:
-
-```markdown
-| Service         | Location           | Hours            | Contact |
-| --------------- | ------------------ | ---------------- | ------- |
-| Health Check-up | City Health Office | Mon-Fri, 8AM-5PM | N/A     |
-```
-
-#### Lists
-
-Use numbered lists for steps, bullet points for options:
-
-```markdown
-1. Go to the office
-2. Fill out the form
-3. Submit requirements
-
-- Option 1: Online application
-- Option 2: In-person application
-- Option 3: Mail-in application
-```
-
-#### Headings
-
-Use clear, descriptive headings:
-
-```markdown
-## How to Apply for a Business Permit
-
-## What Documents Do You Need?
-
-## Where to Get Help
-```
-
-### Content Types
-
-#### 0. Department/Office Pages
-
-- Office mandate and legal basis
-- Key officials and contact info
-- Programs and services offered
-- Links to relevant service pages
-
-#### 1. Service Information
-
-- What the service is
-- Who can use it
-- How to access it
-- What it costs
-- How long it takes
-
-#### 2. Step-by-Step Guides
-
-- Clear, numbered steps
-- What to bring to each step
-- Where to go
-- Who to contact
-- What happens next
-
-#### 3. Contact Information
-
-- Office name and location
-- Complete address with landmarks
-- Phone numbers (landline and mobile)
-- Email addresses
-- Operating hours
-- Social media (if official)
-
-#### 4. Requirements Lists
-
-- Documents needed
-- Eligibility criteria
-- Fees and costs
-- Processing times
-
-## 🔧 Dynamic Content with Placeholders
-
-Markdown pages can use `{PLACEHOLDER}` tokens for values that change between LGUs (official names, dates, etc.). Tokens are replaced at load time using a companion JSON file with the same slug.
-
-### How It Works
-
-| File             | Purpose                                                     |
-| ---------------- | ----------------------------------------------------------- |
-| `executive.md`   | Markdown content with `{MAYOR}`, `{GOVERNMENT_NAME}` tokens |
-| `executive.json` | Key-value pairs that supply the token values                |
-
-Resolution order:
-
-1. Value from the companion `.json` file
-2. `VITE_<KEY>` environment variable
-3. Token left unchanged (e.g. `{MAYOR}`)
-
-### When to Use Placeholders
-
-- Official names (mayor, vice mayor, department heads)
-- LGU name and address
-- Dates and election years
-- Any value that differs per deployment
-
-### When NOT to Use Placeholders
-
-- Narrative paragraphs and descriptions — write these directly
-- Content that changes frequently — update the markdown instead
-- Values that don't vary across deployments
-
-### Keeping JSON Files Updated
-
-When officials change, **only update the JSON file** — no need to touch the markdown:
-
-```json
-{
-  "MAYOR": "New Mayor Name",
-  "YEAR_ELECTED": "2025"
-}
-```
-
-## 🌐 Multilingual Content
-
-### Language Considerations
-
-1. **Primary Language**: Write in the language most citizens speak
-2. **Secondary Languages**: Provide translations for key information
-3. **Local Terms**: Use local names for places and services
-4. **Cultural Context**: Consider local customs and practices
-
-### Translation Guidelines
-
-- Translate meaning, not just words
-- Use local terminology
-- Test with native speakers
-- Keep formatting consistent
-- Update all languages when content changes
-
-## 📱 Mobile-Friendly Content
-
-### Formatting for Mobile
-
-- Use short paragraphs (2-3 sentences)
-- Break up long lists
-- Use bullet points and tables
-- Include clear headings
-- Test on mobile devices
-
-### Navigation
-
-- Use descriptive link text
-- Group related information
-- Provide multiple ways to find content
-- Include search functionality
-
-## 🔍 SEO and Discoverability
-
-### Keywords
-
-- Use terms citizens search for
-- Include location names
-- Use service-specific keywords
-- Avoid government jargon
-
-### Meta Information
-
-- Write clear page titles
-- Include helpful descriptions
-- Use relevant keywords
-- Update regularly
-
-## 📊 Content Quality Checklist
-
-Before publishing, verify:
-
-### Content Accuracy
-
-- [ ] All information is current and correct
-- [ ] Contact information is verified
-- [ ] Requirements are accurate
-- [ ] Procedures are up-to-date
-- [ ] Links are working
-
-### Language and Clarity
-
-- [ ] Written in plain language
-- [ ] No unnecessary jargon
-- [ ] Clear and concise
-- [ ] Appropriate for target audience
-- [ ] Free of spelling/grammar errors
-
-### Structure and Formatting
-
-- [ ] Clear headings and sections
-- [ ] Proper use of lists and tables
-- [ ] Consistent formatting
-- [ ] Mobile-friendly layout
-- [ ] Easy to scan and read
-
-### Accessibility
-
-- [ ] Alt text for images
-- [ ] Descriptive link text
-- [ ] Proper heading hierarchy
-- [ ] Good color contrast
-- [ ] Keyboard navigation friendly
-
-## 🎨 Visual Content Guidelines
+The closing section is `## Source scope`, `## Sources`, or (for a single
+source) `## Source`. It states which records the page is based on, when they
+were published or retrieved (at least the month and year), and what they do
+not cover. Content QA rejects a page that has neither a dated source note nor
+a dated closing source section. Do not use this pattern for a procedure
+guide.
+
+### Headings
+
+- Use sentence case: `## Where to go`, not `## Where To Go`.
+- Do not number headings or put emoji, links, or bold text in them.
+- Do not skip levels: `##` then `###`. Use `###` only inside a `##` section.
+- Do not use `---` horizontal rules between sections; headings already
+  separate them.
+
+## 4. Writing style
+
+- **Plain language.** Short sentences (aim for 20 words or fewer). One idea per
+  paragraph; three sentences at most.
+- **Second person, active voice, action first.** "Bring two valid IDs to the
+  Treasurer's Office," not "Applicants are required to present identification."
+- **Expand acronyms on first use** on each page: "City Social Welfare and
+  Development Office (CSWDO)". Use the short form afterwards.
+- **Quote, do not paraphrase, legal and money terms.** Copy fee names,
+  requirement names, and legal conditions exactly as the source prints them.
+  You may fix obvious typography (spacing, capitalization of a heading) but not
+  meaning.
+- **Attribute uncertain or dated facts.** "The saved charter lists..." or "The
+  October 7, 2026 report states..." when the fact may have changed.
+- **Neutral tone.** No praise of officials, campaign language, or opinions.
+  Name officials only by their official role and name.
+- **Local terms.** Use the names residents use for places and offices, and add
+  the formal name once if it differs.
+
+### Service names
+
+Name a service by what the resident does: **[action verb] + [service or
+benefit] + [for whom or why, if needed]**, in sentence case, usually 5–10
+words.
+
+| Do                                         | Do not                          |
+| ------------------------------------------ | ------------------------------- |
+| Apply for a health card for work or study  | Health Card Application Process |
+| Secure a sanitary permit for your business | Sanitary Permit Requirements    |
+| Get free family planning counseling        | LGU Family Planning Services    |
+
+Preferred verbs: Apply, Get, Request, Register, Pay, Renew, Join, Find, Report,
+Access, Receive.
+
+## 5. Formatting conventions
+
+| Item               | Write                                                      | Not                                |
+| ------------------ | ---------------------------------------------------------- | ---------------------------------- |
+| Dates in prose     | `October 7, 2026`                                          | `10/07/26`, `7 Oct`, `Oct. 7`      |
+| Dates in data/JSON | `2026-10-07` (ISO 8601)                                    | Any other form                     |
+| Days               | `Monday–Friday` (en dash)                                  | `Mon-Fri`                          |
+| Times              | `8:00 a.m.–5:00 p.m.`                                      | `8AM-5PM`, `08:00-17:00`           |
+| Money              | `₱1,500` or `₱1,500.00` exactly as the source prints it    | `PHP 1500`, `P1,500`, `1500 pesos` |
+| Free service       | "No fee is published" or the source's own wording ("free") | "Free" when the source is silent   |
+| Landline           | `(045) 123-4567`                                           | `045-1234567`, `+63451234567`      |
+| Mobile (official)  | `0917 123 4567`                                            | Personal numbers of any kind       |
+| Email              | Plain text: `office@example.gov.ph`                        | Personal addresses                 |
+| Durations          | `10 minutes`, `3 working days`, as the source states       | `10 mins`, `3d`                    |
+| Ranges             | En dash with no spaces: `18–20 years old`, `pages 3–5`     | Hyphen or "to" mixed in one page   |
+
+- **Bold** only the fact a resident acts on: an amount, a deadline, an office
+  location, a required document. Never bold whole sentences.
+- Use numbered lists for steps that happen in order; bullets for everything
+  else. End list items with a period when they are sentences.
+- Use a table only for data with two or more comparable columns (fees by
+  item, offices by barangay). Every table has a header row.
+- Use _italics_ sparingly, and not for emphasis of warnings; use a blockquote
+  for a warning or notice.
+
+### Links
+
+- Link text says where the link goes: `[office schedule advisory](...)`, never
+  `[click here](...)` or a bare URL.
+- Internal pages use root-relative paths without `.md`:
+  `/services/<category>/<slug>` and `/government/<category>/<slug>`. Linked
+  service pages must exist and be listed in their `index.yaml` (checked by
+  content QA).
+- Downloads use `/documents/<collection>/<file>.pdf`, and the file must exist
+  in `public/documents/` (checked by content QA).
+- External links go to the official source, not to a search result, shortener,
+  or tracking URL.
 
 ### Images
 
-- Use high-quality, relevant images
-- Include alt text descriptions
-- Optimize file sizes
-- Use consistent styling
-- Show real people and places when possible
+Prefer text and tables to images. When an image is necessary, give it alt text
+that states what the image shows and says, keep it under 200 KB, and do not
+put essential information only inside an image.
 
-### Icons and Graphics
+## 6. Stating gaps
 
-- Use clear, recognizable icons
-- Maintain consistent style
-- Ensure accessibility
-- Use appropriate colors
-- Test on different devices
+When a source does not publish something, say so in the section where a
+resident would look for it, then tell them what to do:
 
-## 📈 Content Performance
+- "The city has not published a fee for this service. Ask the office before you
+  go."
+- "No processing time is published."
+- "Direct telephone numbers for this office are not published in the October
+  2026 reports."
 
-### Measuring Success
+Do not remove a section only because its fact is missing if residents would
+expect it (fees, requirements, where to go). Do not guess.
 
-- Track page views and engagement
-- Monitor search queries
-- Collect user feedback
-- Analyze user journeys
-- Identify popular content
+## 7. Sources and evidence
 
-### Continuous Improvement
+### Source tiers
 
-- Regular content audits
-- User testing and feedback
-- A/B testing for important pages
-- Regular updates and maintenance
-- Staff training and development
+| Tier | Source                                                                      | Use                                                                     |
+| ---- | --------------------------------------------------------------------------- | ----------------------------------------------------------------------- |
+| T1   | The LGU's own documents: Citizen's Charter, ordinances, official pages      | Primary evidence for procedures, fees, offices, officials               |
+| T2   | National agencies (`*.gov.ph`) within their own mandate                     | Primary evidence for that agency's services                             |
+| T3   | Web archive captures of T1 or T2 pages                                      | Primary evidence, dated by the capture                                  |
+| T4   | Established news organizations                                              | Corroboration and leads; never the only source for a fee or requirement |
+| T5   | OpenStreetMap, Wikipedia, community or unofficial social media pages        | Leads only                                                              |
+| None | SEO "requirements" sites, content farms, AI summaries, other LGUs' charters | Never cite                                                              |
 
-## 🆘 Getting Help
+### Rules
 
-### Resources
+- Cite every source the page relies on in `## Sources`.
+- When two sources disagree, keep both with their dates and say they differ.
+  Do not pick one unless the newer one says it replaces the older one.
+- Do not mix facts from an older and a newer document into one statement.
+- Saved source evidence is read-only. Never edit, rename, reformat, or delete
+  saved evidence; add a new dated snapshot instead.
+- Do not list a page in `index.yaml` until it can be written from sources.
+  Pages already listed without a source are recorded as known source gaps in
+  the site's source manifest; that record changes only after a real source
+  review, never to make a check pass.
 
-- **Style Guide**: Follow this guide for consistency
-- **Templates**: Use provided templates for new content
-- **Examples**: Review existing content for reference
-- **Training**: Attend content writing workshops
+### Sources section format
 
-### Support
+One list item per source, with title, publisher, and the published or
+retrieved date:
 
-- **Content Team**: Contact your content team for guidance
-- **Technical Support**: Get help with technical issues
-- **Review Process**: Submit content for review before publishing
-- **Feedback**: Share feedback and suggestions
+```markdown
+## Sources
 
----
+- [Issuance of Marriage License (Citizen's Charter, retrieved August 11, 2026)](https://example.gov.ph/charter.pdf)
+- Business permit: [saved PDF](/documents/<collection>/001-business-permit.pdf) · [official PDF](https://example.gov.ph/permit.pdf) · [source page](https://example.gov.ph/charter)
+```
 
-**Remember**: Good content helps citizens access government services more easily. Take time to write clearly and test with real users.
+## 8. Privacy and safety
+
+- Publish only officials' names, official roles, and official office contacts.
+- Never publish personal mobile numbers, personal email addresses, home
+  addresses, or details about private individuals, even if a source shows them.
+- Do not publish anything residents could mistake for an official form,
+  receipt, or payment channel. Link to the official one instead.
+- Files in `public/` are published as-is. Put only resident-facing documents
+  there, and check them for personal data first.
+
+## 9. Placeholders
+
+A page may use `{PLACEHOLDER}` tokens for values that differ per deployment,
+such as officials' names. Values resolve from the companion `<slug>.json`, then
+from a `VITE_<KEY>` environment variable; otherwise the token stays visible.
+
+- Use uppercase snake case: `{MAYOR}`, `{YEAR_ELECTED}`.
+- Use placeholders only on government office pages, for values that change
+  with an election or deployment. Write everything else directly.
+- Service guides must not contain placeholders (checked by content QA).
+- When an official changes, update the JSON file only.
+
+## 10. Translations
+
+English is the source language. A translated page must match the English page
+in facts, dates, and sources; translate meaning, not word for word, and keep
+office names, fees, and document names exactly as the source prints them.
+Interface text lives in `public/locales/<lang>/common.json`.
+
+## 11. Review checklist
+
+Copy this into the pull request for content changes.
+
+- [ ] Title is `# <Name> — <LGU name>` and `<Name>` matches `index.yaml`.
+- [ ] First paragraph matches the `index.yaml` description exactly.
+- [ ] A dated source note follows the description.
+- [ ] Standard headings, in order, sentence case, with `## Sources` last.
+- [ ] Every fact traces to a cited T1–T3 source (T4 only as corroboration).
+- [ ] Missing facts are stated as missing, not guessed.
+- [ ] Dates, money, times, and phone numbers follow Section 5.
+- [ ] Acronyms are expanded on first use.
+- [ ] Link text is descriptive; internal links and downloads resolve.
+- [ ] No personal data, no placeholders in service guides, no other LGU's text.
+- [ ] `npm run check` passes (includes content QA).

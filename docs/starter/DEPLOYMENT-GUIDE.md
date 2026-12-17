@@ -1,8 +1,10 @@
-# 🚀 Deployment Guide for Local Government Websites
+# Deployment guide
 
-This guide covers deploying your local government website to various platforms, with a focus on Vercel (recommended) and other alternatives.
+This guide explains how to publish the site on Vercel (recommended) or another static host, and which settings each host needs. Replace every `<placeholder>` with your LGU's values.
 
-## 🌟 Recommended: Deploy to Vercel
+Before any deployment, `npm run check:ci` must pass on the commit you deploy. Use the Node.js version in `.nvmrc` and install with `npm ci`.
+
+## Recommended: Vercel
 
 Vercel is the recommended platform for local government websites because it offers:
 
@@ -15,15 +17,8 @@ Vercel is the recommended platform for local government websites because it offe
 
 ### Step 1: Prepare Your Repository
 
-1. **Push to GitHub**
-
-   ```bash
-   git add .
-   git commit -m "Initial commit"
-   git push origin main
-   ```
-
-2. **Ensure your repository is public** (required for free Vercel hosting)
+1. **Merge your changes to `main` through a pull request** with passing checks.
+2. **Confirm the repository is accessible** to your Vercel account (public repositories work on the free plan).
 
 ### Step 2: Connect to Vercel
 
@@ -41,20 +36,20 @@ In your Vercel project dashboard:
 2. **Add the following variables:**
 
 ```env
-VITE_GOVERNMENT_NAME=Angeles City
-VITE_GOVERNMENT_TYPE=City
-VITE_REGION=Region III
-VITE_PROVINCE=Pampanga
-VITE_WEBSITE_URL=https://your-project.vercel.app
-VITE_CONTACT_EMAIL=info@www.angelescity.gov.ph/
-VITE_CONTACT_PHONE=N/A
-VITE_FACEBOOK_URL=https://facebook.com/your-government
-VITE_TWITTER_URL=https://twitter.com/your-government
-VITE_INSTAGRAM_URL=https://instagram.com/your-government
-VITE_YOUTUBE_URL=https://youtube.com/your-government
-VITE_SITE_DESCRIPTION=Official website of Angeles City/Municipality
-VITE_SITE_KEYWORDS=government, local government, services, your city
+VITE_GOVERNMENT_NAME=<LGU name>
+VITE_GOVERNMENT_TYPE=<City or Municipality>
+VITE_REGION=<Region>
+VITE_PROVINCE=<Province>
+VITE_WEBSITE_URL=https://<your-domain>
+VITE_CONTACT_EMAIL=<official office email>
+VITE_CONTACT_PHONE=<official office phone>
+VITE_SITE_DESCRIPTION=<One-sentence site description>
+VITE_SITE_KEYWORDS=<comma-separated keywords>
 ```
+
+`env.example` lists every supported variable, including optional social media,
+analytics, and map settings. All `VITE_` values are compiled into the public
+site: never put secrets in them.
 
 ### Step 4: Deploy
 
@@ -65,11 +60,11 @@ VITE_SITE_KEYWORDS=government, local government, services, your city
 ### Step 5: Custom Domain (Optional)
 
 1. **Go to Settings → Domains**
-2. **Add your custom domain** (e.g., `www.angelescity.gov.ph/`)
+2. **Add your custom domain** (for example `www.<your-lgu>.gov.ph`)
 3. **Follow DNS configuration instructions**
 4. **Enable SSL certificate** (automatic with Vercel)
 
-## 🔄 Automatic Deployments
+## Automatic deployments
 
 Once connected, Vercel will automatically deploy:
 
@@ -77,13 +72,15 @@ Once connected, Vercel will automatically deploy:
 - **Pull requests** → Preview deployments
 - **Branch pushes** → Preview deployments
 
-## 📊 Vercel Analytics (Optional)
+## Analytics (optional)
 
 1. **Go to Analytics tab** in your Vercel dashboard
 2. **Enable Web Analytics** (free tier available)
 3. **View visitor statistics and performance metrics**
 
-## 🌐 Alternative Deployment Options
+## Other hosts
+
+The site is a single-page application. Every host must serve `index.html` for unknown paths (Vercel does this through `vercel.json`), or deep links such as `/services/<category>/<page>` return 404.
 
 ### Option 1: Netlify
 
@@ -124,18 +121,18 @@ jobs:
   deploy:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v3
+      - uses: actions/checkout@v4
 
       - name: Setup Node.js
-        uses: actions/setup-node@v3
+        uses: actions/setup-node@v4
         with:
-          node-version: '18'
+          node-version-file: .nvmrc
 
       - name: Install dependencies
         run: npm ci
 
-      - name: Build
-        run: npm run build
+      - name: Check and build
+        run: npm run check:ci
         env:
           VITE_GOVERNMENT_NAME: ${{ secrets.GOVERNMENT_NAME }}
           VITE_GOVERNMENT_TYPE: ${{ secrets.GOVERNMENT_TYPE }}
@@ -234,7 +231,7 @@ dist_folder_path = "../dist"
 tags = {
   Project     = "BetterLocalGov"
   Environment = "production"
-  LGU         = "Angeles City"
+  LGU         = "<LGU name>"
   ManagedBy   = "Terraform"
 }
 ```
@@ -337,43 +334,39 @@ terraform destroy
 
 **Note**: See the [Terraform configuration](../../terraform/) and `terraform.tfvars.example` for the available variables.
 
-## 🔧 Environment-Specific Configurations
+## Environment-specific configuration
 
 ### Development Environment
 
 ```env
 # .env.local
-VITE_GOVERNMENT_NAME=Angeles City (Development)
+VITE_GOVERNMENT_NAME=<LGU name> (Development)
 VITE_WEBSITE_URL=http://localhost:5173
-VITE_CONTACT_EMAIL=dev@www.angelescity.gov.ph/
 ```
 
 ### Staging Environment
 
 ```env
 # .env.staging
-VITE_GOVERNMENT_NAME=Angeles City (Staging)
-VITE_WEBSITE_URL=https://staging.www.angelescity.gov.ph/
-VITE_CONTACT_EMAIL=staging@www.angelescity.gov.ph/
+VITE_GOVERNMENT_NAME=<LGU name> (Staging)
+VITE_WEBSITE_URL=https://staging.<your-domain>
 ```
 
 ### Production Environment
 
 ```env
 # .env.production
-VITE_GOVERNMENT_NAME=Angeles City
-VITE_WEBSITE_URL=https://www.angelescity.gov.ph/
-VITE_CONTACT_EMAIL=info@www.angelescity.gov.ph/
+VITE_GOVERNMENT_NAME=<LGU name>
+VITE_WEBSITE_URL=https://<your-domain>
 ```
 
-## 🛡️ Security Considerations
+## Security
 
 ### Environment Variables
 
-- **Never commit** `.env.local` files
-- **Use strong, unique** values for production
-- **Rotate secrets** regularly
-- **Limit access** to environment variables
+- **Never commit** `.env` or `.env.local` files.
+- **Never put secrets in `VITE_` variables**; they are visible to every visitor.
+- **Limit access** to hosting dashboards and deployment tokens.
 
 ### HTTPS and SSL
 
@@ -384,23 +377,17 @@ VITE_CONTACT_EMAIL=info@www.angelescity.gov.ph/
 
 ### Content Security
 
-- **Validate all user inputs**
-- **Sanitize content** before display
-- **Use Content Security Policy** headers
-- **Regular security updates**
+- **Review dependency updates** through pull requests with passing checks.
+- **Use Content Security Policy** headers where your host supports them.
+- **Publish only resident-facing files** in `public/`; it is served as-is.
 
-## 📈 Performance Optimization
+## Performance
 
 ### Build Optimization
 
-```bash
-# Analyze bundle size
-npm run build -- --analyze
-
-# Optimize images
-# Use WebP format when possible
-# Compress images before upload
-```
+- Compress images before committing them; prefer SVG or WebP.
+- Keep downloadable PDFs as small as their legibility allows.
+- Check the chunk sizes Vite reports at the end of `npm run build`.
 
 ### CDN Configuration
 
@@ -416,7 +403,7 @@ npm run build -- --analyze
 - **Track error rates**
 - **Regular performance audits**
 
-## 🔄 Continuous Deployment
+## Continuous deployment
 
 ### GitHub Actions Workflow
 
@@ -433,23 +420,22 @@ jobs:
   test:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v3
-      - uses: actions/setup-node@v3
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
         with:
-          node-version: '18'
+          node-version-file: .nvmrc
       - run: npm ci
-      - run: npm run lint
-      - run: npm run build
+      - run: npm run check:ci
 
   deploy:
     if: github.ref == 'refs/heads/main'
     needs: test
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v3
-      - uses: actions/setup-node@v3
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
         with:
-          node-version: '18'
+          node-version-file: .nvmrc
       - run: npm ci
       - run: npm run build
       - name: Deploy to Vercel
@@ -460,18 +446,15 @@ jobs:
           vercel-project-id: ${{ secrets.PROJECT_ID }}
 ```
 
-## 🚨 Troubleshooting
+## Troubleshooting
 
 ### Common Issues
 
 #### Build Failures
 
-```bash
-# Clear cache and reinstall
-rm -rf node_modules package-lock.json
-npm install
-npm run build
-```
+- Confirm the Node.js version matches `.nvmrc`.
+- Reinstall from the lockfile: delete `node_modules`, then run `npm ci`. Do not delete `package-lock.json`.
+- Run `npm run check:ci` locally and fix the first failure it reports.
 
 #### Environment Variables Not Loading
 
@@ -481,7 +464,7 @@ npm run build
 
 #### Routing Issues
 
-- Configure redirects for SPA routing
+- Serve `index.html` for unknown paths (single-page application fallback)
 - Check base URL configuration
 - Verify all routes are accessible
 
@@ -500,8 +483,9 @@ npm run build
 4. **Check network connectivity** and DNS settings
 5. **Contact support** for your hosting platform
 
-## 📋 Pre-Deployment Checklist
+## Pre-deployment checklist
 
+- [ ] `npm run check:ci` passes on the commit being deployed
 - [ ] All environment variables configured
 - [ ] Content reviewed and updated
 - [ ] Images optimized and compressed
@@ -513,7 +497,7 @@ npm run build
 - [ ] Backup strategy in place
 - [ ] Monitoring configured
 
-## 🎯 Post-Deployment Tasks
+## Post-deployment tasks
 
 1. **Test all functionality** on the live site
 2. **Verify all links** are working
