@@ -5,6 +5,8 @@ export interface HeadingProps {
   level?: 1 | 2 | 3 | 4 | 5 | 6;
   variant?: 'default' | 'hero';
   id?: string;
+  tabIndex?: number;
+  ref?: React.Ref<HTMLHeadingElement>;
   children: React.ReactNode;
   className?: string;
 }
@@ -25,6 +27,8 @@ export function Heading({
   level = 1,
   variant = 'default',
   id,
+  tabIndex,
+  ref,
   children,
   className,
 }: HeadingProps) {
@@ -35,7 +39,7 @@ export function Heading({
 
   return React.createElement(
     HeadingTag,
-    { id, className: combinedClasses },
+    { id, ref, tabIndex, className: combinedClasses },
     children
   );
 }
